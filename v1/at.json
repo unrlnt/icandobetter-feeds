@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "country": "at",
+  "generatedAt": "2026-12-03T15:27:04.654Z",
+  "baseline": {
+    "polls": {
+      "fpoe": 0.385,
+      "oevp": 0.2,
+      "spoe": 0.1567,
+      "neos": 0.0733,
+      "gruene": 0.12,
+      "other": 0.065
+    },
+    "pollsAsOf": "2026-12-03T15:27:04.654Z",
+    "indicators": {
+      "inflation": 3.1,
+      "unemployment": 6.6,
+      "growth": 0.4
+    }
+  },
+  "events": [
+    {
+      "id": "eurostat-inflation-at-2026-11",
+      "templateId": "live_inflation",
+      "severity": "medium",
+      "axes": [
+        "economy",
+        "welfare"
+      ],
+      "occurredAt": "2026-12-01T00:00:00.000Z",
+      "slots": {
+        "value": "3,1 %",
+        "previous": "3,5 %",
+        "period": "2026-11"
+      },
+      "source": {
+        "name": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat"
+      }
+    },
+    {
+      "id": "eurostat-unemployment-at-2026-10",
+      "templateId": "live_unemployment",
+      "severity": "low",
+      "axes": [
+        "economy",
+        "welfare"
+      ],
+      "occurredAt": "2026-10-31T00:00:00.000Z",
+      "slots": {
+        "value": "6,6 %",
+        "previous": "6,4 %",
+        "period": "2026-10"
+      },
+      "source": {
+        "name": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat"
+      }
+    }
+  ],
+  "attribution": [
+    "Poll averages compiled from Wikipedia \"Opinion polling for the next Austrian legislative election\" (CC BY-SA 4.0) and the pollsters cited there",
+    "Source: Eurostat (prc_hicp_minr, une_rt_m, namq_10_gdp), processed by iCanDoBetter"
+  ]
+}

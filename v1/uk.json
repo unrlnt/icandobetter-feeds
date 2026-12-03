@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "country": "uk",
+  "generatedAt": "2026-12-03T15:27:04.654Z",
+  "baseline": {
+    "polls": {
+      "lab": 0.285,
+      "con": 0.2183,
+      "reform": 0.2133,
+      "libdem": 0.0967,
+      "green": 0.0933,
+      "snp": 0.0267,
+      "plaid": 0.01,
+      "other": 0.0567
+    },
+    "pollsAsOf": "2026-12-03T15:27:04.654Z",
+    "indicators": {}
+  },
+  "events": [],
+  "attribution": [
+    "Poll averages compiled from Wikipedia \"Opinion polling for the next United Kingdom general election\" (CC BY-SA 4.0) and the pollsters cited there"
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "country": "de",
+  "generatedAt": "2026-12-03T15:27:04.654Z",
+  "baseline": {
+    "polls": {
+      "cdu_csu": 0.2017,
+      "spd": 0.1428,
+      "fdp": 0.0411,
+      "gruene": 0.1522,
+      "linke": 0.1006,
+      "afd": 0.2756,
+      "bsw": 0.032,
+      "other": 0.0541
+    },
+    "pollsAsOf": "2026-12-03T00:00:00.000Z",
+    "indicators": {
+      "inflation": 2.7,
+      "unemployment": 4.1,
+      "growth": 1.1
+    }
+  },
+  "events": [
+    {
+      "id": "dip-338371-Überwiesen",
+      "templateId": "live_bill",
+      "severity": "medium",
+      "axes": [
+        "environment"
+      ],
+      "occurredAt": "2026-12-03T14:43:53.000Z",
+      "slots": {
+        "title": "Gesetz zur Änderung des Energiewirtschaftsrechts zur Synchronisierung des Anlagenzubaus mit dem Netzausbau sowie zur Verbesserung des Netzanschlussverfahrens",
+        "status": "Neuer Gesetzentwurf",
+        "status_de": "Neuer Gesetzentwurf",
+        "status_en": "New bill introduced"
+      },
+      "source": {
+        "name": "Deutscher Bundestag/Bundesrat – DIP",
+        "url": "https://dip.bundestag.de/vorgang/-/338371"
+      }
+    },
+    {
+      "id": "dip-338788-Überwiesen",
+      "templateId": "live_bill",
+      "severity": "medium",
+      "axes": [
+        "environment",
+        "economy"
+      ],
+      "occurredAt": "2026-12-01T11:50:14.000Z",
+      "slots": {
+        "title": "Gesetz zur Optimierung und Absicherung des Ausbaus der Windenergie auf See",
+        "status": "Neuer Gesetzentwurf",
+        "status_de": "Neuer Gesetzentwurf",
+        "status_en": "New bill introduced"
+      },
+      "source": {
+        "name": "Deutscher Bundestag/Bundesrat – DIP",
+        "url": "https://dip.bundestag.de/vorgang/-/338788"
+      }
+    },
+    {
+      "id": "dip-338366-Verabschiedet",
+      "templateId": "live_bill",
+      "severity": "medium",
+      "axes": [
+        "economy"
+      ],
+      "occurredAt": "2026-12-01T10:34:16.000Z",
+      "slots": {
+        "title": "Haushaltsbegleitgesetz 2027",
+        "status": "Gesetz beschlossen",
+        "status_de": "Gesetz beschlossen",
+        "status_en": "Bill passed"
+      },
+      "source": {
+        "name": "Deutscher Bundestag/Bundesrat – DIP",
+        "url": "https://dip.bundestag.de/vorgang/-/338366"
+      }
+    },
+    {
+      "id": "dip-338317-Verabschiedet",
+      "templateId": "live_bill",
+      "severity": "medium",
+      "axes": [
+        "economy"
+      ],
+      "occurredAt": "2026-11-30T15:22:05.000Z",
+      "slots": {
+        "title": "Gesetz über die Feststellung des Bundeshaushaltsplans für das Haushaltsjahr 2027 (Haushaltsgesetz 2027 - HG 2027)",
+        "status": "Gesetz beschlossen",
+        "status_de": "Gesetz beschlossen",
+        "status_en": "Bill passed"
+      },
+      "source": {
+        "name": "Deutscher Bundestag/Bundesrat – DIP",
+        "url": "https://dip.bundestag.de/vorgang/-/338317"
+      }
+    },
+    {
+      "id": "dip-338364-Verabschiedet",
+      "templateId": "live_bill",
+      "severity": "medium",
+      "axes": [
+        "environment"
+      ],
+      "occurredAt": "2026-11-30T11:38:57.000Z",
+      "slots": {
+        "title": "Gesetz zur Änderung der Bevorrechtigung der Verwendung elektrisch betriebener Fahrzeuge sowie damit zusammenhängender straßenverkehrsrechtlicher Vorschriften",
+        "status": "Gesetz beschlossen",
+        "status_de": "Gesetz beschlossen",
+        "status_en": "Bill passed"
+      },
+      "source": {
+        "name": "Deutscher Bundestag/Bundesrat – DIP",
+        "url": "https://dip.bundestag.de/vorgang/-/338364"
+      }
+    },
+    {
+      "id": "eurostat-inflation-de-2026-11",
+      "templateId": "live_inflation",
+      "severity": "low",
+      "axes": [
+        "economy",
+        "welfare"
+      ],
+      "occurredAt": "2026-12-01T00:00:00.000Z",
+      "slots": {
+        "value": "2,7 %",
+        "previous": "2,9 %",
+        "period": "2026-11"
+      },
+      "source": {
+        "name": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat"
+      }
+    },
+    {
+      "id": "eurostat-unemployment-de-2026-10",
+      "templateId": "live_unemployment",
+      "severity": "low",
+      "axes": [
+        "economy",
+        "welfare"
+      ],
+      "occurredAt": "2026-10-31T00:00:00.000Z",
+      "slots": {
+        "value": "4,1 %",
+        "previous": "4,1 %",
+        "period": "2026-10"
+      },
+      "source": {
+        "name": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat"
+      }
+    }
+  ],
+  "attribution": [
+    "Poll data: DAWUM (dawum.de), ODC-ODbL",
+    "Deutscher Bundestag/Bundesrat – DIP (dip.bundestag.de). Die Daten sind dort kostenfrei abrufbar; Titel unverändert, Einordnung durch iCanDoBetter.",
+    "Source: Eurostat (prc_hicp_minr, une_rt_m, namq_10_gdp), processed by iCanDoBetter"
+  ]
+}

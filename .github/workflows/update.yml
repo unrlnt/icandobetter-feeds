@@ -1,0 +1,59 @@
+name: Update feeds
+
+on:
+  schedule:
+    - cron: "17 */4 * * *" # every 4 hours
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-feeds
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out this repository
+        uses: actions/checkout@v5
+
+      - name: Check out the game (private) for the ingest code
+        uses: actions/checkout@v5
+        with:
+          repository: unrlnt/iCanDoBetter
+          # Branch with the current game code; set the repository variable SOURCE_REF to change it.
+          ref: ${{ vars.SOURCE_REF || 'claude/wonderful-clarke-edtwhc' }}
+          token: ${{ secrets.SOURCE_REPO_TOKEN }}
+          path: source
+
+      - uses: pnpm/action-setup@v4
+        with:
+          package_json_file: source/package.json
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version-file: source/.nvmrc
+          cache: pnpm
+          cache-dependency-path: source/pnpm-lock.yaml
+
+      - name: Install
+        working-directory: source
+        run: pnpm install --frozen-lockfile --ignore-scripts
+
+      - name: Build feeds
+        working-directory: source
+        env:
+          FEED_OUT_DIR: ${{ github.workspace }}/v1
+          DIP_API_KEY: ${{ secrets.DIP_API_KEY }}
+        run: pnpm --filter @icdb/ingest start
+
+      - name: Publish if anything changed
+        run: |
+          git config user.name "icandobetter-feeds-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add v1
+          git diff --cached --quiet && { echo "No changes"; exit 0; }
+          git commit -m "Update feeds"
+          git push
