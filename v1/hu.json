@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "country": "hu",
+  "generatedAt": "2026-12-04T08:57:07.139Z",
+  "baseline": {
+    "polls": {
+      "tisza": 0.645,
+      "fidesz": 0.2433,
+      "mihazank": 0.0833,
+      "dk": 0.0017,
+      "mkkp": 0.0033,
+      "other": 0.0233
+    },
+    "pollsAsOf": "2026-12-04T08:57:07.139Z",
+    "indicators": {
+      "inflation": 2.4,
+      "unemployment": 4.4,
+      "growth": 1.4
+    }
+  },
+  "events": [
+    {
+      "id": "eurostat-inflation-hu-2026-10",
+      "templateId": "live_inflation",
+      "severity": "low",
+      "axes": [
+        "economy",
+        "welfare"
+      ],
+      "occurredAt": "2026-10-31T00:00:00.000Z",
+      "slots": {
+        "value": "2,4 %",
+        "previous": "–",
+        "period": "2026-10"
+      },
+      "source": {
+        "name": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat"
+      }
+    },
+    {
+      "id": "eurostat-unemployment-hu-2026-10",
+      "templateId": "live_unemployment",
+      "severity": "low",
+      "axes": [
+        "economy",
+        "welfare"
+      ],
+      "occurredAt": "2026-10-31T00:00:00.000Z",
+      "slots": {
+        "value": "4,4 %",
+        "previous": "4,6 %",
+        "period": "2026-10"
+      },
+      "source": {
+        "name": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat"
+      }
+    }
+  ],
+  "attribution": [
+    "Poll averages compiled from Wikipedia \"Opinion polling for the 2030 Hungarian parliamentary election\" (CC BY-SA 4.0) and the pollsters cited there",
+    "Source: Eurostat (prc_hicp_minr, une_rt_m, namq_10_gdp), processed by iCanDoBetter"
+  ]
+}
