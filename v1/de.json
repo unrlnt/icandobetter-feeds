@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "country": "de",
-  "generatedAt": "2026-12-04T08:57:07.139Z",
+  "generatedAt": "2026-12-04T20:56:21.041Z",
   "baseline": {
     "polls": {
       "cdu_csu": 0.2017,
@@ -21,6 +21,26 @@
     }
   },
   "events": [
+    {
+      "id": "dip-338370-Überwiesen",
+      "templateId": "live_bill",
+      "severity": "medium",
+      "axes": [
+        "security",
+        "economy"
+      ],
+      "occurredAt": "2026-12-04T16:28:01.000Z",
+      "slots": {
+        "title": "Zwölftes Gesetz zur Änderung des Gesetzes gegen Wettbewerbsbeschränkungen und anderer Gesetze (12. GWB-Novelle)",
+        "status": "Neuer Gesetzentwurf",
+        "status_de": "Neuer Gesetzentwurf",
+        "status_en": "New bill introduced"
+      },
+      "source": {
+        "name": "Deutscher Bundestag/Bundesrat – DIP",
+        "url": "https://dip.bundestag.de/vorgang/-/338370"
+      }
+    },
     {
       "id": "dip-338371-Überwiesen",
       "templateId": "live_bill",
@@ -97,25 +117,6 @@
       "source": {
         "name": "Deutscher Bundestag/Bundesrat – DIP",
         "url": "https://dip.bundestag.de/vorgang/-/340168"
-      }
-    },
-    {
-      "id": "dip-340166-Überwiesen",
-      "templateId": "live_bill",
-      "severity": "medium",
-      "axes": [
-        "economy"
-      ],
-      "occurredAt": "2026-12-03T10:09:10.000Z",
-      "slots": {
-        "title": "Gesetz zur Fortentwicklung von Kassenaufzeichnungen und zur Bekämpfung von Steuerhinterziehung sowie zur weiteren Digitalisierung handels- und steuerrechtlicher Aufzeichnungen",
-        "status": "Neuer Gesetzentwurf",
-        "status_de": "Neuer Gesetzentwurf",
-        "status_en": "New bill introduced"
-      },
-      "source": {
-        "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/340166"
       }
     },
     {
