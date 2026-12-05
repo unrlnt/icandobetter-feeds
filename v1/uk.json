@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "country": "uk",
-  "generatedAt": "2026-12-04T20:56:21.041Z",
+  "generatedAt": "2026-12-05T07:55:43.052Z",
   "baseline": {
     "polls": {
       "lab": 0.2817,
@@ -13,7 +13,7 @@
       "plaid": 0.01,
       "other": 0.055
     },
-    "pollsAsOf": "2026-12-04T20:56:21.041Z",
+    "pollsAsOf": "2026-12-05T07:55:43.052Z",
     "indicators": {}
   },
   "events": [],
