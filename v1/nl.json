@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "country": "nl",
-  "generatedAt": "2026-12-06T13:37:01.455Z",
+  "generatedAt": "2026-12-06T22:49:01.977Z",
   "baseline": {
     "polls": {
       "d66": 0.1228,
@@ -21,7 +21,7 @@
       "fiftyplus": 0.0324,
       "other": 0.0061
     },
-    "pollsAsOf": "2026-12-06T13:37:01.455Z",
+    "pollsAsOf": "2026-12-06T22:49:01.977Z",
     "indicators": {
       "inflation": 3,
       "unemployment": 4,
