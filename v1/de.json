@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "country": "de",
-  "generatedAt": "2026-12-08T02:10:18.109Z",
+  "generatedAt": "2026-12-08T15:34:30.552Z",
   "baseline": {
     "polls": {
       "cdu_csu": 0.203,
@@ -21,6 +21,46 @@
     }
   },
   "events": [
+    {
+      "id": "dip-338361-Überwiesen",
+      "templateId": "live_bill",
+      "severity": "medium",
+      "axes": [
+        "environment",
+        "economy"
+      ],
+      "occurredAt": "2026-12-08T15:28:58.000Z",
+      "slots": {
+        "title": "Gesetz für einen planbaren, kosteneffizienten, netzverträglichen und marktorientierten Ausbau der erneuerbaren Energien im Stromsektor",
+        "status": "Neuer Gesetzentwurf",
+        "status_de": "Neuer Gesetzentwurf",
+        "status_en": "New bill introduced"
+      },
+      "source": {
+        "name": "Deutscher Bundestag/Bundesrat – DIP",
+        "url": "https://dip.bundestag.de/vorgang/-/338361"
+      }
+    },
+    {
+      "id": "dip-338358-Verabschiedet",
+      "templateId": "live_bill",
+      "severity": "medium",
+      "axes": [
+        "welfare",
+        "foreign"
+      ],
+      "occurredAt": "2026-12-08T09:40:39.000Z",
+      "slots": {
+        "title": "Bundeswehr-Infrastrukturbeschleunigungsgesetz",
+        "status": "Gesetz beschlossen",
+        "status_de": "Gesetz beschlossen",
+        "status_en": "Bill passed"
+      },
+      "source": {
+        "name": "Deutscher Bundestag/Bundesrat – DIP",
+        "url": "https://dip.bundestag.de/vorgang/-/338358"
+      }
+    },
     {
       "id": "dip-338356-Verabschiedet",
       "templateId": "live_bill",
@@ -79,45 +119,6 @@
       "source": {
         "name": "Deutscher Bundestag/Bundesrat – DIP",
         "url": "https://dip.bundestag.de/vorgang/-/334563"
-      }
-    },
-    {
-      "id": "dip-338366-Verabschiedet",
-      "templateId": "live_bill",
-      "severity": "medium",
-      "axes": [
-        "economy"
-      ],
-      "occurredAt": "2026-12-07T12:47:02.000Z",
-      "slots": {
-        "title": "Haushaltsbegleitgesetz 2027",
-        "status": "Gesetz beschlossen",
-        "status_de": "Gesetz beschlossen",
-        "status_en": "Bill passed"
-      },
-      "source": {
-        "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/338366"
-      }
-    },
-    {
-      "id": "dip-338370-Überwiesen",
-      "templateId": "live_bill",
-      "severity": "medium",
-      "axes": [
-        "security",
-        "economy"
-      ],
-      "occurredAt": "2026-12-04T16:28:01.000Z",
-      "slots": {
-        "title": "Zwölftes Gesetz zur Änderung des Gesetzes gegen Wettbewerbsbeschränkungen und anderer Gesetze (12. GWB-Novelle)",
-        "status": "Neuer Gesetzentwurf",
-        "status_de": "Neuer Gesetzentwurf",
-        "status_en": "New bill introduced"
-      },
-      "source": {
-        "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/338370"
       }
     },
     {
