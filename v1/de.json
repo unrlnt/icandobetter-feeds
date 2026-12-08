@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
   "country": "de",
-  "generatedAt": "2026-12-07T08:24:00.508Z",
+  "generatedAt": "2026-12-08T02:10:18.109Z",
   "baseline": {
     "polls": {
-      "cdu_csu": 0.2022,
-      "spd": 0.1433,
-      "fdp": 0.0406,
-      "gruene": 0.1528,
-      "linke": 0.1011,
-      "afd": 0.2756,
-      "bsw": 0.0325,
-      "other": 0.0519
+      "cdu_csu": 0.203,
+      "spd": 0.142,
+      "fdp": 0.0395,
+      "gruene": 0.1535,
+      "linke": 0.101,
+      "afd": 0.276,
+      "bsw": 0.03,
+      "other": 0.055
     },
-    "pollsAsOf": "2026-12-05T00:00:00.000Z",
+    "pollsAsOf": "2026-12-07T00:00:00.000Z",
     "indicators": {
       "inflation": 2.7,
       "unemployment": 4.1,
@@ -21,6 +21,85 @@
     }
   },
   "events": [
+    {
+      "id": "dip-338356-Verabschiedet",
+      "templateId": "live_bill",
+      "severity": "medium",
+      "axes": [
+        "governance",
+        "environment"
+      ],
+      "occurredAt": "2026-12-07T12:55:11.000Z",
+      "slots": {
+        "title": "Gesetz zum Bürokratierückbau, zur Digitalisierung und zur weiteren Modernisierung des Strahlenschutzrechts",
+        "status": "Gesetz beschlossen",
+        "status_de": "Gesetz beschlossen",
+        "status_en": "Bill passed"
+      },
+      "source": {
+        "name": "Deutscher Bundestag/Bundesrat – DIP",
+        "url": "https://dip.bundestag.de/vorgang/-/338356"
+      }
+    },
+    {
+      "id": "dip-338344-Verabschiedet",
+      "templateId": "live_bill",
+      "severity": "medium",
+      "axes": [
+        "economy",
+        "environment"
+      ],
+      "occurredAt": "2026-12-07T12:53:35.000Z",
+      "slots": {
+        "title": "Gesetz zur Neuregelung des Rechts über entwaldungsfreie Produkte sowie zur Umsetzung von bestimmten Vorschriften der Richtlinie (EU) 2024/1203 über den strafrechtlichen Schutz der Umwelt",
+        "status": "Gesetz beschlossen",
+        "status_de": "Gesetz beschlossen",
+        "status_en": "Bill passed"
+      },
+      "source": {
+        "name": "Deutscher Bundestag/Bundesrat – DIP",
+        "url": "https://dip.bundestag.de/vorgang/-/338344"
+      }
+    },
+    {
+      "id": "dip-334563-Verabschiedet",
+      "templateId": "live_bill",
+      "severity": "medium",
+      "axes": [
+        "environment",
+        "security"
+      ],
+      "occurredAt": "2026-12-07T12:51:43.000Z",
+      "slots": {
+        "title": "Gesetz zur Änderung des Tierschutzgesetzes und des Tierhaltungskennzeichnungsgesetzes",
+        "status": "Gesetz beschlossen",
+        "status_de": "Gesetz beschlossen",
+        "status_en": "Bill passed"
+      },
+      "source": {
+        "name": "Deutscher Bundestag/Bundesrat – DIP",
+        "url": "https://dip.bundestag.de/vorgang/-/334563"
+      }
+    },
+    {
+      "id": "dip-338366-Verabschiedet",
+      "templateId": "live_bill",
+      "severity": "medium",
+      "axes": [
+        "economy"
+      ],
+      "occurredAt": "2026-12-07T12:47:02.000Z",
+      "slots": {
+        "title": "Haushaltsbegleitgesetz 2027",
+        "status": "Gesetz beschlossen",
+        "status_de": "Gesetz beschlossen",
+        "status_en": "Bill passed"
+      },
+      "source": {
+        "name": "Deutscher Bundestag/Bundesrat – DIP",
+        "url": "https://dip.bundestag.de/vorgang/-/338366"
+      }
+    },
     {
       "id": "dip-338370-Überwiesen",
       "templateId": "live_bill",
@@ -39,84 +118,6 @@
       "source": {
         "name": "Deutscher Bundestag/Bundesrat – DIP",
         "url": "https://dip.bundestag.de/vorgang/-/338370"
-      }
-    },
-    {
-      "id": "dip-338371-Überwiesen",
-      "templateId": "live_bill",
-      "severity": "medium",
-      "axes": [
-        "environment",
-        "economy"
-      ],
-      "occurredAt": "2026-12-04T06:31:03.000Z",
-      "slots": {
-        "title": "Gesetz zur Änderung des Energiewirtschaftsrechts zur Synchronisierung des Anlagenzubaus mit dem Netzausbau sowie zur Verbesserung des Netzanschlussverfahrens",
-        "status": "Neuer Gesetzentwurf",
-        "status_de": "Neuer Gesetzentwurf",
-        "status_en": "New bill introduced"
-      },
-      "source": {
-        "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/338371"
-      }
-    },
-    {
-      "id": "dip-340174-Überwiesen",
-      "templateId": "live_bill",
-      "severity": "medium",
-      "axes": [
-        "governance",
-        "environment"
-      ],
-      "occurredAt": "2026-12-03T10:11:15.000Z",
-      "slots": {
-        "title": "Gesetz zur Änderung der Finanzierung der Infrastrukturgesellschaft für Autobahnen und andere Bundesfernstraßen",
-        "status": "Neuer Gesetzentwurf",
-        "status_de": "Neuer Gesetzentwurf",
-        "status_en": "New bill introduced"
-      },
-      "source": {
-        "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/340174"
-      }
-    },
-    {
-      "id": "dip-340172-Überwiesen",
-      "templateId": "live_bill",
-      "severity": "medium",
-      "axes": [
-        "environment"
-      ],
-      "occurredAt": "2026-12-03T10:10:29.000Z",
-      "slots": {
-        "title": "Gesetz zur Ablösung des Abfallverbringungsgesetzes und zur Änderung weiterer Rechtsvorschriften",
-        "status": "Neuer Gesetzentwurf",
-        "status_de": "Neuer Gesetzentwurf",
-        "status_en": "New bill introduced"
-      },
-      "source": {
-        "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/340172"
-      }
-    },
-    {
-      "id": "dip-340168-Überwiesen",
-      "templateId": "live_bill",
-      "severity": "medium",
-      "axes": [
-        "welfare"
-      ],
-      "occurredAt": "2026-12-03T10:09:54.000Z",
-      "slots": {
-        "title": "Gesetz zur Neuordnung der Pflegeversicherung (Pflegeneuordnungsgesetz)",
-        "status": "Neuer Gesetzentwurf",
-        "status_de": "Neuer Gesetzentwurf",
-        "status_en": "New bill introduced"
-      },
-      "source": {
-        "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/340168"
       }
     },
     {
