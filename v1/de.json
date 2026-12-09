@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "country": "de",
-  "generatedAt": "2026-12-09T01:53:28.663Z",
+  "generatedAt": "2026-12-09T17:58:30.460Z",
   "baseline": {
     "polls": {
       "cdu_csu": 0.203,
@@ -21,6 +21,25 @@
     }
   },
   "events": [
+    {
+      "id": "dip-340172-Überwiesen",
+      "templateId": "live_bill",
+      "severity": "medium",
+      "axes": [
+        "environment"
+      ],
+      "occurredAt": "2026-12-09T16:33:45.000Z",
+      "slots": {
+        "title": "Gesetz zur Ablösung des Abfallverbringungsgesetzes und zur Änderung weiterer Rechtsvorschriften",
+        "status": "Neuer Gesetzentwurf",
+        "status_de": "Neuer Gesetzentwurf",
+        "status_en": "New bill introduced"
+      },
+      "source": {
+        "name": "Deutscher Bundestag/Bundesrat – DIP",
+        "url": "https://dip.bundestag.de/vorgang/-/340172"
+      }
+    },
     {
       "id": "dip-338361-Überwiesen",
       "templateId": "live_bill",
@@ -99,26 +118,6 @@
       "source": {
         "name": "Deutscher Bundestag/Bundesrat – DIP",
         "url": "https://dip.bundestag.de/vorgang/-/338344"
-      }
-    },
-    {
-      "id": "dip-334563-Verabschiedet",
-      "templateId": "live_bill",
-      "severity": "medium",
-      "axes": [
-        "environment",
-        "security"
-      ],
-      "occurredAt": "2026-12-07T12:51:43.000Z",
-      "slots": {
-        "title": "Gesetz zur Änderung des Tierschutzgesetzes und des Tierhaltungskennzeichnungsgesetzes",
-        "status": "Gesetz beschlossen",
-        "status_de": "Gesetz beschlossen",
-        "status_en": "Bill passed"
-      },
-      "source": {
-        "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/334563"
       }
     },
     {
