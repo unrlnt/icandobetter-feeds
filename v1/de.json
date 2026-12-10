@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "country": "de",
-  "generatedAt": "2026-12-09T17:58:30.460Z",
+  "generatedAt": "2026-12-10T08:52:56.562Z",
   "baseline": {
     "polls": {
       "cdu_csu": 0.203,
@@ -21,6 +21,65 @@
     }
   },
   "events": [
+    {
+      "id": "dip-335462-Beschlussempfehlung liegt vor",
+      "templateId": "live_bill",
+      "severity": "medium",
+      "axes": [
+        "environment",
+        "welfare"
+      ],
+      "occurredAt": "2026-12-10T08:46:44.000Z",
+      "slots": {
+        "title": "Gesetz zur Änderung des Wärmeplanungsgesetzes",
+        "status": "Abstimmung steht bevor",
+        "status_de": "Abstimmung steht bevor",
+        "status_en": "Vote coming up"
+      },
+      "source": {
+        "name": "Deutscher Bundestag/Bundesrat – DIP",
+        "url": "https://dip.bundestag.de/vorgang/-/335462"
+      }
+    },
+    {
+      "id": "dip-336643-Beschlussempfehlung liegt vor",
+      "templateId": "live_bill",
+      "severity": "medium",
+      "axes": [
+        "environment"
+      ],
+      "occurredAt": "2026-12-10T08:42:04.000Z",
+      "slots": {
+        "title": "Gesetz zur Beschleunigung der Umsetzung der Energieeffizienzrichtlinie",
+        "status": "Abstimmung steht bevor",
+        "status_de": "Abstimmung steht bevor",
+        "status_en": "Vote coming up"
+      },
+      "source": {
+        "name": "Deutscher Bundestag/Bundesrat – DIP",
+        "url": "https://dip.bundestag.de/vorgang/-/336643"
+      }
+    },
+    {
+      "id": "dip-333129-Beschlussempfehlung liegt vor",
+      "templateId": "live_bill",
+      "severity": "medium",
+      "axes": [
+        "environment",
+        "economy"
+      ],
+      "occurredAt": "2026-12-10T08:24:00.000Z",
+      "slots": {
+        "title": "Gesetz zur Änderung des Energiewirtschaftsgesetzes und weiterer energierechtlicher Vorschriften zur Umsetzung des Europäischen Gas- und Wasserstoff-Binnenmarktpakets",
+        "status": "Abstimmung steht bevor",
+        "status_de": "Abstimmung steht bevor",
+        "status_en": "Vote coming up"
+      },
+      "source": {
+        "name": "Deutscher Bundestag/Bundesrat – DIP",
+        "url": "https://dip.bundestag.de/vorgang/-/333129"
+      }
+    },
     {
       "id": "dip-340172-Überwiesen",
       "templateId": "live_bill",
@@ -58,66 +117,6 @@
       "source": {
         "name": "Deutscher Bundestag/Bundesrat – DIP",
         "url": "https://dip.bundestag.de/vorgang/-/338361"
-      }
-    },
-    {
-      "id": "dip-338358-Verabschiedet",
-      "templateId": "live_bill",
-      "severity": "medium",
-      "axes": [
-        "welfare",
-        "foreign"
-      ],
-      "occurredAt": "2026-12-08T09:40:39.000Z",
-      "slots": {
-        "title": "Bundeswehr-Infrastrukturbeschleunigungsgesetz",
-        "status": "Gesetz beschlossen",
-        "status_de": "Gesetz beschlossen",
-        "status_en": "Bill passed"
-      },
-      "source": {
-        "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/338358"
-      }
-    },
-    {
-      "id": "dip-338356-Verabschiedet",
-      "templateId": "live_bill",
-      "severity": "medium",
-      "axes": [
-        "governance",
-        "environment"
-      ],
-      "occurredAt": "2026-12-07T12:55:11.000Z",
-      "slots": {
-        "title": "Gesetz zum Bürokratierückbau, zur Digitalisierung und zur weiteren Modernisierung des Strahlenschutzrechts",
-        "status": "Gesetz beschlossen",
-        "status_de": "Gesetz beschlossen",
-        "status_en": "Bill passed"
-      },
-      "source": {
-        "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/338356"
-      }
-    },
-    {
-      "id": "dip-338344-Verabschiedet",
-      "templateId": "live_bill",
-      "severity": "medium",
-      "axes": [
-        "economy",
-        "environment"
-      ],
-      "occurredAt": "2026-12-07T12:53:35.000Z",
-      "slots": {
-        "title": "Gesetz zur Neuregelung des Rechts über entwaldungsfreie Produkte sowie zur Umsetzung von bestimmten Vorschriften der Richtlinie (EU) 2024/1203 über den strafrechtlichen Schutz der Umwelt",
-        "status": "Gesetz beschlossen",
-        "status_de": "Gesetz beschlossen",
-        "status_en": "Bill passed"
-      },
-      "source": {
-        "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/338344"
       }
     },
     {
