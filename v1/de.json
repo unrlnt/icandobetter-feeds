@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
   "country": "de",
-  "generatedAt": "2026-12-10T08:52:56.562Z",
+  "generatedAt": "2026-12-11T05:56:17.484Z",
   "baseline": {
     "polls": {
       "cdu_csu": 0.203,
-      "spd": 0.1425,
-      "fdp": 0.04,
-      "gruene": 0.153,
-      "linke": 0.0995,
+      "spd": 0.1405,
+      "fdp": 0.039,
+      "gruene": 0.154,
+      "linke": 0.1005,
       "afd": 0.2765,
       "bsw": 0.03,
-      "other": 0.0555
+      "other": 0.0565
     },
-    "pollsAsOf": "2026-12-08T00:00:00.000Z",
+    "pollsAsOf": "2026-12-10T00:00:00.000Z",
     "indicators": {
       "inflation": 2.7,
       "unemployment": 4.1,
@@ -22,101 +22,100 @@
   },
   "events": [
     {
-      "id": "dip-335462-Beschlussempfehlung liegt vor",
+      "id": "dip-338369-Beschlussempfehlung liegt vor",
       "templateId": "live_bill",
       "severity": "medium",
       "axes": [
-        "environment",
+        "foreign"
+      ],
+      "occurredAt": "2026-12-10T16:45:39.000Z",
+      "slots": {
+        "title": "Gesetz zur Stärkung der Reserve (Reservestärkungsgesetz - ResStG)",
+        "status": "Abstimmung steht bevor",
+        "status_de": "Abstimmung steht bevor",
+        "status_en": "Vote coming up"
+      },
+      "source": {
+        "name": "Deutscher Bundestag/Bundesrat – DIP",
+        "url": "https://dip.bundestag.de/vorgang/-/338369"
+      }
+    },
+    {
+      "id": "dip-335478-Beschlussempfehlung liegt vor",
+      "templateId": "live_bill",
+      "severity": "medium",
+      "axes": [
         "welfare"
       ],
-      "occurredAt": "2026-12-10T08:46:44.000Z",
+      "occurredAt": "2026-12-10T15:15:43.000Z",
       "slots": {
-        "title": "Gesetz zur Änderung des Wärmeplanungsgesetzes",
+        "title": "Gesetz zur Modernisierung des Städtebau- und Raumordnungsrechts",
         "status": "Abstimmung steht bevor",
         "status_de": "Abstimmung steht bevor",
         "status_en": "Vote coming up"
       },
       "source": {
         "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/335462"
+        "url": "https://dip.bundestag.de/vorgang/-/335478"
       }
     },
     {
-      "id": "dip-336643-Beschlussempfehlung liegt vor",
+      "id": "dip-338373-Beschlussempfehlung liegt vor",
       "templateId": "live_bill",
       "severity": "medium",
       "axes": [
-        "environment"
+        "welfare",
+        "economy"
       ],
-      "occurredAt": "2026-12-10T08:42:04.000Z",
+      "occurredAt": "2026-12-10T15:11:41.000Z",
       "slots": {
-        "title": "Gesetz zur Beschleunigung der Umsetzung der Energieeffizienzrichtlinie",
+        "title": "Gesetz zur Vereinfachung und Fortentwicklung des Wohngeldgesetzes",
         "status": "Abstimmung steht bevor",
         "status_de": "Abstimmung steht bevor",
         "status_en": "Vote coming up"
       },
       "source": {
         "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/336643"
+        "url": "https://dip.bundestag.de/vorgang/-/338373"
       }
     },
     {
-      "id": "dip-333129-Beschlussempfehlung liegt vor",
+      "id": "dip-340168-Beschlussempfehlung liegt vor",
+      "templateId": "live_bill",
+      "severity": "medium",
+      "axes": [
+        "welfare"
+      ],
+      "occurredAt": "2026-12-10T14:57:14.000Z",
+      "slots": {
+        "title": "Gesetz zur Neuordnung der Pflegeversicherung (Pflegeneuordnungsgesetz)",
+        "status": "Abstimmung steht bevor",
+        "status_de": "Abstimmung steht bevor",
+        "status_en": "Vote coming up"
+      },
+      "source": {
+        "name": "Deutscher Bundestag/Bundesrat – DIP",
+        "url": "https://dip.bundestag.de/vorgang/-/340168"
+      }
+    },
+    {
+      "id": "dip-340166-Beschlussempfehlung liegt vor",
       "templateId": "live_bill",
       "severity": "medium",
       "axes": [
         "environment",
         "economy"
       ],
-      "occurredAt": "2026-12-10T08:24:00.000Z",
+      "occurredAt": "2026-12-10T14:53:21.000Z",
       "slots": {
-        "title": "Gesetz zur Änderung des Energiewirtschaftsgesetzes und weiterer energierechtlicher Vorschriften zur Umsetzung des Europäischen Gas- und Wasserstoff-Binnenmarktpakets",
+        "title": "Gesetz zur Fortentwicklung von Kassenaufzeichnungen und zur Bekämpfung von Steuerhinterziehung sowie zur weiteren Digitalisierung handels- und steuerrechtlicher Aufzeichnungen",
         "status": "Abstimmung steht bevor",
         "status_de": "Abstimmung steht bevor",
         "status_en": "Vote coming up"
       },
       "source": {
         "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/333129"
-      }
-    },
-    {
-      "id": "dip-340172-Überwiesen",
-      "templateId": "live_bill",
-      "severity": "medium",
-      "axes": [
-        "environment"
-      ],
-      "occurredAt": "2026-12-09T16:33:45.000Z",
-      "slots": {
-        "title": "Gesetz zur Ablösung des Abfallverbringungsgesetzes und zur Änderung weiterer Rechtsvorschriften",
-        "status": "Neuer Gesetzentwurf",
-        "status_de": "Neuer Gesetzentwurf",
-        "status_en": "New bill introduced"
-      },
-      "source": {
-        "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/340172"
-      }
-    },
-    {
-      "id": "dip-338361-Überwiesen",
-      "templateId": "live_bill",
-      "severity": "medium",
-      "axes": [
-        "environment",
-        "economy"
-      ],
-      "occurredAt": "2026-12-08T15:28:58.000Z",
-      "slots": {
-        "title": "Gesetz für einen planbaren, kosteneffizienten, netzverträglichen und marktorientierten Ausbau der erneuerbaren Energien im Stromsektor",
-        "status": "Neuer Gesetzentwurf",
-        "status_de": "Neuer Gesetzentwurf",
-        "status_en": "New bill introduced"
-      },
-      "source": {
-        "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/338361"
+        "url": "https://dip.bundestag.de/vorgang/-/340166"
       }
     },
     {
