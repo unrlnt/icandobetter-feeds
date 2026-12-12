@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "country": "de",
-  "generatedAt": "2026-12-11T05:56:17.484Z",
+  "generatedAt": "2026-12-12T01:35:25.471Z",
   "baseline": {
     "polls": {
       "cdu_csu": 0.203,
@@ -22,100 +22,101 @@
   },
   "events": [
     {
-      "id": "dip-338369-Beschlussempfehlung liegt vor",
+      "id": "dip-335448-Verabschiedet",
       "templateId": "live_bill",
       "severity": "medium",
       "axes": [
-        "foreign"
+        "environment"
       ],
-      "occurredAt": "2026-12-10T16:45:39.000Z",
+      "occurredAt": "2026-12-11T15:47:33.000Z",
       "slots": {
-        "title": "Gesetz zur Stärkung der Reserve (Reservestärkungsgesetz - ResStG)",
-        "status": "Abstimmung steht bevor",
-        "status_de": "Abstimmung steht bevor",
-        "status_en": "Vote coming up"
+        "title": "Siebzehntes Gesetz zur Änderung des Luftverkehrsgesetzes",
+        "status": "Gesetz beschlossen",
+        "status_de": "Gesetz beschlossen",
+        "status_en": "Bill passed"
       },
       "source": {
         "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/338369"
+        "url": "https://dip.bundestag.de/vorgang/-/335448"
       }
     },
     {
-      "id": "dip-335478-Beschlussempfehlung liegt vor",
+      "id": "dip-338331-Verabschiedet",
       "templateId": "live_bill",
       "severity": "medium",
       "axes": [
-        "welfare"
+        "economy",
+        "governance"
       ],
-      "occurredAt": "2026-12-10T15:15:43.000Z",
+      "occurredAt": "2026-12-11T15:34:06.000Z",
       "slots": {
-        "title": "Gesetz zur Modernisierung des Städtebau- und Raumordnungsrechts",
-        "status": "Abstimmung steht bevor",
-        "status_de": "Abstimmung steht bevor",
-        "status_en": "Vote coming up"
+        "title": "Gesetz zur Modernisierung und Digitalisierung der Arbeitsförderung",
+        "status": "Gesetz beschlossen",
+        "status_de": "Gesetz beschlossen",
+        "status_en": "Bill passed"
       },
       "source": {
         "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/335478"
+        "url": "https://dip.bundestag.de/vorgang/-/338331"
       }
     },
     {
-      "id": "dip-338373-Beschlussempfehlung liegt vor",
+      "id": "dip-341214-Überwiesen",
       "templateId": "live_bill",
       "severity": "medium",
       "axes": [
-        "welfare",
-        "economy"
+        "environment"
       ],
-      "occurredAt": "2026-12-10T15:11:41.000Z",
+      "occurredAt": "2026-12-11T15:19:46.000Z",
       "slots": {
-        "title": "Gesetz zur Vereinfachung und Fortentwicklung des Wohngeldgesetzes",
-        "status": "Abstimmung steht bevor",
-        "status_de": "Abstimmung steht bevor",
-        "status_en": "Vote coming up"
+        "title": "Gesetz zur Änderung des Konsumcannabisgesetzes - Abbau bürokratischer Hürden für Nutzhanf",
+        "status": "Neuer Gesetzentwurf",
+        "status_de": "Neuer Gesetzentwurf",
+        "status_en": "New bill introduced"
       },
       "source": {
         "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/338373"
+        "url": "https://dip.bundestag.de/vorgang/-/341214"
       }
     },
     {
-      "id": "dip-340168-Beschlussempfehlung liegt vor",
-      "templateId": "live_bill",
-      "severity": "medium",
-      "axes": [
-        "welfare"
-      ],
-      "occurredAt": "2026-12-10T14:57:14.000Z",
-      "slots": {
-        "title": "Gesetz zur Neuordnung der Pflegeversicherung (Pflegeneuordnungsgesetz)",
-        "status": "Abstimmung steht bevor",
-        "status_de": "Abstimmung steht bevor",
-        "status_en": "Vote coming up"
-      },
-      "source": {
-        "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/340168"
-      }
-    },
-    {
-      "id": "dip-340166-Beschlussempfehlung liegt vor",
+      "id": "dip-338342-Verabschiedet",
       "templateId": "live_bill",
       "severity": "medium",
       "axes": [
         "environment",
-        "economy"
+        "governance"
       ],
-      "occurredAt": "2026-12-10T14:53:21.000Z",
+      "occurredAt": "2026-12-11T15:17:12.000Z",
       "slots": {
-        "title": "Gesetz zur Fortentwicklung von Kassenaufzeichnungen und zur Bekämpfung von Steuerhinterziehung sowie zur weiteren Digitalisierung handels- und steuerrechtlicher Aufzeichnungen",
-        "status": "Abstimmung steht bevor",
-        "status_de": "Abstimmung steht bevor",
-        "status_en": "Vote coming up"
+        "title": "Gesetz für Bürokratierückbau im Bereich des Bundesministeriums für Landwirtschaft, Ernährung und Heimat sowie in weiteren Bereichen",
+        "status": "Gesetz beschlossen",
+        "status_de": "Gesetz beschlossen",
+        "status_en": "Bill passed"
       },
       "source": {
         "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/340166"
+        "url": "https://dip.bundestag.de/vorgang/-/338342"
+      }
+    },
+    {
+      "id": "dip-335477-Verabschiedet",
+      "templateId": "live_bill",
+      "severity": "medium",
+      "axes": [
+        "governance",
+        "economy"
+      ],
+      "occurredAt": "2026-12-11T14:50:57.000Z",
+      "slots": {
+        "title": "Erstes Unternehmensstatistikreformgesetz",
+        "status": "Gesetz beschlossen",
+        "status_de": "Gesetz beschlossen",
+        "status_en": "Bill passed"
+      },
+      "source": {
+        "name": "Deutscher Bundestag/Bundesrat – DIP",
+        "url": "https://dip.bundestag.de/vorgang/-/335477"
       }
     },
     {
