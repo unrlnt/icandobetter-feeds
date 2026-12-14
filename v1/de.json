@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "country": "de",
-  "generatedAt": "2026-12-14T03:49:41.984Z",
+  "generatedAt": "2026-12-14T20:59:34.221Z",
   "baseline": {
     "polls": {
       "cdu_csu": 0.202,
@@ -22,42 +22,81 @@
   },
   "events": [
     {
-      "id": "dip-335448-Verabschiedet",
+      "id": "dip-335813-Beschlussempfehlung liegt vor",
       "templateId": "live_bill",
       "severity": "medium",
       "axes": [
-        "environment"
+        "security",
+        "governance"
       ],
-      "occurredAt": "2026-12-11T15:47:33.000Z",
+      "occurredAt": "2026-12-14T12:41:28.000Z",
       "slots": {
-        "title": "Siebzehntes Gesetz zur Änderung des Luftverkehrsgesetzes",
-        "status": "Gesetz beschlossen",
-        "status_de": "Gesetz beschlossen",
-        "status_en": "Bill passed"
+        "title": "Gesetz zur Abschaffung des § 188 des Strafgesetzbuches (Meinungsfreiheits- und Demokratiestärkungsgesetz)",
+        "status": "Abstimmung steht bevor",
+        "status_de": "Abstimmung steht bevor",
+        "status_en": "Vote coming up"
       },
       "source": {
         "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/335448"
+        "url": "https://dip.bundestag.de/vorgang/-/335813"
       }
     },
     {
-      "id": "dip-338331-Verabschiedet",
+      "id": "dip-339504-Beschlussempfehlung liegt vor",
       "templateId": "live_bill",
       "severity": "medium",
       "axes": [
-        "economy",
-        "governance"
+        "security"
       ],
-      "occurredAt": "2026-12-11T15:34:06.000Z",
+      "occurredAt": "2026-12-14T12:22:37.000Z",
       "slots": {
-        "title": "Gesetz zur Modernisierung und Digitalisierung der Arbeitsförderung",
-        "status": "Gesetz beschlossen",
-        "status_de": "Gesetz beschlossen",
-        "status_en": "Bill passed"
+        "title": "Gesetz zur Änderung des Strafgesetzbuches - Neufassung des § 45",
+        "status": "Abstimmung steht bevor",
+        "status_de": "Abstimmung steht bevor",
+        "status_en": "Vote coming up"
       },
       "source": {
         "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/338331"
+        "url": "https://dip.bundestag.de/vorgang/-/339504"
+      }
+    },
+    {
+      "id": "dip-342560-Überwiesen",
+      "templateId": "live_bill",
+      "severity": "medium",
+      "axes": [
+        "governance"
+      ],
+      "occurredAt": "2026-12-14T12:12:59.000Z",
+      "slots": {
+        "title": "Gesetz zur Demokratisierung der Wahl des Bundespräsidenten (Bundespräsidentenwahl-Demokratisierungsgesetz)",
+        "status": "Neuer Gesetzentwurf",
+        "status_de": "Neuer Gesetzentwurf",
+        "status_en": "New bill introduced"
+      },
+      "source": {
+        "name": "Deutscher Bundestag/Bundesrat – DIP",
+        "url": "https://dip.bundestag.de/vorgang/-/342560"
+      }
+    },
+    {
+      "id": "dip-342559-Überwiesen",
+      "templateId": "live_bill",
+      "severity": "medium",
+      "axes": [
+        "security",
+        "environment"
+      ],
+      "occurredAt": "2026-12-14T12:12:59.000Z",
+      "slots": {
+        "title": "Gesetz zur Stärkung des Schutzes von Beschäftigten im öffentlichen Personennahverkehr und im Eisenbahnverkehr",
+        "status": "Neuer Gesetzentwurf",
+        "status_de": "Neuer Gesetzentwurf",
+        "status_en": "New bill introduced"
+      },
+      "source": {
+        "name": "Deutscher Bundestag/Bundesrat – DIP",
+        "url": "https://dip.bundestag.de/vorgang/-/342559"
       }
     },
     {
@@ -67,7 +106,7 @@
       "axes": [
         "environment"
       ],
-      "occurredAt": "2026-12-11T15:19:46.000Z",
+      "occurredAt": "2026-12-14T12:12:59.000Z",
       "slots": {
         "title": "Gesetz zur Änderung des Konsumcannabisgesetzes - Abbau bürokratischer Hürden für Nutzhanf",
         "status": "Neuer Gesetzentwurf",
@@ -77,46 +116,6 @@
       "source": {
         "name": "Deutscher Bundestag/Bundesrat – DIP",
         "url": "https://dip.bundestag.de/vorgang/-/341214"
-      }
-    },
-    {
-      "id": "dip-338342-Verabschiedet",
-      "templateId": "live_bill",
-      "severity": "medium",
-      "axes": [
-        "environment",
-        "governance"
-      ],
-      "occurredAt": "2026-12-11T15:17:12.000Z",
-      "slots": {
-        "title": "Gesetz für Bürokratierückbau im Bereich des Bundesministeriums für Landwirtschaft, Ernährung und Heimat sowie in weiteren Bereichen",
-        "status": "Gesetz beschlossen",
-        "status_de": "Gesetz beschlossen",
-        "status_en": "Bill passed"
-      },
-      "source": {
-        "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/338342"
-      }
-    },
-    {
-      "id": "dip-335477-Verabschiedet",
-      "templateId": "live_bill",
-      "severity": "medium",
-      "axes": [
-        "governance",
-        "economy"
-      ],
-      "occurredAt": "2026-12-11T14:50:57.000Z",
-      "slots": {
-        "title": "Erstes Unternehmensstatistikreformgesetz",
-        "status": "Gesetz beschlossen",
-        "status_de": "Gesetz beschlossen",
-        "status_en": "Bill passed"
-      },
-      "source": {
-        "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/335477"
       }
     },
     {
