@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "country": "hu",
-  "generatedAt": "2026-12-14T20:59:34.221Z",
+  "generatedAt": "2026-12-15T19:36:53.989Z",
   "baseline": {
     "polls": {
-      "tisza": 0.6583,
-      "fidesz": 0.2317,
-      "mihazank": 0.0867,
-      "dk": 0,
-      "mkkp": 0,
-      "other": 0.0233
+      "tisza": 0.6601,
+      "fidesz": 0.2509,
+      "mihazank": 0.0863,
+      "dk": 0.0011,
+      "mkkp": 0.0016,
+      "other": 0
     },
-    "pollsAsOf": "2026-12-14T20:59:34.221Z",
+    "pollsAsOf": "2026-12-15T19:36:53.989Z",
     "indicators": {
       "inflation": 2.4,
       "unemployment": 4.4,

@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
   "country": "de",
-  "generatedAt": "2026-12-14T20:59:34.221Z",
+  "generatedAt": "2026-12-15T19:36:53.989Z",
   "baseline": {
     "polls": {
-      "cdu_csu": 0.202,
-      "spd": 0.141,
-      "fdp": 0.0375,
-      "gruene": 0.1535,
-      "linke": 0.101,
-      "afd": 0.277,
-      "bsw": 0.03,
-      "other": 0.058
+      "cdu_csu": 0.2008,
+      "spd": 0.1404,
+      "fdp": 0.037,
+      "gruene": 0.1529,
+      "linke": 0.1009,
+      "afd": 0.2787,
+      "bsw": 0.0324,
+      "other": 0.057
     },
-    "pollsAsOf": "2026-12-13T00:00:00.000Z",
+    "pollsAsOf": "2026-12-15T00:00:00.000Z",
     "indicators": {
       "inflation": 2.7,
       "unemployment": 4.1,
@@ -22,100 +22,104 @@
   },
   "events": [
     {
-      "id": "dip-335813-Beschlussempfehlung liegt vor",
+      "id": "dip-341646-Überwiesen",
+      "templateId": "live_bill",
+      "severity": "medium",
+      "axes": [
+        "environment",
+        "economy"
+      ],
+      "occurredAt": "2026-12-15T15:52:33.000Z",
+      "slots": {
+        "title": "Gesetz zur Einführung einer Gasreserve zur Krisenvorsorge",
+        "status": "Neuer Gesetzentwurf",
+        "status_de": "Neuer Gesetzentwurf",
+        "status_en": "New bill introduced"
+      },
+      "source": {
+        "name": "Deutscher Bundestag/Bundesrat – DIP",
+        "url": "https://dip.bundestag.de/vorgang/-/341646"
+      }
+    },
+    {
+      "id": "dip-338341-Verabschiedet",
       "templateId": "live_bill",
       "severity": "medium",
       "axes": [
         "security",
-        "governance"
+        "foreign"
       ],
-      "occurredAt": "2026-12-14T12:41:28.000Z",
+      "occurredAt": "2026-12-15T15:01:35.000Z",
       "slots": {
-        "title": "Gesetz zur Abschaffung des § 188 des Strafgesetzbuches (Meinungsfreiheits- und Demokratiestärkungsgesetz)",
+        "title": "Gesetz zur Reform des Nachrichtendienstrechts",
+        "status": "Gesetz beschlossen",
+        "status_de": "Gesetz beschlossen",
+        "status_en": "Bill passed"
+      },
+      "source": {
+        "name": "Deutscher Bundestag/Bundesrat – DIP",
+        "url": "https://dip.bundestag.de/vorgang/-/338341"
+      }
+    },
+    {
+      "id": "dip-334154-Beschlussempfehlung liegt vor",
+      "templateId": "live_bill",
+      "severity": "medium",
+      "axes": [
+        "economy",
+        "society",
+        "welfare"
+      ],
+      "occurredAt": "2026-12-15T13:52:10.000Z",
+      "slots": {
+        "title": "Gesetz zur Verbesserung der Vereinbarkeit von Familie und Beruf durch klare Regelung des Freistellungs- und Entgeltfortzahlungsanspruchs bei Erkrankung der Kinder",
         "status": "Abstimmung steht bevor",
         "status_de": "Abstimmung steht bevor",
         "status_en": "Vote coming up"
       },
       "source": {
         "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/335813"
+        "url": "https://dip.bundestag.de/vorgang/-/334154"
       }
     },
     {
-      "id": "dip-339504-Beschlussempfehlung liegt vor",
+      "id": "dip-336643-Verabschiedet",
       "templateId": "live_bill",
       "severity": "medium",
       "axes": [
-        "security"
+        "environment",
+        "economy"
       ],
-      "occurredAt": "2026-12-14T12:22:37.000Z",
+      "occurredAt": "2026-12-15T12:18:56.000Z",
       "slots": {
-        "title": "Gesetz zur Änderung des Strafgesetzbuches - Neufassung des § 45",
-        "status": "Abstimmung steht bevor",
-        "status_de": "Abstimmung steht bevor",
-        "status_en": "Vote coming up"
+        "title": "Gesetz zur Beschleunigung der Umsetzung der Energieeffizienzrichtlinie",
+        "status": "Gesetz beschlossen",
+        "status_de": "Gesetz beschlossen",
+        "status_en": "Bill passed"
       },
       "source": {
         "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/339504"
+        "url": "https://dip.bundestag.de/vorgang/-/336643"
       }
     },
     {
-      "id": "dip-342560-Überwiesen",
+      "id": "dip-333129-Verabschiedet",
       "templateId": "live_bill",
       "severity": "medium",
       "axes": [
-        "governance"
+        "environment",
+        "economy"
       ],
-      "occurredAt": "2026-12-14T12:12:59.000Z",
+      "occurredAt": "2026-12-15T12:16:37.000Z",
       "slots": {
-        "title": "Gesetz zur Demokratisierung der Wahl des Bundespräsidenten (Bundespräsidentenwahl-Demokratisierungsgesetz)",
-        "status": "Neuer Gesetzentwurf",
-        "status_de": "Neuer Gesetzentwurf",
-        "status_en": "New bill introduced"
+        "title": "Gesetz zur Änderung des Energiewirtschaftsgesetzes und weiterer energierechtlicher Vorschriften zur Umsetzung des Europäischen Gas- und Wasserstoff-Binnenmarktpakets",
+        "status": "Gesetz beschlossen",
+        "status_de": "Gesetz beschlossen",
+        "status_en": "Bill passed"
       },
       "source": {
         "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/342560"
-      }
-    },
-    {
-      "id": "dip-342559-Überwiesen",
-      "templateId": "live_bill",
-      "severity": "medium",
-      "axes": [
-        "security",
-        "environment"
-      ],
-      "occurredAt": "2026-12-14T12:12:59.000Z",
-      "slots": {
-        "title": "Gesetz zur Stärkung des Schutzes von Beschäftigten im öffentlichen Personennahverkehr und im Eisenbahnverkehr",
-        "status": "Neuer Gesetzentwurf",
-        "status_de": "Neuer Gesetzentwurf",
-        "status_en": "New bill introduced"
-      },
-      "source": {
-        "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/342559"
-      }
-    },
-    {
-      "id": "dip-341214-Überwiesen",
-      "templateId": "live_bill",
-      "severity": "medium",
-      "axes": [
-        "environment"
-      ],
-      "occurredAt": "2026-12-14T12:12:59.000Z",
-      "slots": {
-        "title": "Gesetz zur Änderung des Konsumcannabisgesetzes - Abbau bürokratischer Hürden für Nutzhanf",
-        "status": "Neuer Gesetzentwurf",
-        "status_de": "Neuer Gesetzentwurf",
-        "status_en": "New bill introduced"
-      },
-      "source": {
-        "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/341214"
+        "url": "https://dip.bundestag.de/vorgang/-/333129"
       }
     },
     {
