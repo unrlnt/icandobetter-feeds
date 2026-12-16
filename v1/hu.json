@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "country": "hu",
-  "generatedAt": "2026-12-15T19:36:53.989Z",
+  "generatedAt": "2026-12-16T09:13:20.623Z",
   "baseline": {
     "polls": {
       "tisza": 0.6601,
@@ -11,7 +11,7 @@
       "mkkp": 0.0016,
       "other": 0
     },
-    "pollsAsOf": "2026-12-15T19:36:53.989Z",
+    "pollsAsOf": "2026-12-16T09:13:20.623Z",
     "indicators": {
       "inflation": 2.4,
       "unemployment": 4.4,

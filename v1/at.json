@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "country": "at",
-  "generatedAt": "2026-12-15T19:36:53.989Z",
+  "generatedAt": "2026-12-16T09:13:20.623Z",
   "baseline": {
     "polls": {
       "fpoe": 0.39,
@@ -11,7 +11,7 @@
       "gruene": 0.1233,
       "other": 0.065
     },
-    "pollsAsOf": "2026-12-15T19:36:53.989Z",
+    "pollsAsOf": "2026-12-16T09:13:20.623Z",
     "indicators": {
       "inflation": 3.1,
       "unemployment": 6.6,

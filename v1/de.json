@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "country": "de",
-  "generatedAt": "2026-12-15T19:36:53.989Z",
+  "generatedAt": "2026-12-16T09:13:20.623Z",
   "baseline": {
     "polls": {
       "cdu_csu": 0.2008,
@@ -21,6 +21,64 @@
     }
   },
   "events": [
+    {
+      "id": "dip-334568-Verabschiedet",
+      "templateId": "live_bill",
+      "severity": "medium",
+      "axes": [
+        "environment"
+      ],
+      "occurredAt": "2026-12-16T07:37:24.000Z",
+      "slots": {
+        "title": "Zweites Gesetz zur Änderung des Bundesbedarfsplangesetzes und weiterer Vorschriften",
+        "status": "Gesetz beschlossen",
+        "status_de": "Gesetz beschlossen",
+        "status_en": "Bill passed"
+      },
+      "source": {
+        "name": "Deutscher Bundestag/Bundesrat – DIP",
+        "url": "https://dip.bundestag.de/vorgang/-/334568"
+      }
+    },
+    {
+      "id": "dip-340166-Verabschiedet",
+      "templateId": "live_bill",
+      "severity": "medium",
+      "axes": [
+        "environment",
+        "economy"
+      ],
+      "occurredAt": "2026-12-16T07:35:33.000Z",
+      "slots": {
+        "title": "Gesetz zur Fortentwicklung von Kassenaufzeichnungen und zur Bekämpfung von Steuerhinterziehung sowie zur weiteren Digitalisierung handels- und steuerrechtlicher Aufzeichnungen sowie zur Änderung weite",
+        "status": "Gesetz beschlossen",
+        "status_de": "Gesetz beschlossen",
+        "status_en": "Bill passed"
+      },
+      "source": {
+        "name": "Deutscher Bundestag/Bundesrat – DIP",
+        "url": "https://dip.bundestag.de/vorgang/-/340166"
+      }
+    },
+    {
+      "id": "dip-338349-Verabschiedet",
+      "templateId": "live_bill",
+      "severity": "medium",
+      "axes": [
+        "economy"
+      ],
+      "occurredAt": "2026-12-16T07:33:20.000Z",
+      "slots": {
+        "title": "Jahressteuergesetz 2026",
+        "status": "Gesetz beschlossen",
+        "status_de": "Gesetz beschlossen",
+        "status_en": "Bill passed"
+      },
+      "source": {
+        "name": "Deutscher Bundestag/Bundesrat – DIP",
+        "url": "https://dip.bundestag.de/vorgang/-/338349"
+      }
+    },
     {
       "id": "dip-341646-Überwiesen",
       "templateId": "live_bill",
@@ -59,67 +117,6 @@
       "source": {
         "name": "Deutscher Bundestag/Bundesrat – DIP",
         "url": "https://dip.bundestag.de/vorgang/-/338341"
-      }
-    },
-    {
-      "id": "dip-334154-Beschlussempfehlung liegt vor",
-      "templateId": "live_bill",
-      "severity": "medium",
-      "axes": [
-        "economy",
-        "society",
-        "welfare"
-      ],
-      "occurredAt": "2026-12-15T13:52:10.000Z",
-      "slots": {
-        "title": "Gesetz zur Verbesserung der Vereinbarkeit von Familie und Beruf durch klare Regelung des Freistellungs- und Entgeltfortzahlungsanspruchs bei Erkrankung der Kinder",
-        "status": "Abstimmung steht bevor",
-        "status_de": "Abstimmung steht bevor",
-        "status_en": "Vote coming up"
-      },
-      "source": {
-        "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/334154"
-      }
-    },
-    {
-      "id": "dip-336643-Verabschiedet",
-      "templateId": "live_bill",
-      "severity": "medium",
-      "axes": [
-        "environment",
-        "economy"
-      ],
-      "occurredAt": "2026-12-15T12:18:56.000Z",
-      "slots": {
-        "title": "Gesetz zur Beschleunigung der Umsetzung der Energieeffizienzrichtlinie",
-        "status": "Gesetz beschlossen",
-        "status_de": "Gesetz beschlossen",
-        "status_en": "Bill passed"
-      },
-      "source": {
-        "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/336643"
-      }
-    },
-    {
-      "id": "dip-333129-Verabschiedet",
-      "templateId": "live_bill",
-      "severity": "medium",
-      "axes": [
-        "environment",
-        "economy"
-      ],
-      "occurredAt": "2026-12-15T12:16:37.000Z",
-      "slots": {
-        "title": "Gesetz zur Änderung des Energiewirtschaftsgesetzes und weiterer energierechtlicher Vorschriften zur Umsetzung des Europäischen Gas- und Wasserstoff-Binnenmarktpakets",
-        "status": "Gesetz beschlossen",
-        "status_de": "Gesetz beschlossen",
-        "status_en": "Bill passed"
-      },
-      "source": {
-        "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/333129"
       }
     },
     {
