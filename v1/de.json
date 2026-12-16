@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "country": "de",
-  "generatedAt": "2026-12-16T09:13:20.623Z",
+  "generatedAt": "2026-12-16T21:09:11.768Z",
   "baseline": {
     "polls": {
       "cdu_csu": 0.2008,
@@ -22,25 +22,6 @@
   },
   "events": [
     {
-      "id": "dip-334568-Verabschiedet",
-      "templateId": "live_bill",
-      "severity": "medium",
-      "axes": [
-        "environment"
-      ],
-      "occurredAt": "2026-12-16T07:37:24.000Z",
-      "slots": {
-        "title": "Zweites Gesetz zur Änderung des Bundesbedarfsplangesetzes und weiterer Vorschriften",
-        "status": "Gesetz beschlossen",
-        "status_de": "Gesetz beschlossen",
-        "status_en": "Bill passed"
-      },
-      "source": {
-        "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/334568"
-      }
-    },
-    {
       "id": "dip-340166-Verabschiedet",
       "templateId": "live_bill",
       "severity": "medium",
@@ -48,7 +29,7 @@
         "environment",
         "economy"
       ],
-      "occurredAt": "2026-12-16T07:35:33.000Z",
+      "occurredAt": "2026-12-16T14:51:34.000Z",
       "slots": {
         "title": "Gesetz zur Fortentwicklung von Kassenaufzeichnungen und zur Bekämpfung von Steuerhinterziehung sowie zur weiteren Digitalisierung handels- und steuerrechtlicher Aufzeichnungen sowie zur Änderung weite",
         "status": "Gesetz beschlossen",
@@ -61,62 +42,80 @@
       }
     },
     {
-      "id": "dip-338349-Verabschiedet",
+      "id": "dip-342560-Überwiesen",
       "templateId": "live_bill",
       "severity": "medium",
       "axes": [
-        "economy"
+        "governance"
       ],
-      "occurredAt": "2026-12-16T07:33:20.000Z",
+      "occurredAt": "2026-12-16T14:32:56.000Z",
       "slots": {
-        "title": "Jahressteuergesetz 2026",
-        "status": "Gesetz beschlossen",
-        "status_de": "Gesetz beschlossen",
-        "status_en": "Bill passed"
-      },
-      "source": {
-        "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/338349"
-      }
-    },
-    {
-      "id": "dip-341646-Überwiesen",
-      "templateId": "live_bill",
-      "severity": "medium",
-      "axes": [
-        "environment",
-        "economy"
-      ],
-      "occurredAt": "2026-12-15T15:52:33.000Z",
-      "slots": {
-        "title": "Gesetz zur Einführung einer Gasreserve zur Krisenvorsorge",
+        "title": "Gesetz zur Demokratisierung der Wahl des Bundespräsidenten (Bundespräsidentenwahl-Demokratisierungsgesetz)",
         "status": "Neuer Gesetzentwurf",
         "status_de": "Neuer Gesetzentwurf",
         "status_en": "New bill introduced"
       },
       "source": {
         "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/341646"
+        "url": "https://dip.bundestag.de/vorgang/-/342560"
       }
     },
     {
-      "id": "dip-338341-Verabschiedet",
+      "id": "dip-342559-Überwiesen",
       "templateId": "live_bill",
       "severity": "medium",
       "axes": [
         "security",
-        "foreign"
+        "environment"
       ],
-      "occurredAt": "2026-12-15T15:01:35.000Z",
+      "occurredAt": "2026-12-16T14:16:31.000Z",
       "slots": {
-        "title": "Gesetz zur Reform des Nachrichtendienstrechts",
-        "status": "Gesetz beschlossen",
-        "status_de": "Gesetz beschlossen",
-        "status_en": "Bill passed"
+        "title": "Gesetz zur Stärkung des Schutzes von Beschäftigten im öffentlichen Personennahverkehr und im Eisenbahnverkehr",
+        "status": "Neuer Gesetzentwurf",
+        "status_de": "Neuer Gesetzentwurf",
+        "status_en": "New bill introduced"
       },
       "source": {
         "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/338341"
+        "url": "https://dip.bundestag.de/vorgang/-/342559"
+      }
+    },
+    {
+      "id": "dip-338369-Beschlussempfehlung liegt vor",
+      "templateId": "live_bill",
+      "severity": "medium",
+      "axes": [
+        "foreign"
+      ],
+      "occurredAt": "2026-12-16T12:18:37.000Z",
+      "slots": {
+        "title": "Gesetz zur Stärkung der Reserve (Reservestärkungsgesetz - ResStG)",
+        "status": "Abstimmung steht bevor",
+        "status_de": "Abstimmung steht bevor",
+        "status_en": "Vote coming up"
+      },
+      "source": {
+        "name": "Deutscher Bundestag/Bundesrat – DIP",
+        "url": "https://dip.bundestag.de/vorgang/-/338369"
+      }
+    },
+    {
+      "id": "dip-341214-Überwiesen",
+      "templateId": "live_bill",
+      "severity": "medium",
+      "axes": [
+        "environment"
+      ],
+      "occurredAt": "2026-12-16T10:19:07.000Z",
+      "slots": {
+        "title": "Gesetz zur Änderung des Konsumcannabisgesetzes - Abbau bürokratischer Hürden für Nutzhanf",
+        "status": "Neuer Gesetzentwurf",
+        "status_de": "Neuer Gesetzentwurf",
+        "status_en": "New bill introduced"
+      },
+      "source": {
+        "name": "Deutscher Bundestag/Bundesrat – DIP",
+        "url": "https://dip.bundestag.de/vorgang/-/341214"
       }
     },
     {
