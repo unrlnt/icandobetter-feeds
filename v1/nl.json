@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "country": "nl",
-  "generatedAt": "2026-12-17T05:59:16.964Z",
+  "generatedAt": "2026-12-17T15:08:52.933Z",
   "baseline": {
     "polls": {
       "d66": 0.1228,
@@ -21,9 +21,9 @@
       "fiftyplus": 0.0324,
       "other": 0.0061
     },
-    "pollsAsOf": "2026-12-17T05:59:16.964Z",
+    "pollsAsOf": "2026-12-17T15:08:52.933Z",
     "indicators": {
-      "inflation": 3,
+      "inflation": 2.9,
       "unemployment": 4,
       "growth": 2.1
     }
@@ -39,7 +39,7 @@
       ],
       "occurredAt": "2026-12-01T00:00:00.000Z",
       "slots": {
-        "value": "3,0 %",
+        "value": "2,9 %",
         "previous": "3,3 %",
         "period": "2026-11"
       },

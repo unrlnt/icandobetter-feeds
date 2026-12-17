@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "country": "de",
-  "generatedAt": "2026-12-17T05:59:16.964Z",
+  "generatedAt": "2026-12-17T15:08:52.933Z",
   "baseline": {
     "polls": {
       "cdu_csu": 0.2008,
@@ -22,100 +22,101 @@
   },
   "events": [
     {
-      "id": "dip-340166-Verabschiedet",
-      "templateId": "live_bill",
-      "severity": "medium",
-      "axes": [
-        "environment",
-        "economy"
-      ],
-      "occurredAt": "2026-12-16T14:51:34.000Z",
-      "slots": {
-        "title": "Gesetz zur Fortentwicklung von Kassenaufzeichnungen und zur Bekämpfung von Steuerhinterziehung sowie zur weiteren Digitalisierung handels- und steuerrechtlicher Aufzeichnungen sowie zur Änderung weite",
-        "status": "Gesetz beschlossen",
-        "status_de": "Gesetz beschlossen",
-        "status_en": "Bill passed"
-      },
-      "source": {
-        "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/340166"
-      }
-    },
-    {
-      "id": "dip-342560-Überwiesen",
+      "id": "dip-329368-Beschlussempfehlung liegt vor",
       "templateId": "live_bill",
       "severity": "medium",
       "axes": [
         "governance"
       ],
-      "occurredAt": "2026-12-16T14:32:56.000Z",
+      "occurredAt": "2026-12-17T14:58:07.000Z",
       "slots": {
-        "title": "Gesetz zur Demokratisierung der Wahl des Bundespräsidenten (Bundespräsidentenwahl-Demokratisierungsgesetz)",
-        "status": "Neuer Gesetzentwurf",
-        "status_de": "Neuer Gesetzentwurf",
-        "status_en": "New bill introduced"
-      },
-      "source": {
-        "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/342560"
-      }
-    },
-    {
-      "id": "dip-342559-Überwiesen",
-      "templateId": "live_bill",
-      "severity": "medium",
-      "axes": [
-        "security",
-        "environment"
-      ],
-      "occurredAt": "2026-12-16T14:16:31.000Z",
-      "slots": {
-        "title": "Gesetz zur Stärkung des Schutzes von Beschäftigten im öffentlichen Personennahverkehr und im Eisenbahnverkehr",
-        "status": "Neuer Gesetzentwurf",
-        "status_de": "Neuer Gesetzentwurf",
-        "status_en": "New bill introduced"
-      },
-      "source": {
-        "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/342559"
-      }
-    },
-    {
-      "id": "dip-338369-Beschlussempfehlung liegt vor",
-      "templateId": "live_bill",
-      "severity": "medium",
-      "axes": [
-        "foreign"
-      ],
-      "occurredAt": "2026-12-16T12:18:37.000Z",
-      "slots": {
-        "title": "Gesetz zur Stärkung der Reserve (Reservestärkungsgesetz - ResStG)",
+        "title": "Gesetz zur Stärkung der Bürgerbeteiligung durch die Behandlung von Petitionen durch den Deutschen Bundestag (PetG)",
         "status": "Abstimmung steht bevor",
         "status_de": "Abstimmung steht bevor",
         "status_en": "Vote coming up"
       },
       "source": {
         "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/338369"
+        "url": "https://dip.bundestag.de/vorgang/-/329368"
       }
     },
     {
-      "id": "dip-341214-Überwiesen",
+      "id": "dip-338347-Beschlussempfehlung liegt vor",
       "templateId": "live_bill",
       "severity": "medium",
       "axes": [
+        "digital"
+      ],
+      "occurredAt": "2026-12-17T12:58:10.000Z",
+      "slots": {
+        "title": "Gesetz zur Änderung des Telekommunikationsgesetzes und zur Verbesserung der telekommunikationsrechtlichen Rahmenbedingungen für den Ausbau von Telekommunikationsnetzen",
+        "status": "Abstimmung steht bevor",
+        "status_de": "Abstimmung steht bevor",
+        "status_en": "Vote coming up"
+      },
+      "source": {
+        "name": "Deutscher Bundestag/Bundesrat – DIP",
+        "url": "https://dip.bundestag.de/vorgang/-/338347"
+      }
+    },
+    {
+      "id": "dip-340174-Beschlussempfehlung liegt vor",
+      "templateId": "live_bill",
+      "severity": "medium",
+      "axes": [
+        "governance",
         "environment"
       ],
-      "occurredAt": "2026-12-16T10:19:07.000Z",
+      "occurredAt": "2026-12-17T12:42:04.000Z",
       "slots": {
-        "title": "Gesetz zur Änderung des Konsumcannabisgesetzes - Abbau bürokratischer Hürden für Nutzhanf",
+        "title": "Gesetz zur Änderung der Finanzierung der Infrastrukturgesellschaft für Autobahnen und andere Bundesfernstraßen",
+        "status": "Abstimmung steht bevor",
+        "status_de": "Abstimmung steht bevor",
+        "status_en": "Vote coming up"
+      },
+      "source": {
+        "name": "Deutscher Bundestag/Bundesrat – DIP",
+        "url": "https://dip.bundestag.de/vorgang/-/340174"
+      }
+    },
+    {
+      "id": "dip-334473-Beschlussempfehlung liegt vor",
+      "templateId": "live_bill",
+      "severity": "medium",
+      "axes": [
+        "security",
+        "environment"
+      ],
+      "occurredAt": "2026-12-17T12:30:02.000Z",
+      "slots": {
+        "title": "Gesetz zur Änderung des Strafrechts - Umsetzung der Richtlinie (EU) 2024/1203 über den strafrechtlichen Schutz der Umwelt sowie zur Änderung der Zustellungspauschalen und Gebühren im Gesetz über Ordnu",
+        "status": "Abstimmung steht bevor",
+        "status_de": "Abstimmung steht bevor",
+        "status_en": "Vote coming up"
+      },
+      "source": {
+        "name": "Deutscher Bundestag/Bundesrat – DIP",
+        "url": "https://dip.bundestag.de/vorgang/-/334473"
+      }
+    },
+    {
+      "id": "dip-340170-Überwiesen",
+      "templateId": "live_bill",
+      "severity": "medium",
+      "axes": [
+        "society",
+        "security"
+      ],
+      "occurredAt": "2026-12-17T12:20:01.000Z",
+      "slots": {
+        "title": "Gesetz zur Verbesserung des Schutzes von Opfern häuslicher Gewalt im familiengerichtlichen Verfahren, zur Einrichtung eines Elektronischen Vollmachtsregisters und zur Änderung weiterer Vorschriften",
         "status": "Neuer Gesetzentwurf",
         "status_de": "Neuer Gesetzentwurf",
         "status_en": "New bill introduced"
       },
       "source": {
         "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/341214"
+        "url": "https://dip.bundestag.de/vorgang/-/340170"
       }
     },
     {
