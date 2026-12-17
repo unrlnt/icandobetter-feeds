@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "country": "de",
-  "generatedAt": "2026-12-17T15:08:52.933Z",
+  "generatedAt": "2026-12-17T20:36:53.412Z",
   "baseline": {
     "polls": {
       "cdu_csu": 0.2008,
@@ -21,6 +21,28 @@
     }
   },
   "events": [
+    {
+      "id": "dip-334567-Beschlussempfehlung liegt vor",
+      "templateId": "live_bill",
+      "severity": "medium",
+      "axes": [
+        "environment",
+        "society",
+        "security",
+        "welfare"
+      ],
+      "occurredAt": "2026-12-17T16:48:56.000Z",
+      "slots": {
+        "title": "Gesetz zur Änderung des Versorgungsausgleichsrechts",
+        "status": "Abstimmung steht bevor",
+        "status_de": "Abstimmung steht bevor",
+        "status_en": "Vote coming up"
+      },
+      "source": {
+        "name": "Deutscher Bundestag/Bundesrat – DIP",
+        "url": "https://dip.bundestag.de/vorgang/-/334567"
+      }
+    },
     {
       "id": "dip-329368-Beschlussempfehlung liegt vor",
       "templateId": "live_bill",
@@ -97,26 +119,6 @@
       "source": {
         "name": "Deutscher Bundestag/Bundesrat – DIP",
         "url": "https://dip.bundestag.de/vorgang/-/334473"
-      }
-    },
-    {
-      "id": "dip-340170-Überwiesen",
-      "templateId": "live_bill",
-      "severity": "medium",
-      "axes": [
-        "society",
-        "security"
-      ],
-      "occurredAt": "2026-12-17T12:20:01.000Z",
-      "slots": {
-        "title": "Gesetz zur Verbesserung des Schutzes von Opfern häuslicher Gewalt im familiengerichtlichen Verfahren, zur Einrichtung eines Elektronischen Vollmachtsregisters und zur Änderung weiterer Vorschriften",
-        "status": "Neuer Gesetzentwurf",
-        "status_de": "Neuer Gesetzentwurf",
-        "status_en": "New bill introduced"
-      },
-      "source": {
-        "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/340170"
       }
     },
     {
