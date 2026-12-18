@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
   "country": "uk",
-  "generatedAt": "2026-12-18T15:04:41.864Z",
+  "generatedAt": "2026-12-18T20:34:36.135Z",
   "baseline": {
     "polls": {
-      "lab": 0.2817,
-      "con": 0.215,
-      "reform": 0.215,
+      "lab": 0.2833,
+      "con": 0.2183,
+      "reform": 0.2117,
       "libdem": 0.0933,
-      "green": 0.0967,
-      "snp": 0.03,
-      "plaid": 0.0117,
-      "other": 0.0567
+      "green": 0.095,
+      "snp": 0.0267,
+      "plaid": 0.01,
+      "other": 0.0617
     },
-    "pollsAsOf": "2026-12-18T15:04:41.864Z",
+    "pollsAsOf": "2026-12-18T20:34:36.135Z",
     "indicators": {}
   },
   "events": [],
