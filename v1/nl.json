@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "country": "nl",
-  "generatedAt": "2026-12-17T20:36:53.412Z",
+  "generatedAt": "2026-12-18T05:30:15.344Z",
   "baseline": {
     "polls": {
       "d66": 0.1228,
@@ -21,10 +21,10 @@
       "fiftyplus": 0.0324,
       "other": 0.0061
     },
-    "pollsAsOf": "2026-12-17T20:36:53.412Z",
+    "pollsAsOf": "2026-12-18T05:30:15.344Z",
     "indicators": {
       "inflation": 2.9,
-      "unemployment": 4,
+      "unemployment": 4.2,
       "growth": 2.1
     }
   },
@@ -49,18 +49,18 @@
       }
     },
     {
-      "id": "eurostat-unemployment-nl-2026-10",
+      "id": "eurostat-unemployment-nl-2026-11",
       "templateId": "live_unemployment",
-      "severity": "low",
+      "severity": "medium",
       "axes": [
         "economy",
         "welfare"
       ],
-      "occurredAt": "2026-10-31T00:00:00.000Z",
+      "occurredAt": "2026-12-01T00:00:00.000Z",
       "slots": {
-        "value": "4,0 %",
+        "value": "4,2 %",
         "previous": "4,0 %",
-        "period": "2026-10"
+        "period": "2026-11"
       },
       "source": {
         "name": "Eurostat",
