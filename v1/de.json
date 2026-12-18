@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "country": "de",
-  "generatedAt": "2026-12-18T05:30:15.344Z",
+  "generatedAt": "2026-12-18T15:04:41.864Z",
   "baseline": {
     "polls": {
       "cdu_csu": 0.2008,
@@ -22,83 +22,42 @@
   },
   "events": [
     {
-      "id": "dip-334567-Beschlussempfehlung liegt vor",
+      "id": "dip-334559-Verabschiedet",
       "templateId": "live_bill",
       "severity": "medium",
       "axes": [
-        "environment",
-        "society",
-        "security",
-        "welfare"
+        "welfare",
+        "security"
       ],
-      "occurredAt": "2026-12-17T16:48:56.000Z",
+      "occurredAt": "2026-12-18T14:58:57.000Z",
       "slots": {
-        "title": "Gesetz zur Änderung des Versorgungsausgleichsrechts",
-        "status": "Abstimmung steht bevor",
-        "status_de": "Abstimmung steht bevor",
-        "status_en": "Vote coming up"
+        "title": "Gesetz zur Änderung des Rechts der Wohn- und Geschäftsraummiete sowie zur Änderung sozialrechtlicher Regelungen",
+        "status": "Gesetz beschlossen",
+        "status_de": "Gesetz beschlossen",
+        "status_en": "Bill passed"
       },
       "source": {
         "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/334567"
+        "url": "https://dip.bundestag.de/vorgang/-/334559"
       }
     },
     {
-      "id": "dip-329368-Beschlussempfehlung liegt vor",
+      "id": "dip-335474-Beschlussempfehlung liegt vor",
       "templateId": "live_bill",
       "severity": "medium",
       "axes": [
-        "governance"
+        "security"
       ],
-      "occurredAt": "2026-12-17T14:58:07.000Z",
+      "occurredAt": "2026-12-18T13:39:04.000Z",
       "slots": {
-        "title": "Gesetz zur Stärkung der Bürgerbeteiligung durch die Behandlung von Petitionen durch den Deutschen Bundestag (PetG)",
+        "title": "Gesetz zur Stärkung der strafrechtlichen Verfolgung des Menschenhandels und der sexuellen Ausbeutung sowie zur Umsetzung der Richtlinie (EU) 2024/1712",
         "status": "Abstimmung steht bevor",
         "status_de": "Abstimmung steht bevor",
         "status_en": "Vote coming up"
       },
       "source": {
         "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/329368"
-      }
-    },
-    {
-      "id": "dip-338347-Beschlussempfehlung liegt vor",
-      "templateId": "live_bill",
-      "severity": "medium",
-      "axes": [
-        "digital"
-      ],
-      "occurredAt": "2026-12-17T12:58:10.000Z",
-      "slots": {
-        "title": "Gesetz zur Änderung des Telekommunikationsgesetzes und zur Verbesserung der telekommunikationsrechtlichen Rahmenbedingungen für den Ausbau von Telekommunikationsnetzen",
-        "status": "Abstimmung steht bevor",
-        "status_de": "Abstimmung steht bevor",
-        "status_en": "Vote coming up"
-      },
-      "source": {
-        "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/338347"
-      }
-    },
-    {
-      "id": "dip-340174-Beschlussempfehlung liegt vor",
-      "templateId": "live_bill",
-      "severity": "medium",
-      "axes": [
-        "governance",
-        "environment"
-      ],
-      "occurredAt": "2026-12-17T12:42:04.000Z",
-      "slots": {
-        "title": "Gesetz zur Änderung der Finanzierung der Infrastrukturgesellschaft für Autobahnen und andere Bundesfernstraßen",
-        "status": "Abstimmung steht bevor",
-        "status_de": "Abstimmung steht bevor",
-        "status_en": "Vote coming up"
-      },
-      "source": {
-        "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/340174"
+        "url": "https://dip.bundestag.de/vorgang/-/335474"
       }
     },
     {
@@ -109,7 +68,7 @@
         "security",
         "environment"
       ],
-      "occurredAt": "2026-12-17T12:30:02.000Z",
+      "occurredAt": "2026-12-18T12:45:31.000Z",
       "slots": {
         "title": "Gesetz zur Änderung des Strafrechts - Umsetzung der Richtlinie (EU) 2024/1203 über den strafrechtlichen Schutz der Umwelt sowie zur Änderung der Zustellungspauschalen und Gebühren im Gesetz über Ordnu",
         "status": "Abstimmung steht bevor",
@@ -119,6 +78,45 @@
       "source": {
         "name": "Deutscher Bundestag/Bundesrat – DIP",
         "url": "https://dip.bundestag.de/vorgang/-/334473"
+      }
+    },
+    {
+      "id": "dip-329479-Beschlussempfehlung liegt vor",
+      "templateId": "live_bill",
+      "severity": "medium",
+      "axes": [
+        "security"
+      ],
+      "occurredAt": "2026-12-18T12:32:12.000Z",
+      "slots": {
+        "title": "Gesetz zur Umsetzung der Richtlinie (EU) 2024/1069 über den Schutz von Personen, die sich öffentlich beteiligen, vor offensichtlich unbegründeten Klagen oder missbräuchlichen Gerichtsverfahren",
+        "status": "Abstimmung steht bevor",
+        "status_de": "Abstimmung steht bevor",
+        "status_en": "Vote coming up"
+      },
+      "source": {
+        "name": "Deutscher Bundestag/Bundesrat – DIP",
+        "url": "https://dip.bundestag.de/vorgang/-/329479"
+      }
+    },
+    {
+      "id": "dip-334474-Beschlussempfehlung liegt vor",
+      "templateId": "live_bill",
+      "severity": "medium",
+      "axes": [
+        "security",
+        "digital"
+      ],
+      "occurredAt": "2026-12-18T11:25:12.000Z",
+      "slots": {
+        "title": "Gesetz zur Einführung einer IP-Adressspeicherung und Weiterentwicklung der Befugnisse zur Datenerhebung im Strafverfahren",
+        "status": "Abstimmung steht bevor",
+        "status_de": "Abstimmung steht bevor",
+        "status_en": "Vote coming up"
+      },
+      "source": {
+        "name": "Deutscher Bundestag/Bundesrat – DIP",
+        "url": "https://dip.bundestag.de/vorgang/-/334474"
       }
     },
     {
