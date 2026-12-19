@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
   "country": "de",
-  "generatedAt": "2026-12-18T20:34:36.135Z",
+  "generatedAt": "2026-12-19T05:21:36.012Z",
   "baseline": {
     "polls": {
       "cdu_csu": 0.2008,
-      "spd": 0.1404,
-      "fdp": 0.037,
-      "gruene": 0.1529,
-      "linke": 0.1009,
-      "afd": 0.2787,
+      "spd": 0.1394,
+      "fdp": 0.036,
+      "gruene": 0.1539,
+      "linke": 0.1019,
+      "afd": 0.2797,
       "bsw": 0.0324,
-      "other": 0.057
+      "other": 0.056
     },
-    "pollsAsOf": "2026-12-15T00:00:00.000Z",
+    "pollsAsOf": "2026-12-18T00:00:00.000Z",
     "indicators": {
       "inflation": 2.7,
       "unemployment": 4.1,
