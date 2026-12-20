@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "country": "at",
-  "generatedAt": "2026-12-20T14:36:49.286Z",
+  "generatedAt": "2026-12-20T20:08:05.675Z",
   "baseline": {
     "polls": {
       "fpoe": 0.39,
@@ -11,7 +11,7 @@
       "gruene": 0.1233,
       "other": 0.065
     },
-    "pollsAsOf": "2026-12-20T14:36:49.286Z",
+    "pollsAsOf": "2026-12-20T20:08:05.675Z",
     "indicators": {
       "inflation": 3,
       "unemployment": 6.6,
@@ -58,8 +58,79 @@
       }
     }
   ],
+  "regionalPlanned": [
+    {
+      "id": "at-oo-2027",
+      "regionId": "oo",
+      "expected": "2027",
+      "polls": {
+        "oevp": 0.29,
+        "fpoe": 0.315,
+        "spoe": 0.165,
+        "gruene": 0.15,
+        "neos": 0.0375,
+        "other": 0.0425
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Landtagswahl_in_Ober%C3%B6sterreich_2027"
+      }
+    },
+    {
+      "id": "at-ti-2027",
+      "regionId": "ti",
+      "expected": "2027",
+      "polls": {
+        "oevp": 0.29,
+        "fpoe": 0.28,
+        "spoe": 0.12,
+        "gruene": 0.105,
+        "neos": 0.045,
+        "other": 0.16
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Landtagswahl_in_Tirol_2027"
+      }
+    },
+    {
+      "id": "at-no-2028",
+      "regionId": "no",
+      "expected": "2028",
+      "polls": {
+        "oevp": 0.34,
+        "fpoe": 0.3,
+        "spoe": 0.19,
+        "gruene": 0.09,
+        "neos": 0.05,
+        "other": 0.03
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Landtagswahl_in_Nieder%C3%B6sterreich_2028"
+      }
+    },
+    {
+      "id": "at-kt-2028",
+      "regionId": "kt",
+      "expected": "2028",
+      "polls": {
+        "spoe": 0.34,
+        "fpoe": 0.27,
+        "oevp": 0.18,
+        "gruene": 0.04,
+        "neos": 0.03,
+        "other": 0.14
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Landtagswahl_in_K%C3%A4rnten_2028"
+      }
+    }
+  ],
   "attribution": [
     "Poll averages compiled from Wikipedia \"Opinion polling for the next Austrian legislative election\" (CC BY-SA 4.0) and the pollsters cited there",
-    "Source: Eurostat (prc_hicp_minr, une_rt_m, namq_10_gdp), processed by iCanDoBetter"
+    "Source: Eurostat (prc_hicp_minr, une_rt_m, namq_10_gdp), processed by iCanDoBetter",
+    "Regional elections: dates from Wikidata (CC0), polls and results from German Wikipedia (CC BY-SA)"
   ]
 }
