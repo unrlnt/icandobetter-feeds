@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "country": "at",
-  "generatedAt": "2026-12-20T20:08:05.675Z",
+  "generatedAt": "2026-12-20T23:38:13.826Z",
   "baseline": {
     "polls": {
       "fpoe": 0.39,
@@ -11,7 +11,7 @@
       "gruene": 0.1233,
       "other": 0.065
     },
-    "pollsAsOf": "2026-12-20T20:08:05.675Z",
+    "pollsAsOf": "2026-12-20T23:38:13.826Z",
     "indicators": {
       "inflation": 3,
       "unemployment": 6.6,
@@ -125,6 +125,32 @@
       "source": {
         "name": "Wikipedia",
         "url": "https://de.wikipedia.org/wiki/Landtagswahl_in_K%C3%A4rnten_2028"
+      }
+    },
+    {
+      "id": "at-stm-2029",
+      "regionId": "stm",
+      "expected": "2029",
+      "polls": {
+        "fpoe": 0.44,
+        "oevp": 0.17,
+        "spoe": 0.15,
+        "gruene": 0.11,
+        "neos": 0.04,
+        "other": 0.09
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Landtagswahl_in_der_Steiermark_2029"
+      }
+    },
+    {
+      "id": "at-vb-2029",
+      "regionId": "vb",
+      "expected": "2029",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Landtagswahl_in_Vorarlberg_2029"
       }
     }
   ],
