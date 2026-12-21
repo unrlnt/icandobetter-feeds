@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "country": "de",
-  "generatedAt": "2026-12-21T05:48:14.264Z",
+  "generatedAt": "2026-12-21T17:57:26.374Z",
   "baseline": {
     "polls": {
       "cdu_csu": 0.2018,
@@ -22,117 +22,118 @@
   },
   "events": [
     {
-      "id": "dip-334559-Verabschiedet",
+      "id": "dip-338355-Verabschiedet",
       "templateId": "live_bill",
       "severity": "medium",
       "axes": [
-        "welfare",
-        "security"
+        "security",
+        "governance"
       ],
-      "occurredAt": "2026-12-18T14:58:57.000Z",
+      "occurredAt": "2026-12-21T16:54:55.000Z",
       "slots": {
-        "title": "Gesetz zur Änderung des Rechts der Wohn- und Geschäftsraummiete sowie zur Änderung sozialrechtlicher Regelungen",
+        "title": "Gesetz über eine Beauftragte oder einen Beauftragten der Bundesregierung für die Anliegen von Betroffenen von terroristischen Straftaten im Inland (Bundesopferbeauftragtengesetz - BOpfBeG)",
         "status": "Gesetz beschlossen",
         "status_de": "Gesetz beschlossen",
         "status_en": "Bill passed",
-        "vorgang": "334559",
+        "vorgang": "338355",
         "initiative": "Bundesregierung",
         "initiators": "cdu_csu,spd",
         "outcome": "passed"
       },
       "source": {
         "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/334559"
+        "url": "https://dip.bundestag.de/vorgang/-/338355"
       }
     },
     {
-      "id": "dip-335474-Beschlussempfehlung liegt vor",
-      "templateId": "live_bill",
-      "severity": "medium",
-      "axes": [
-        "security"
-      ],
-      "occurredAt": "2026-12-18T13:39:04.000Z",
-      "slots": {
-        "title": "Gesetz zur Stärkung der strafrechtlichen Verfolgung des Menschenhandels und der sexuellen Ausbeutung sowie zur Umsetzung der Richtlinie (EU) 2024/1712",
-        "status": "Abstimmung steht bevor",
-        "status_de": "Abstimmung steht bevor",
-        "status_en": "Vote coming up",
-        "vorgang": "335474",
-        "initiative": "Bundesregierung",
-        "initiators": "cdu_csu,spd"
-      },
-      "source": {
-        "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/335474"
-      }
-    },
-    {
-      "id": "dip-334473-Beschlussempfehlung liegt vor",
-      "templateId": "live_bill",
-      "severity": "medium",
-      "axes": [
-        "security",
-        "environment"
-      ],
-      "occurredAt": "2026-12-18T12:45:31.000Z",
-      "slots": {
-        "title": "Gesetz zur Änderung des Strafrechts - Umsetzung der Richtlinie (EU) 2024/1203 über den strafrechtlichen Schutz der Umwelt sowie zur Änderung der Zustellungspauschalen und Gebühren im Gesetz über Ordnu",
-        "status": "Abstimmung steht bevor",
-        "status_de": "Abstimmung steht bevor",
-        "status_en": "Vote coming up",
-        "vorgang": "334473",
-        "initiative": "Bundesregierung",
-        "initiators": "cdu_csu,spd"
-      },
-      "source": {
-        "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/334473"
-      }
-    },
-    {
-      "id": "dip-329479-Beschlussempfehlung liegt vor",
-      "templateId": "live_bill",
-      "severity": "medium",
-      "axes": [
-        "security"
-      ],
-      "occurredAt": "2026-12-18T12:32:12.000Z",
-      "slots": {
-        "title": "Gesetz zur Umsetzung der Richtlinie (EU) 2024/1069 über den Schutz von Personen, die sich öffentlich beteiligen, vor offensichtlich unbegründeten Klagen oder missbräuchlichen Gerichtsverfahren",
-        "status": "Abstimmung steht bevor",
-        "status_de": "Abstimmung steht bevor",
-        "status_en": "Vote coming up",
-        "vorgang": "329479",
-        "initiative": "Bundesregierung",
-        "initiators": "cdu_csu,spd"
-      },
-      "source": {
-        "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/329479"
-      }
-    },
-    {
-      "id": "dip-334474-Beschlussempfehlung liegt vor",
+      "id": "dip-334474-Verabschiedet",
       "templateId": "live_bill",
       "severity": "medium",
       "axes": [
         "security",
         "digital"
       ],
-      "occurredAt": "2026-12-18T11:25:12.000Z",
+      "occurredAt": "2026-12-21T16:54:55.000Z",
       "slots": {
         "title": "Gesetz zur Einführung einer IP-Adressspeicherung und Weiterentwicklung der Befugnisse zur Datenerhebung im Strafverfahren",
+        "status": "Gesetz beschlossen",
+        "status_de": "Gesetz beschlossen",
+        "status_en": "Bill passed",
+        "vorgang": "334474",
+        "initiative": "Bundesregierung",
+        "initiators": "cdu_csu,spd",
+        "outcome": "passed"
+      },
+      "source": {
+        "name": "Deutscher Bundestag/Bundesrat – DIP",
+        "url": "https://dip.bundestag.de/vorgang/-/334474"
+      }
+    },
+    {
+      "id": "dip-333130-Verabschiedet",
+      "templateId": "live_bill",
+      "severity": "medium",
+      "axes": [
+        "welfare"
+      ],
+      "occurredAt": "2026-12-21T16:54:55.000Z",
+      "slots": {
+        "title": "Gesetz zur Stärkung von Medizinregistern und zur Verbesserung der Medizinregisterdatennutzung",
+        "status": "Gesetz beschlossen",
+        "status_de": "Gesetz beschlossen",
+        "status_en": "Bill passed",
+        "vorgang": "333130",
+        "initiative": "Bundesregierung",
+        "initiators": "cdu_csu,spd",
+        "outcome": "passed"
+      },
+      "source": {
+        "name": "Deutscher Bundestag/Bundesrat – DIP",
+        "url": "https://dip.bundestag.de/vorgang/-/333130"
+      }
+    },
+    {
+      "id": "dip-340172-Beschlussempfehlung liegt vor",
+      "templateId": "live_bill",
+      "severity": "medium",
+      "axes": [
+        "environment"
+      ],
+      "occurredAt": "2026-12-21T15:19:14.000Z",
+      "slots": {
+        "title": "Gesetz zur Ablösung des Abfallverbringungsgesetzes und zur Änderung weiterer Rechtsvorschriften",
         "status": "Abstimmung steht bevor",
         "status_de": "Abstimmung steht bevor",
         "status_en": "Vote coming up",
-        "vorgang": "334474",
+        "vorgang": "340172",
         "initiative": "Bundesregierung",
         "initiators": "cdu_csu,spd"
       },
       "source": {
         "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/334474"
+        "url": "https://dip.bundestag.de/vorgang/-/340172"
+      }
+    },
+    {
+      "id": "dip-342913-Überwiesen",
+      "templateId": "live_bill",
+      "severity": "medium",
+      "axes": [
+        "security"
+      ],
+      "occurredAt": "2026-12-21T10:37:02.000Z",
+      "slots": {
+        "title": "Gesetz über die Polizei beim Deutschen Bundestag (Bundestagspolizeigesetz - BTPolG)",
+        "status": "Neuer Gesetzentwurf",
+        "status_de": "Neuer Gesetzentwurf",
+        "status_en": "New bill introduced",
+        "vorgang": "342913",
+        "initiative": "Fraktion BÜNDNIS 90/DIE GRÜNEN, Fraktion der CDU/CSU, Fraktion der SPD",
+        "initiators": "gruene,cdu_csu,spd"
+      },
+      "source": {
+        "name": "Deutscher Bundestag/Bundesrat – DIP",
+        "url": "https://dip.bundestag.de/vorgang/-/342913"
       }
     },
     {
@@ -174,258 +175,9 @@
       }
     }
   ],
-  "regional": [
-    {
-      "id": "de-sl-2027",
-      "regionId": "sl",
-      "date": "2027-04-18",
-      "polls": {
-        "spd": 0.33,
-        "fdp": 0.03,
-        "gruene": 0.09,
-        "linke": 0.06,
-        "afd": 0.21,
-        "bsw": 0.03,
-        "cdu_csu": 0.2,
-        "other": 0.05
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://de.wikipedia.org/wiki/Wahl_zum_18._Landtag_des_Saarlandes"
-      }
-    },
-    {
-      "id": "de-sh-2027",
-      "regionId": "sh",
-      "date": "2027-04-18",
-      "polls": {
-        "spd": 0.13,
-        "fdp": 0.04,
-        "gruene": 0.19,
-        "linke": 0.05,
-        "afd": 0.16,
-        "cdu_csu": 0.33,
-        "other": 0.1
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://de.wikipedia.org/wiki/Landtagswahl_in_Schleswig-Holstein_2027"
-      }
-    },
-    {
-      "id": "de-nw-2027",
-      "regionId": "nw",
-      "date": "2027-04-25",
-      "polls": {
-        "spd": 0.16,
-        "fdp": 0.03,
-        "gruene": 0.17,
-        "linke": 0.07,
-        "afd": 0.18,
-        "bsw": 0.03,
-        "cdu_csu": 0.3,
-        "other": 0.06
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://de.wikipedia.org/wiki/Wahl_zum_19._Landtag_Nordrhein-Westfalen"
-      }
-    },
-    {
-      "id": "de-hb-2027",
-      "regionId": "hb",
-      "date": "2027-05-30",
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://de.wikipedia.org/wiki/Wahl_zur_22._Bremischen_B%C3%BCrgerschaft"
-      }
-    },
-    {
-      "id": "de-ni-2027",
-      "regionId": "ni",
-      "date": "2027-09-26",
-      "polls": {
-        "spd": 0.27,
-        "fdp": 0.04,
-        "gruene": 0.15,
-        "linke": 0.05,
-        "afd": 0.21,
-        "cdu_csu": 0.21,
-        "other": 0.07
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://de.wikipedia.org/wiki/Wahl_zum_20._Nieders%C3%A4chsischen_Landtag"
-      }
-    }
-  ],
-  "regionalPlanned": [
-    {
-      "id": "de-by-2028",
-      "regionId": "by",
-      "expected": "2028",
-      "polls": {
-        "spd": 0.07,
-        "fdp": 0.02,
-        "gruene": 0.14,
-        "linke": 0.04,
-        "afd": 0.2,
-        "bsw": 0.03,
-        "cdu_csu": 0.36,
-        "other": 0.14
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://de.wikipedia.org/wiki/Wahl_zum_20._Bayerischen_Landtag"
-      }
-    },
-    {
-      "id": "de-he-2028",
-      "regionId": "he",
-      "expected": "2028",
-      "polls": {
-        "spd": 0.15,
-        "fdp": 0.04,
-        "gruene": 0.16,
-        "linke": 0.07,
-        "afd": 0.23,
-        "cdu_csu": 0.25,
-        "other": 0.1
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://de.wikipedia.org/wiki/Wahl_zum_22._Hessischen_Landtag"
-      }
-    },
-    {
-      "id": "de-th-2029",
-      "regionId": "th",
-      "expected": "2029",
-      "polls": {
-        "spd": 0.08,
-        "gruene": 0.04,
-        "linke": 0.16,
-        "afd": 0.41,
-        "bsw": 0.06,
-        "cdu_csu": 0.18,
-        "other": 0.07
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://de.wikipedia.org/wiki/Wahl_zum_9._Th%C3%BCringer_Landtag"
-      }
-    },
-    {
-      "id": "de-sn-2029",
-      "regionId": "sn",
-      "expected": "2029",
-      "polls": {
-        "spd": 0.07,
-        "gruene": 0.06,
-        "linke": 0.09,
-        "afd": 0.41,
-        "bsw": 0.08,
-        "cdu_csu": 0.2,
-        "other": 0.09
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://de.wikipedia.org/wiki/Wahl_zum_9._S%C3%A4chsischen_Landtag"
-      }
-    },
-    {
-      "id": "de-bb-2029",
-      "regionId": "bb",
-      "expected": "2029",
-      "polls": {
-        "spd": 0.23,
-        "gruene": 0.07,
-        "linke": 0.1,
-        "afd": 0.38,
-        "bsw": 0.04,
-        "cdu_csu": 0.11,
-        "other": 0.07
-      },
-      "source": {
-        "name": "Wikipedia",
-        "url": "https://de.wikipedia.org/wiki/Wahl_zum_9._Landtag_von_Brandenburg"
-      }
-    }
-  ],
-  "regionalGovernments": {
-    "asOf": "2026-12-21",
-    "governments": {
-      "bw": [
-        "gruene",
-        "cdu_csu"
-      ],
-      "by": [
-        "cdu_csu",
-        "fw"
-      ],
-      "be": [
-        "cdu_csu",
-        "spd"
-      ],
-      "bb": [
-        "spd",
-        "cdu_csu"
-      ],
-      "hb": [
-        "spd",
-        "gruene",
-        "linke"
-      ],
-      "hh": [
-        "spd",
-        "gruene"
-      ],
-      "he": [
-        "cdu_csu",
-        "spd"
-      ],
-      "mv": [
-        "spd",
-        "linke",
-        "gruene"
-      ],
-      "ni": [
-        "spd",
-        "gruene"
-      ],
-      "nw": [
-        "cdu_csu",
-        "gruene"
-      ],
-      "rp": [
-        "cdu_csu",
-        "spd"
-      ],
-      "sl": [
-        "spd"
-      ],
-      "sn": [
-        "cdu_csu",
-        "spd"
-      ],
-      "st": [
-        "afd"
-      ],
-      "sh": [
-        "cdu_csu",
-        "gruene"
-      ],
-      "th": [
-        "cdu_csu",
-        "tg",
-        "spd"
-      ]
-    }
-  },
   "attribution": [
     "Poll data: DAWUM (dawum.de), ODC-ODbL",
     "Deutscher Bundestag/Bundesrat – DIP (dip.bundestag.de). Die Daten sind dort kostenfrei abrufbar; Titel unverändert, Einordnung durch iCanDoBetter.",
-    "Source: Eurostat (prc_hicp_minr, une_rt_m, namq_10_gdp), processed by iCanDoBetter",
-    "Regional elections: dates from Wikidata (CC0), regional polls from DAWUM (ODC-ODbL), results from German Wikipedia (CC BY-SA)"
+    "Source: Eurostat (prc_hicp_minr, une_rt_m, namq_10_gdp), processed by iCanDoBetter"
   ]
 }
