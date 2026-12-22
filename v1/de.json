@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
   "country": "de",
-  "generatedAt": "2026-12-21T17:57:26.374Z",
+  "generatedAt": "2026-12-22T02:11:28.923Z",
   "baseline": {
     "polls": {
-      "cdu_csu": 0.2018,
-      "spd": 0.1389,
-      "fdp": 0.0355,
-      "gruene": 0.1534,
-      "linke": 0.1019,
-      "afd": 0.2797,
-      "bsw": 0.0316,
-      "other": 0.0573
+      "cdu_csu": 0.2013,
+      "spd": 0.1379,
+      "fdp": 0.0365,
+      "gruene": 0.1544,
+      "linke": 0.1009,
+      "afd": 0.2807,
+      "bsw": 0.0324,
+      "other": 0.056
     },
-    "pollsAsOf": "2026-12-20T00:00:00.000Z",
+    "pollsAsOf": "2026-12-21T00:00:00.000Z",
     "indicators": {
       "inflation": 2.7,
       "unemployment": 4.1,
@@ -175,9 +175,258 @@
       }
     }
   ],
+  "regional": [
+    {
+      "id": "de-sl-2027",
+      "regionId": "sl",
+      "date": "2027-04-18",
+      "polls": {
+        "spd": 0.33,
+        "fdp": 0.03,
+        "gruene": 0.09,
+        "linke": 0.06,
+        "afd": 0.21,
+        "bsw": 0.03,
+        "cdu_csu": 0.2,
+        "other": 0.05
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Wahl_zum_18._Landtag_des_Saarlandes"
+      }
+    },
+    {
+      "id": "de-sh-2027",
+      "regionId": "sh",
+      "date": "2027-04-18",
+      "polls": {
+        "spd": 0.13,
+        "fdp": 0.04,
+        "gruene": 0.19,
+        "linke": 0.05,
+        "afd": 0.16,
+        "cdu_csu": 0.33,
+        "other": 0.1
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Landtagswahl_in_Schleswig-Holstein_2027"
+      }
+    },
+    {
+      "id": "de-nw-2027",
+      "regionId": "nw",
+      "date": "2027-04-25",
+      "polls": {
+        "spd": 0.16,
+        "fdp": 0.03,
+        "gruene": 0.17,
+        "linke": 0.07,
+        "afd": 0.18,
+        "bsw": 0.03,
+        "cdu_csu": 0.3,
+        "other": 0.06
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Wahl_zum_19._Landtag_Nordrhein-Westfalen"
+      }
+    },
+    {
+      "id": "de-hb-2027",
+      "regionId": "hb",
+      "date": "2027-05-30",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Wahl_zur_22._Bremischen_B%C3%BCrgerschaft"
+      }
+    },
+    {
+      "id": "de-ni-2027",
+      "regionId": "ni",
+      "date": "2027-09-26",
+      "polls": {
+        "spd": 0.27,
+        "fdp": 0.04,
+        "gruene": 0.15,
+        "linke": 0.05,
+        "afd": 0.21,
+        "cdu_csu": 0.21,
+        "other": 0.07
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Wahl_zum_20._Nieders%C3%A4chsischen_Landtag"
+      }
+    }
+  ],
+  "regionalPlanned": [
+    {
+      "id": "de-by-2028",
+      "regionId": "by",
+      "expected": "2028",
+      "polls": {
+        "spd": 0.07,
+        "fdp": 0.02,
+        "gruene": 0.14,
+        "linke": 0.04,
+        "afd": 0.2,
+        "bsw": 0.03,
+        "cdu_csu": 0.36,
+        "other": 0.14
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Wahl_zum_20._Bayerischen_Landtag"
+      }
+    },
+    {
+      "id": "de-he-2028",
+      "regionId": "he",
+      "expected": "2028",
+      "polls": {
+        "spd": 0.15,
+        "fdp": 0.04,
+        "gruene": 0.16,
+        "linke": 0.07,
+        "afd": 0.23,
+        "cdu_csu": 0.25,
+        "other": 0.1
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Wahl_zum_22._Hessischen_Landtag"
+      }
+    },
+    {
+      "id": "de-th-2029",
+      "regionId": "th",
+      "expected": "2029",
+      "polls": {
+        "spd": 0.08,
+        "gruene": 0.04,
+        "linke": 0.16,
+        "afd": 0.41,
+        "bsw": 0.06,
+        "cdu_csu": 0.18,
+        "other": 0.07
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Wahl_zum_9._Th%C3%BCringer_Landtag"
+      }
+    },
+    {
+      "id": "de-sn-2029",
+      "regionId": "sn",
+      "expected": "2029",
+      "polls": {
+        "spd": 0.07,
+        "gruene": 0.06,
+        "linke": 0.09,
+        "afd": 0.41,
+        "bsw": 0.08,
+        "cdu_csu": 0.2,
+        "other": 0.09
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Wahl_zum_9._S%C3%A4chsischen_Landtag"
+      }
+    },
+    {
+      "id": "de-bb-2029",
+      "regionId": "bb",
+      "expected": "2029",
+      "polls": {
+        "spd": 0.23,
+        "gruene": 0.07,
+        "linke": 0.1,
+        "afd": 0.38,
+        "bsw": 0.04,
+        "cdu_csu": 0.11,
+        "other": 0.07
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Wahl_zum_9._Landtag_von_Brandenburg"
+      }
+    }
+  ],
+  "regionalGovernments": {
+    "asOf": "2026-12-22",
+    "governments": {
+      "bw": [
+        "gruene",
+        "cdu_csu"
+      ],
+      "by": [
+        "cdu_csu",
+        "fw"
+      ],
+      "be": [
+        "cdu_csu",
+        "spd"
+      ],
+      "bb": [
+        "spd",
+        "cdu_csu"
+      ],
+      "hb": [
+        "spd",
+        "gruene",
+        "linke"
+      ],
+      "hh": [
+        "spd",
+        "gruene"
+      ],
+      "he": [
+        "cdu_csu",
+        "spd"
+      ],
+      "mv": [
+        "spd",
+        "linke",
+        "gruene"
+      ],
+      "ni": [
+        "spd",
+        "gruene"
+      ],
+      "nw": [
+        "cdu_csu",
+        "gruene"
+      ],
+      "rp": [
+        "cdu_csu",
+        "spd"
+      ],
+      "sl": [
+        "spd"
+      ],
+      "sn": [
+        "cdu_csu",
+        "spd"
+      ],
+      "st": [
+        "afd"
+      ],
+      "sh": [
+        "cdu_csu",
+        "gruene"
+      ],
+      "th": [
+        "cdu_csu",
+        "tg",
+        "spd"
+      ]
+    }
+  },
   "attribution": [
     "Poll data: DAWUM (dawum.de), ODC-ODbL",
     "Deutscher Bundestag/Bundesrat – DIP (dip.bundestag.de). Die Daten sind dort kostenfrei abrufbar; Titel unverändert, Einordnung durch iCanDoBetter.",
-    "Source: Eurostat (prc_hicp_minr, une_rt_m, namq_10_gdp), processed by iCanDoBetter"
+    "Source: Eurostat (prc_hicp_minr, une_rt_m, namq_10_gdp), processed by iCanDoBetter",
+    "Regional elections: dates from Wikidata (CC0), regional polls from DAWUM (ODC-ODbL), results from German Wikipedia (CC BY-SA)"
   ]
 }
