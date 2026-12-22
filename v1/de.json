@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "country": "de",
-  "generatedAt": "2026-12-22T02:11:28.923Z",
+  "generatedAt": "2026-12-22T11:41:51.129Z",
   "baseline": {
     "polls": {
       "cdu_csu": 0.2013,
@@ -22,92 +22,95 @@
   },
   "events": [
     {
-      "id": "dip-338355-Verabschiedet",
+      "id": "dip-335474-Verabschiedet",
       "templateId": "live_bill",
       "severity": "medium",
       "axes": [
-        "security",
-        "governance"
+        "security"
       ],
-      "occurredAt": "2026-12-21T16:54:55.000Z",
+      "occurredAt": "2026-12-22T10:31:25.000Z",
       "slots": {
-        "title": "Gesetz über eine Beauftragte oder einen Beauftragten der Bundesregierung für die Anliegen von Betroffenen von terroristischen Straftaten im Inland (Bundesopferbeauftragtengesetz - BOpfBeG)",
+        "title": "Gesetz zur Stärkung der strafrechtlichen Verfolgung des Menschenhandels und der sexuellen Ausbeutung sowie zur Umsetzung der Richtlinie (EU) 2024/1712",
         "status": "Gesetz beschlossen",
         "status_de": "Gesetz beschlossen",
         "status_en": "Bill passed",
-        "vorgang": "338355",
+        "vorgang": "335474",
         "initiative": "Bundesregierung",
         "initiators": "cdu_csu,spd",
         "outcome": "passed"
       },
       "source": {
         "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/338355"
+        "url": "https://dip.bundestag.de/vorgang/-/335474"
       }
     },
     {
-      "id": "dip-334474-Verabschiedet",
+      "id": "dip-334567-Verabschiedet",
       "templateId": "live_bill",
       "severity": "medium",
       "axes": [
+        "environment",
+        "society",
         "security",
-        "digital"
-      ],
-      "occurredAt": "2026-12-21T16:54:55.000Z",
-      "slots": {
-        "title": "Gesetz zur Einführung einer IP-Adressspeicherung und Weiterentwicklung der Befugnisse zur Datenerhebung im Strafverfahren",
-        "status": "Gesetz beschlossen",
-        "status_de": "Gesetz beschlossen",
-        "status_en": "Bill passed",
-        "vorgang": "334474",
-        "initiative": "Bundesregierung",
-        "initiators": "cdu_csu,spd",
-        "outcome": "passed"
-      },
-      "source": {
-        "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/334474"
-      }
-    },
-    {
-      "id": "dip-333130-Verabschiedet",
-      "templateId": "live_bill",
-      "severity": "medium",
-      "axes": [
         "welfare"
       ],
-      "occurredAt": "2026-12-21T16:54:55.000Z",
+      "occurredAt": "2026-12-22T10:30:10.000Z",
       "slots": {
-        "title": "Gesetz zur Stärkung von Medizinregistern und zur Verbesserung der Medizinregisterdatennutzung",
+        "title": "Gesetz zur Änderung des Versorgungsausgleichsrechts",
         "status": "Gesetz beschlossen",
         "status_de": "Gesetz beschlossen",
         "status_en": "Bill passed",
-        "vorgang": "333130",
+        "vorgang": "334567",
         "initiative": "Bundesregierung",
         "initiators": "cdu_csu,spd",
         "outcome": "passed"
       },
       "source": {
         "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/333130"
+        "url": "https://dip.bundestag.de/vorgang/-/334567"
       }
     },
     {
-      "id": "dip-340172-Beschlussempfehlung liegt vor",
+      "id": "dip-334473-Verabschiedet",
+      "templateId": "live_bill",
+      "severity": "medium",
+      "axes": [
+        "security",
+        "environment"
+      ],
+      "occurredAt": "2026-12-22T10:21:03.000Z",
+      "slots": {
+        "title": "Gesetz zur Änderung des Strafrechts - Umsetzung der Richtlinie (EU) 2024/1203 über den strafrechtlichen Schutz der Umwelt sowie zur Änderung der Zustellungspauschalen und Gebühren im Gesetz über Ordnu",
+        "status": "Gesetz beschlossen",
+        "status_de": "Gesetz beschlossen",
+        "status_en": "Bill passed",
+        "vorgang": "334473",
+        "initiative": "Bundesregierung",
+        "initiators": "cdu_csu,spd",
+        "outcome": "passed"
+      },
+      "source": {
+        "name": "Deutscher Bundestag/Bundesrat – DIP",
+        "url": "https://dip.bundestag.de/vorgang/-/334473"
+      }
+    },
+    {
+      "id": "dip-340172-Verabschiedet",
       "templateId": "live_bill",
       "severity": "medium",
       "axes": [
         "environment"
       ],
-      "occurredAt": "2026-12-21T15:19:14.000Z",
+      "occurredAt": "2026-12-22T10:19:41.000Z",
       "slots": {
         "title": "Gesetz zur Ablösung des Abfallverbringungsgesetzes und zur Änderung weiterer Rechtsvorschriften",
-        "status": "Abstimmung steht bevor",
-        "status_de": "Abstimmung steht bevor",
-        "status_en": "Vote coming up",
+        "status": "Gesetz beschlossen",
+        "status_de": "Gesetz beschlossen",
+        "status_en": "Bill passed",
         "vorgang": "340172",
         "initiative": "Bundesregierung",
-        "initiators": "cdu_csu,spd"
+        "initiators": "cdu_csu,spd",
+        "outcome": "passed"
       },
       "source": {
         "name": "Deutscher Bundestag/Bundesrat – DIP",
@@ -115,25 +118,26 @@
       }
     },
     {
-      "id": "dip-342913-Überwiesen",
+      "id": "dip-338369-Verabschiedet",
       "templateId": "live_bill",
       "severity": "medium",
       "axes": [
-        "security"
+        "foreign"
       ],
-      "occurredAt": "2026-12-21T10:37:02.000Z",
+      "occurredAt": "2026-12-22T10:17:31.000Z",
       "slots": {
-        "title": "Gesetz über die Polizei beim Deutschen Bundestag (Bundestagspolizeigesetz - BTPolG)",
-        "status": "Neuer Gesetzentwurf",
-        "status_de": "Neuer Gesetzentwurf",
-        "status_en": "New bill introduced",
-        "vorgang": "342913",
-        "initiative": "Fraktion BÜNDNIS 90/DIE GRÜNEN, Fraktion der CDU/CSU, Fraktion der SPD",
-        "initiators": "gruene,cdu_csu,spd"
+        "title": "Gesetz zur Stärkung der Reserve (Reservestärkungsgesetz - ResStG)",
+        "status": "Gesetz beschlossen",
+        "status_de": "Gesetz beschlossen",
+        "status_en": "Bill passed",
+        "vorgang": "338369",
+        "initiative": "Bundesregierung",
+        "initiators": "cdu_csu,spd",
+        "outcome": "passed"
       },
       "source": {
         "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/342913"
+        "url": "https://dip.bundestag.de/vorgang/-/338369"
       }
     },
     {
