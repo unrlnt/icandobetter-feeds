@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "country": "de",
-  "generatedAt": "2026-12-24T11:35:59.838Z",
+  "generatedAt": "2026-12-24T18:50:04.262Z",
   "baseline": {
     "polls": {
       "cdu_csu": 0.2023,
@@ -14,11 +14,7 @@
       "other": 0.056
     },
     "pollsAsOf": "2026-12-22T00:00:00.000Z",
-    "indicators": {
-      "inflation": 2.7,
-      "unemployment": 4.1,
-      "growth": 1.1
-    }
+    "indicators": {}
   },
   "events": [
     {
@@ -138,44 +134,6 @@
       "source": {
         "name": "Deutscher Bundestag/Bundesrat – DIP",
         "url": "https://dip.bundestag.de/vorgang/-/338369"
-      }
-    },
-    {
-      "id": "eurostat-inflation-de-2026-11",
-      "templateId": "live_inflation",
-      "severity": "low",
-      "axes": [
-        "economy",
-        "welfare"
-      ],
-      "occurredAt": "2026-12-01T00:00:00.000Z",
-      "slots": {
-        "value": "2,7 %",
-        "previous": "2,9 %",
-        "period": "2026-11"
-      },
-      "source": {
-        "name": "Eurostat",
-        "url": "https://ec.europa.eu/eurostat"
-      }
-    },
-    {
-      "id": "eurostat-unemployment-de-2026-10",
-      "templateId": "live_unemployment",
-      "severity": "low",
-      "axes": [
-        "economy",
-        "welfare"
-      ],
-      "occurredAt": "2026-10-31T00:00:00.000Z",
-      "slots": {
-        "value": "4,1 %",
-        "previous": "4,1 %",
-        "period": "2026-10"
-      },
-      "source": {
-        "name": "Eurostat",
-        "url": "https://ec.europa.eu/eurostat"
       }
     }
   ],
@@ -430,7 +388,6 @@
   "attribution": [
     "Poll data: DAWUM (dawum.de), ODC-ODbL",
     "Deutscher Bundestag/Bundesrat – DIP (dip.bundestag.de). Die Daten sind dort kostenfrei abrufbar; Titel unverändert, Einordnung durch iCanDoBetter.",
-    "Source: Eurostat (prc_hicp_minr, une_rt_m, namq_10_gdp), processed by iCanDoBetter",
     "Regional elections: dates from Wikidata (CC0), regional polls from DAWUM (ODC-ODbL), results from German Wikipedia (CC BY-SA)"
   ]
 }
