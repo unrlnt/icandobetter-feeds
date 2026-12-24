@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "country": "de",
-  "generatedAt": "2026-12-23T19:03:49.668Z",
+  "generatedAt": "2026-12-24T00:26:56.016Z",
   "baseline": {
     "polls": {
       "cdu_csu": 0.2023,
@@ -358,7 +358,7 @@
     }
   ],
   "regionalGovernments": {
-    "asOf": "2026-12-23",
+    "asOf": "2026-12-24",
     "governments": {
       "bw": [
         "gruene",

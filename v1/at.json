@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "country": "at",
-  "generatedAt": "2026-12-23T19:03:49.668Z",
+  "generatedAt": "2026-12-24T00:26:56.016Z",
   "baseline": {
     "polls": {
       "fpoe": 0.39,
@@ -11,7 +11,7 @@
       "gruene": 0.1217,
       "other": 0.065
     },
-    "pollsAsOf": "2026-12-23T19:03:49.668Z",
+    "pollsAsOf": "2026-12-24T00:26:56.016Z",
     "indicators": {
       "inflation": 3,
       "unemployment": 6.6,
@@ -114,14 +114,6 @@
       "id": "at-kt-2028",
       "regionId": "kt",
       "expected": "2028",
-      "polls": {
-        "spoe": 0.34,
-        "fpoe": 0.27,
-        "oevp": 0.18,
-        "gruene": 0.04,
-        "neos": 0.03,
-        "other": 0.14
-      },
       "source": {
         "name": "Wikipedia",
         "url": "https://de.wikipedia.org/wiki/Landtagswahl_in_K%C3%A4rnten_2028"
