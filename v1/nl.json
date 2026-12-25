@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "country": "nl",
-  "generatedAt": "2026-12-24T18:50:04.262Z",
+  "generatedAt": "2026-12-25T00:19:30.104Z",
   "baseline": {
     "polls": {
       "d66": 0.1221,
@@ -21,55 +21,11 @@
       "fiftyplus": 0.0324,
       "other": 0.0234
     },
-    "pollsAsOf": "2026-12-24T18:50:04.262Z",
-    "indicators": {
-      "inflation": 2.9,
-      "unemployment": 4.2,
-      "growth": 2.1
-    }
+    "pollsAsOf": "2026-12-25T00:19:30.104Z",
+    "indicators": {}
   },
-  "events": [
-    {
-      "id": "eurostat-inflation-nl-2026-11",
-      "templateId": "live_inflation",
-      "severity": "medium",
-      "axes": [
-        "economy",
-        "welfare"
-      ],
-      "occurredAt": "2026-12-01T00:00:00.000Z",
-      "slots": {
-        "value": "2,9 %",
-        "previous": "3,3 %",
-        "period": "2026-11"
-      },
-      "source": {
-        "name": "Eurostat",
-        "url": "https://ec.europa.eu/eurostat"
-      }
-    },
-    {
-      "id": "eurostat-unemployment-nl-2026-11",
-      "templateId": "live_unemployment",
-      "severity": "medium",
-      "axes": [
-        "economy",
-        "welfare"
-      ],
-      "occurredAt": "2026-12-01T00:00:00.000Z",
-      "slots": {
-        "value": "4,2 %",
-        "previous": "4,0 %",
-        "period": "2026-11"
-      },
-      "source": {
-        "name": "Eurostat",
-        "url": "https://ec.europa.eu/eurostat"
-      }
-    }
-  ],
+  "events": [],
   "attribution": [
-    "Poll averages compiled from Wikipedia \"Opinion polling for the next Dutch general election\" (CC BY-SA 4.0) and the pollsters cited there",
-    "Source: Eurostat (prc_hicp_minr, une_rt_m, namq_10_gdp), processed by iCanDoBetter"
+    "Poll averages compiled from Wikipedia \"Opinion polling for the next Dutch general election\" (CC BY-SA 4.0) and the pollsters cited there"
   ]
 }
