@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "country": "de",
-  "generatedAt": "2026-12-26T23:43:15.675Z",
+  "generatedAt": "2026-12-27T05:53:02.314Z",
   "baseline": {
     "polls": {
       "cdu_csu": 0.2023,
@@ -289,12 +289,12 @@
       "regionId": "he",
       "expected": "2028",
       "polls": {
-        "spd": 0.15,
-        "fdp": 0.04,
-        "gruene": 0.16,
-        "linke": 0.07,
-        "afd": 0.23,
         "cdu_csu": 0.25,
+        "afd": 0.23,
+        "spd": 0.15,
+        "gruene": 0.16,
+        "fdp": 0.04,
+        "linke": 0.07,
         "other": 0.1
       },
       "source": {
@@ -358,7 +358,7 @@
     }
   ],
   "regionalGovernments": {
-    "asOf": "2026-12-26",
+    "asOf": "2026-12-27",
     "governments": {
       "bw": [
         "gruene",

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "country": "at",
-  "generatedAt": "2026-12-26T23:43:15.675Z",
+  "generatedAt": "2026-12-27T05:53:02.314Z",
   "baseline": {
     "polls": {
       "fpoe": 0.39,
@@ -11,7 +11,7 @@
       "gruene": 0.1217,
       "other": 0.065
     },
-    "pollsAsOf": "2026-12-26T23:43:15.675Z",
+    "pollsAsOf": "2026-12-27T05:53:02.314Z",
     "indicators": {
       "inflation": 3,
       "unemployment": 6.6,
@@ -64,12 +64,12 @@
       "regionId": "oo",
       "expected": "2027",
       "polls": {
-        "oevp": 0.29,
-        "fpoe": 0.315,
-        "spoe": 0.165,
-        "gruene": 0.15,
-        "neos": 0.0375,
-        "other": 0.0425
+        "oevp": 0.32,
+        "fpoe": 0.31,
+        "spoe": 0.17,
+        "gruene": 0.13,
+        "neos": 0.045,
+        "other": 0.025
       },
       "source": {
         "name": "Wikipedia",
