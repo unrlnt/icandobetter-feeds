@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "country": "uk",
-  "generatedAt": "2026-12-29T12:40:12.683Z",
+  "generatedAt": "2026-12-29T22:14:58.333Z",
   "baseline": {
     "polls": {
       "lab": 0.2833,
@@ -13,7 +13,7 @@
       "plaid": 0.01,
       "other": 0.0533
     },
-    "pollsAsOf": "2026-12-29T12:40:12.683Z",
+    "pollsAsOf": "2026-12-29T22:14:58.333Z",
     "indicators": {}
   },
   "events": [
@@ -83,6 +83,118 @@
   ],
   "news": [
     {
+      "id": "wp-en-2026-12-29-d6f0074d86",
+      "publishedAt": "2026-12-29T12:00:00.000Z",
+      "lang": "en",
+      "category": "conflict",
+      "topic": "Haitian conflict",
+      "text": "The Ivory Coast deploys 750 military personnel to Haiti to join the United Nations Gang Suppression Force, marking the country's first military deployment outside of Africa.",
+      "axes": [
+        "security",
+        "foreign"
+      ],
+      "places": [],
+      "links": [
+        {
+          "name": "UPI",
+          "url": "https://www.upi.com/Top_News/World-News/2026/12/29/1671798559056/"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
+      },
+      "kind": "conflict"
+    },
+    {
+      "id": "wp-en-2026-12-29-4f988c68f9",
+      "publishedAt": "2026-12-29T12:00:00.000Z",
+      "lang": "en",
+      "category": "economy",
+      "text": "The Philippine labor and employment department, announcing its jurisdiction over a dispute involving AirAsia Philippines, suspends the airline's planned layoff of 235 employees on January 1, 2027, as well as a labor strike by the pilots' union scheduled on December 31.",
+      "axes": [
+        "economy"
+      ],
+      "places": [
+        {
+          "code": "ph",
+          "name": "Philippines"
+        }
+      ],
+      "links": [
+        {
+          "name": "Philippine Daily Inquirer",
+          "url": "https://newsinfo.inquirer.net/2365138/dole-steps-in-to-halt-airasia-layoffs-avert-dec-31-strike/"
+        },
+        {
+          "name": "The Philippine Star",
+          "url": "https://www.philstar.com/business/2026/12/29/2579839/dole-halts-airasia-philippines-job-cuts-bars-pilots-strike"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
+      },
+      "kind": "general"
+    },
+    {
+      "id": "wp-en-2026-12-29-acd807cce4",
+      "publishedAt": "2026-12-29T12:00:00.000Z",
+      "lang": "en",
+      "category": "disaster",
+      "topic": "2026–2027 El Niño event",
+      "text": "At least 23 people are killed when a record-breaking 75-hour continuous snowfall causes multiple snow avalanches and a rockslide in Jammu and Kashmir, India.",
+      "axes": [
+        "security"
+      ],
+      "places": [
+        {
+          "code": "in",
+          "name": "India"
+        }
+      ],
+      "links": [
+        {
+          "name": "India Today",
+          "url": "https://www.indiatoday.in/india/jammu-and-kashmir/story/kashmir-snowfall-16-dead-avalanches-rockslide-sonamarg-evacuations-3070566-2026-12-29"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
+      },
+      "kind": "disaster"
+    },
+    {
+      "id": "wp-en-2026-12-29-888a2fc720",
+      "publishedAt": "2026-12-29T12:00:00.000Z",
+      "lang": "en",
+      "category": "disaster",
+      "topic": "2026–2027 El Niño event",
+      "text": "The government of Tamil Nadu, India, which has a population of 77.6 million people, declares a state of emergency across all 38 districts due to widespread drought, and allocates Rs 6,000 crore (US$640.7 million) for relief efforts.",
+      "axes": [
+        "security",
+        "environment"
+      ],
+      "places": [
+        {
+          "code": "in",
+          "name": "India"
+        }
+      ],
+      "links": [
+        {
+          "name": "India Today",
+          "url": "https://www.indiatoday.in/india/tamil-nadu/story/tamil-nadu-drought-all-38-districts-rs-6000-crore-relief-ptag-3070606-2026-12-29"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
+      },
+      "kind": "disaster"
+    },
+    {
       "id": "wp-en-2026-12-29-07ec167e1c",
       "publishedAt": "2026-12-29T12:00:00.000Z",
       "lang": "en",
@@ -103,6 +215,115 @@
         "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
       },
       "kind": "disaster"
+    },
+    {
+      "id": "wp-en-2026-12-29-7e59a6f246",
+      "publishedAt": "2026-12-29T12:00:00.000Z",
+      "lang": "en",
+      "category": "law",
+      "text": "A Kyrgyz parliamentary committee advances a bill to prohibit surrogacy for foreign nationals and impose prison sentences of eight to 20 years for violations, following the discovery of 22 infants born through surrogacy at a residence in Bishkek.",
+      "axes": [
+        "security",
+        "governance"
+      ],
+      "places": [],
+      "links": [
+        {
+          "name": "AFP via France 24",
+          "url": "https://www.france24.com/en/live-news/20261229-kyrgyzstan-moves-to-tighten-laws-as-surrogacy-scandal-grips-country"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
+      },
+      "kind": "general"
+    },
+    {
+      "id": "wp-en-2026-12-29-4bca8f2b03",
+      "publishedAt": "2026-12-29T12:00:00.000Z",
+      "lang": "en",
+      "category": "politics",
+      "topic": "2026 Northern Cypriot parliamentary election",
+      "text": "Sıla Usar İncirli becomes the prime minister of Northern Cyprus, leading a coalition comprising the Republican Turkish Party and the Communal Democracy Party, the territory's first government since 2019 to support the reunification of Cyprus.",
+      "axes": [
+        "governance"
+      ],
+      "places": [],
+      "links": [
+        {
+          "name": "AFP via RFI",
+          "url": "https://www.rfi.fr/en/international-news/20261229-north-cyprus-new-pro-reunification-govt-takes-office"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
+      },
+      "kind": "general"
+    },
+    {
+      "id": "wp-en-2026-12-29-b0ab0bec31",
+      "publishedAt": "2026-12-29T12:00:00.000Z",
+      "lang": "en",
+      "category": "politics",
+      "topic": "2026 United States attack on Cuba",
+      "text": "Hundreds of people gather outside the United States embassy in Nicosia, Cyprus, to protest against the American military strikes on Cuba, condemning the intervention as a violation of the United Nations Charter and of Cuba's sovereignty.",
+      "axes": [
+        "governance"
+      ],
+      "places": [
+        {
+          "code": "us",
+          "name": "United States"
+        },
+        {
+          "code": "cu",
+          "name": "Cuba"
+        }
+      ],
+      "links": [
+        {
+          "name": "Cyprus Mail",
+          "url": "https://cyprus-mail.com/2026/12/29/protest-outside-us-embassy-against-strikes-on-cuba"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
+      },
+      "kind": "general"
+    },
+    {
+      "id": "wp-en-2026-12-29-13e542f5cb",
+      "publishedAt": "2026-12-29T12:00:00.000Z",
+      "lang": "en",
+      "category": "politics",
+      "text": "The 10th Jebtsundamba Khutuktu is formally enthroned as the reincarnation of the Jebtsundamba Khutuktu during a ceremony at Gandantegchinlen Monastery in Ulaanbaatar, Mongolia. In response, the government of China calls on the government of Mongolia to oppose the influence of the 14th Dalai Lama in the country.",
+      "axes": [
+        "governance"
+      ],
+      "places": [
+        {
+          "code": "cn",
+          "name": "China"
+        }
+      ],
+      "links": [
+        {
+          "name": "AFP",
+          "url": "https://www.afp.com/en/mongolia-enthrones-boy-buddhist-leader-risking-china-ire"
+        },
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/mongolia-buddhist-tibetan-spiritual-leader-bogd-4fc12cee3e64941ac0de39ee17a47a57"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
+      },
+      "kind": "general"
     },
     {
       "id": "wp-en-2026-12-28-c80d52d523",
@@ -320,12 +541,12 @@
       "kind": "conflict"
     },
     {
-      "id": "wp-en-2026-12-28-5e18ab7154",
+      "id": "wp-en-2026-12-28-250aaa8151",
       "publishedAt": "2026-12-28T12:00:00.000Z",
       "lang": "en",
       "category": "conflict",
       "topic": "2026 United States attack on Cuba",
-      "text": "Cuba severs diplomatic relations with the United States in response to the attacks, plus expelling U.S. personnel and suspending deportation flights.",
+      "text": "Cuba severs diplomatic relations with the United States in response to the attacks, and expels U.S. personnel and suspends deportation flights.",
       "axes": [
         "security",
         "foreign",
@@ -416,35 +637,6 @@
       "kind": "conflict"
     },
     {
-      "id": "wp-en-2026-12-28-d14550a5c2",
-      "publishedAt": "2026-12-28T12:00:00.000Z",
-      "lang": "en",
-      "category": "conflict",
-      "topic": "Sudanese civil war, Amhara war",
-      "text": "At least 23 civilians are killed and 33 others are injured in clashes between the Sudanese Armed Forces and Rapid Support Forces in and around Metemma, Amhara Region, Ethiopia. The Amhara Fano National Movement claims an unverified casualty count of over 102 killed and 160 injured.",
-      "axes": [
-        "security",
-        "foreign"
-      ],
-      "places": [
-        {
-          "code": "et",
-          "name": "Ethiopia"
-        }
-      ],
-      "links": [
-        {
-          "name": "Mereja",
-          "url": "https://mereja.com/index/840927"
-        }
-      ],
-      "source": {
-        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
-        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
-      },
-      "kind": "claim"
-    },
-    {
       "id": "wp-en-2026-12-28-a3bc44108a",
       "publishedAt": "2026-12-28T12:00:00.000Z",
       "lang": "en",
@@ -478,12 +670,41 @@
       "kind": "conflict"
     },
     {
-      "id": "wp-en-2026-12-28-2227055015",
+      "id": "wp-en-2026-12-28-d14550a5c2",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "lang": "en",
+      "category": "conflict",
+      "topic": "Sudanese civil war, Amhara war",
+      "text": "At least 23 civilians are killed and 33 others are injured in clashes between the Sudanese Armed Forces and Rapid Support Forces in and around Metemma, Amhara Region, Ethiopia. The Amhara Fano National Movement claims an unverified casualty count of over 102 killed and 160 injured.",
+      "axes": [
+        "security",
+        "foreign"
+      ],
+      "places": [
+        {
+          "code": "et",
+          "name": "Ethiopia"
+        }
+      ],
+      "links": [
+        {
+          "name": "Mereja",
+          "url": "https://mereja.com/index/840927"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
+      },
+      "kind": "claim"
+    },
+    {
+      "id": "wp-en-2026-12-28-ee71df1805",
       "publishedAt": "2026-12-28T12:00:00.000Z",
       "lang": "en",
       "category": "disaster",
       "topic": "2026 Lapai-Lambata truck crash",
-      "text": "At least 41 people are killed after a truck crashes along the Lapai–Lambata road in Niger State, Nigeria.",
+      "text": "At least 41 people are killed and over 70 more are injured after a truck crashes along the Lapai–Lambata road in Niger State, Nigeria.",
       "axes": [
         "security"
       ],
@@ -795,11 +1016,11 @@
       "kind": "general"
     },
     {
-      "id": "govuk-299feba544",
-      "publishedAt": "2026-12-29T12:32:56.000Z",
+      "id": "govuk-d7b3285a0b",
+      "publishedAt": "2026-12-29T21:45:00.000Z",
       "lang": "en",
       "category": "government",
-      "text": "Deep Drilling Screening Directions – 2026: Screening Directions",
+      "text": "UK Government position on US strikes on Cuba: 29 December: The UK Government has set out its position following US military strikes on Cuba on 28 December.",
       "axes": [
         "governance"
       ],
@@ -807,7 +1028,7 @@
       "links": [
         {
           "name": "GOV.UK",
-          "url": "https://www.gov.uk/government/publications/deep-drilling-screening-directions-2026"
+          "url": "https://www.gov.uk/government/news/uk-government-position-on-us-strikes-on-cuba-29-december"
         }
       ],
       "source": {
@@ -818,11 +1039,11 @@
       "national": true
     },
     {
-      "id": "govuk-115107d7a0",
-      "publishedAt": "2026-12-29T12:05:06.000Z",
+      "id": "govuk-3eeef49019",
+      "publishedAt": "2026-12-29T19:13:04.000Z",
       "lang": "en",
       "category": "government",
-      "text": "Mr G Kular v NHS England: 6005761/2024: Employment Tribunal decision.",
+      "text": "A year in employment: 400,000 more in work, new opportunities for young people and sick pay from day one: Almost 400,000 more people are in work, more young people are getting a first break, and up to 1.3 million workers can now take time off sick without losing out thanks to initiatives introduced this year.",
       "axes": [
         "governance"
       ],
@@ -830,7 +1051,7 @@
       "links": [
         {
           "name": "GOV.UK",
-          "url": "https://www.gov.uk/employment-tribunal-decisions/mr-g-kular-v-nhs-england-6005761-slash-2024"
+          "url": "https://www.gov.uk/government/news/a-year-in-employment-400000-more-in-work-new-opportunities-for-young-people-and-sick-pay-from-day-one"
         }
       ],
       "source": {
@@ -841,11 +1062,11 @@
       "national": true
     },
     {
-      "id": "govuk-25e69f1357",
-      "publishedAt": "2026-12-29T11:56:14.000Z",
+      "id": "govuk-09420c2643",
+      "publishedAt": "2026-12-29T18:48:38.000Z",
       "lang": "en",
       "category": "government",
-      "text": "Mrs A Nayak v Royal Mail Group Ltd: 6034474/2026: Employment Tribunal decision.",
+      "text": "Up to one million households access vital support thanks to government innovation – are you missing out?: Up to one million vulnerable households have benefited from easier access to reduced energy bills, cheaper broadband and other cost-of-living support, as a result of Government action to modernise public services.",
       "axes": [
         "governance"
       ],
@@ -853,7 +1074,7 @@
       "links": [
         {
           "name": "GOV.UK",
-          "url": "https://www.gov.uk/employment-tribunal-decisions/mrs-a-nayak-v-royal-mail-group-ltd-6034474-slash-2026"
+          "url": "https://www.gov.uk/government/news/up-to-one-million-households-access-vital-support-thanks-to-government-innovation-are-you-missing-out"
         }
       ],
       "source": {
