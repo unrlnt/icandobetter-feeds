@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "country": "hu",
-  "generatedAt": "2026-12-29T03:01:13.366Z",
+  "generatedAt": "2026-12-29T12:40:12.683Z",
   "baseline": {
     "polls": {
       "tisza": 0.667,
@@ -11,7 +11,7 @@
       "mkkp": 0.0017,
       "other": 0
     },
-    "pollsAsOf": "2026-12-29T03:01:13.366Z",
+    "pollsAsOf": "2026-12-29T12:40:12.683Z",
     "indicators": {
       "inflation": 2.6,
       "unemployment": 4.4,
@@ -60,6 +60,28 @@
   ],
   "news": [
     {
+      "id": "wp-en-2026-12-29-07ec167e1c",
+      "publishedAt": "2026-12-29T12:00:00.000Z",
+      "lang": "en",
+      "category": "disaster",
+      "text": "Four people are killed and twelve others are injured when a bus collides with a truck in Nadi, Ba Province, Fiji.",
+      "axes": [
+        "security"
+      ],
+      "places": [],
+      "links": [
+        {
+          "name": "Fiji Times",
+          "url": "https://www.fijitimes.com.fj/four-dead-12-critically-injured-in-nadi-bus-and-truck-accident/"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
+      },
+      "kind": "disaster"
+    },
+    {
       "id": "wp-en-2026-12-28-c80d52d523",
       "publishedAt": "2026-12-28T12:00:00.000Z",
       "lang": "en",
@@ -93,12 +115,12 @@
       "kind": "conflict"
     },
     {
-      "id": "wp-en-2026-12-28-a4b7e553b4",
+      "id": "wp-en-2026-12-28-d4d5e1e964",
       "publishedAt": "2026-12-28T12:00:00.000Z",
       "lang": "en",
       "category": "conflict",
       "topic": "Houthi–Saudi conflict",
-      "text": "The Houthi-run Saba News Agency reports that over ten people were killed and several others wounded in a Saudi Arabian attack in Mocha, Yemen.",
+      "text": "The Houthi-run Saba News Agency reports that 28 people were killed, twelve were wounded and several others are missing following a Saudi Arabian airstrike in Mocha, Yemen.",
       "axes": [
         "security",
         "foreign"
@@ -433,6 +455,62 @@
       "kind": "conflict"
     },
     {
+      "id": "wp-en-2026-12-28-2227055015",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "lang": "en",
+      "category": "disaster",
+      "topic": "2026 Lapai-Lambata truck crash",
+      "text": "At least 41 people are killed after a truck crashes along the Lapai–Lambata road in Niger State, Nigeria.",
+      "axes": [
+        "security"
+      ],
+      "places": [
+        {
+          "code": "ng",
+          "name": "Nigeria"
+        }
+      ],
+      "links": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/africa/truck-crash-kills-least-41-nigeria-2026-12-29/"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
+      },
+      "kind": "disaster"
+    },
+    {
+      "id": "wp-en-2026-12-28-c17afffb0e",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "lang": "en",
+      "category": "disaster",
+      "topic": "2026 XEJet Embraer ERJ-145 crash",
+      "text": "Four occupants are killed and the remaining survivor is injured after a Embraer 145 crashes near the Sam Mbakwe Airport, Owerri, Nigeria.",
+      "axes": [
+        "security"
+      ],
+      "places": [
+        {
+          "code": "ng",
+          "name": "Nigeria"
+        }
+      ],
+      "links": [
+        {
+          "name": "The Punch",
+          "url": "https://punchng.com/just-in-owerri-aircraft-crash-death-toll-rises-to-four-one-survives/"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
+      },
+      "kind": "disaster"
+    },
+    {
       "id": "wp-en-2026-12-28-aeda54e776",
       "publishedAt": "2026-12-28T12:00:00.000Z",
       "lang": "en",
@@ -460,11 +538,60 @@
       "kind": "disaster"
     },
     {
-      "id": "wp-en-2026-12-28-feedf35c22",
+      "id": "wp-en-2026-12-28-8a8ca11836",
       "publishedAt": "2026-12-28T12:00:00.000Z",
       "lang": "en",
       "category": "disaster",
-      "text": "Two people are killed and at least ten others are missing following a residential building collapse in Leverkusen, North Rhine-Westphalia, Germany.",
+      "text": "Three people are killed and 34 others are injured in a head-on collision between two government buses in Sriperumbudur, Tamil Nadu, India.",
+      "axes": [
+        "security"
+      ],
+      "places": [
+        {
+          "code": "in",
+          "name": "India"
+        }
+      ],
+      "links": [
+        {
+          "name": "The New Indian Express",
+          "url": "https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/28/three-killed-34-injured-after-government-buses-collide-near-sriperumbudur-in-kanchipuram-district"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
+      },
+      "kind": "disaster"
+    },
+    {
+      "id": "wp-en-2026-12-28-b1fdb7a79e",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "lang": "en",
+      "category": "disaster",
+      "text": "Three people are killed and 22 others are injured when a bus overturns in El Menia, Algeria.",
+      "axes": [
+        "security"
+      ],
+      "places": [],
+      "links": [
+        {
+          "name": "NessmaTV",
+          "url": "https://www.nessma.tv/en/world/actu/algeria-three-dead-and-22-injured-in-bus-rollover/613478"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
+      },
+      "kind": "disaster"
+    },
+    {
+      "id": "wp-en-2026-12-28-3ddc2e8d7d",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "lang": "en",
+      "category": "disaster",
+      "text": "Two people are killed and ten others are missing following a residential building collapse in Leverkusen, North Rhine-Westphalia, Germany.",
       "axes": [
         "security"
       ],
@@ -643,11 +770,81 @@
         "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
       },
       "kind": "general"
+    },
+    {
+      "id": "ksh-6cae78f2e9",
+      "publishedAt": "2026-12-29T12:40:12.683Z",
+      "lang": "hu",
+      "category": "statistics",
+      "text": "A bruttó átlagkereset 745 900 forint volt; Keresetek, 2026. október",
+      "axes": [
+        "welfare"
+      ],
+      "places": [],
+      "links": [
+        {
+          "name": "KSH",
+          "url": "https://www.ksh.hu/gyorstajekoztatok/ker/ker2610.html"
+        }
+      ],
+      "source": {
+        "name": "Központi Statisztikai Hivatal (KSH)",
+        "url": "https://www.ksh.hu"
+      },
+      "kind": "general",
+      "national": true
+    },
+    {
+      "id": "ksh-613b2aeda1",
+      "publishedAt": "2026-12-29T12:40:12.683Z",
+      "lang": "hu",
+      "category": "statistics",
+      "text": "5439 gyermek született, és 9925 fő vesztette életét; Népmozgalom, 2026. november",
+      "axes": [
+        "society"
+      ],
+      "places": [],
+      "links": [
+        {
+          "name": "KSH",
+          "url": "https://www.ksh.hu/gyorstajekoztatok/nep/nep2611.html"
+        }
+      ],
+      "source": {
+        "name": "Központi Statisztikai Hivatal (KSH)",
+        "url": "https://www.ksh.hu"
+      },
+      "kind": "general",
+      "national": true
+    },
+    {
+      "id": "ksh-169667a7f4",
+      "publishedAt": "2026-12-29T12:40:12.683Z",
+      "lang": "hu",
+      "category": "statistics",
+      "text": "Az előző év azonos időszakához mérten 9,1, az előző hónaphoz képest 2,8%-kal nőtt az ipari termelés; Ipar, 2026. október (második becslés)",
+      "axes": [
+        "economy"
+      ],
+      "places": [],
+      "links": [
+        {
+          "name": "KSH",
+          "url": "https://www.ksh.hu/gyorstajekoztatok/ipa/ipa2610.html"
+        }
+      ],
+      "source": {
+        "name": "Központi Statisztikai Hivatal (KSH)",
+        "url": "https://www.ksh.hu"
+      },
+      "kind": "general",
+      "national": true
     }
   ],
   "attribution": [
     "Poll averages compiled from Wikipedia \"Opinion polling for the 2030 Hungarian parliamentary election\" (CC BY-SA 4.0) and the pollsters cited there",
     "Source: Eurostat (prc_hicp_minr, une_rt_m, namq_10_gdp), processed by iCanDoBetter",
-    "Nachrichten-Zusammenfassungen: Wikipedia (Portal:Current events; Hauptseite „In den Nachrichten“), CC BY-SA 4.0, Markup entfernt."
+    "Nachrichten-Zusammenfassungen: Wikipedia (Portal:Current events; Hauptseite „In den Nachrichten“), CC BY-SA 4.0, Markup entfernt.",
+    "Központi Statisztikai Hivatal (KSH): nur Überschriften und Links."
   ]
 }

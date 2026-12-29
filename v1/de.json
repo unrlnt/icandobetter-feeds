@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "country": "de",
-  "generatedAt": "2026-12-29T03:01:13.366Z",
+  "generatedAt": "2026-12-29T12:40:12.683Z",
   "baseline": {
     "polls": {
       "cdu_csu": 0.2023,
@@ -42,102 +42,6 @@
       "source": {
         "name": "Deutscher Bundestag/Bundesrat – DIP",
         "url": "https://dip.bundestag.de/vorgang/-/338369"
-      }
-    },
-    {
-      "id": "dip-335474-Verabschiedet",
-      "templateId": "live_bill",
-      "severity": "medium",
-      "axes": [
-        "security"
-      ],
-      "occurredAt": "2026-12-22T10:31:25.000Z",
-      "slots": {
-        "title": "Gesetz zur Stärkung der strafrechtlichen Verfolgung des Menschenhandels und der sexuellen Ausbeutung sowie zur Umsetzung der Richtlinie (EU) 2024/1712",
-        "status": "Gesetz beschlossen",
-        "status_de": "Gesetz beschlossen",
-        "status_en": "Bill passed",
-        "vorgang": "335474",
-        "initiative": "Bundesregierung",
-        "initiators": "cdu_csu,spd",
-        "outcome": "passed"
-      },
-      "source": {
-        "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/335474"
-      }
-    },
-    {
-      "id": "dip-334567-Verabschiedet",
-      "templateId": "live_bill",
-      "severity": "medium",
-      "axes": [
-        "environment",
-        "society",
-        "security",
-        "welfare"
-      ],
-      "occurredAt": "2026-12-22T10:30:10.000Z",
-      "slots": {
-        "title": "Gesetz zur Änderung des Versorgungsausgleichsrechts",
-        "status": "Gesetz beschlossen",
-        "status_de": "Gesetz beschlossen",
-        "status_en": "Bill passed",
-        "vorgang": "334567",
-        "initiative": "Bundesregierung",
-        "initiators": "cdu_csu,spd",
-        "outcome": "passed"
-      },
-      "source": {
-        "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/334567"
-      }
-    },
-    {
-      "id": "dip-334473-Verabschiedet",
-      "templateId": "live_bill",
-      "severity": "medium",
-      "axes": [
-        "security",
-        "environment"
-      ],
-      "occurredAt": "2026-12-22T10:21:03.000Z",
-      "slots": {
-        "title": "Gesetz zur Änderung des Strafrechts - Umsetzung der Richtlinie (EU) 2024/1203 über den strafrechtlichen Schutz der Umwelt sowie zur Änderung der Zustellungspauschalen und Gebühren im Gesetz über Ordnu",
-        "status": "Gesetz beschlossen",
-        "status_de": "Gesetz beschlossen",
-        "status_en": "Bill passed",
-        "vorgang": "334473",
-        "initiative": "Bundesregierung",
-        "initiators": "cdu_csu,spd",
-        "outcome": "passed"
-      },
-      "source": {
-        "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/334473"
-      }
-    },
-    {
-      "id": "dip-340172-Verabschiedet",
-      "templateId": "live_bill",
-      "severity": "medium",
-      "axes": [
-        "environment"
-      ],
-      "occurredAt": "2026-12-22T10:19:41.000Z",
-      "slots": {
-        "title": "Gesetz zur Ablösung des Abfallverbringungsgesetzes und zur Änderung weiterer Rechtsvorschriften",
-        "status": "Gesetz beschlossen",
-        "status_de": "Gesetz beschlossen",
-        "status_en": "Bill passed",
-        "vorgang": "340172",
-        "initiative": "Bundesregierung",
-        "initiators": "cdu_csu,spd",
-        "outcome": "passed"
-      },
-      "source": {
-        "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/340172"
       }
     },
     {
@@ -560,6 +464,54 @@
   },
   "news": [
     {
+      "id": "dip-question-341365",
+      "publishedAt": "2026-12-29T12:30:27.000Z",
+      "lang": "de",
+      "category": "parliament",
+      "topic": "Vergabeverfahren bei Aufträgen der Deutschen Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH in Kambodscha",
+      "text": "Die Bundesregierung hat eine Kleine Anfrage der Fraktion AfD beantwortet: „Vergabeverfahren bei Aufträgen der Deutschen Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH in Kambodscha“",
+      "axes": [
+        "foreign"
+      ],
+      "places": [],
+      "links": [
+        {
+          "name": "DIP",
+          "url": "https://dip.bundestag.de/vorgang/-/341365"
+        }
+      ],
+      "source": {
+        "name": "Deutscher Bundestag/Bundesrat – DIP",
+        "url": "https://dip.bundestag.de/vorgang/-/341365"
+      },
+      "kind": "general",
+      "national": true
+    },
+    {
+      "id": "dip-question-342071",
+      "publishedAt": "2026-12-29T07:31:02.000Z",
+      "lang": "de",
+      "category": "parliament",
+      "topic": "Aufnahmezusagen, Abschiebungen nach Afghanistan und Präsenz der radikalislamistischen Taliban in Deutschland",
+      "text": "Die Bundesregierung hat eine Kleine Anfrage der Fraktion BÜNDNIS 90/DIE GRÜNEN beantwortet: „Aufnahmezusagen, Abschiebungen nach Afghanistan und Präsenz der radikalislamistischen Taliban in Deutschland“",
+      "axes": [
+        "migration"
+      ],
+      "places": [],
+      "links": [
+        {
+          "name": "DIP",
+          "url": "https://dip.bundestag.de/vorgang/-/342071"
+        }
+      ],
+      "source": {
+        "name": "Deutscher Bundestag/Bundesrat – DIP",
+        "url": "https://dip.bundestag.de/vorgang/-/342071"
+      },
+      "kind": "general",
+      "national": true
+    },
+    {
       "id": "dip-question-340880",
       "publishedAt": "2026-12-28T12:12:04.000Z",
       "lang": "de",
@@ -584,61 +536,11 @@
       "national": true
     },
     {
-      "id": "dip-question-341899",
-      "publishedAt": "2026-12-28T11:49:56.000Z",
-      "lang": "de",
-      "category": "parliament",
-      "topic": "Deutsche Diplomatie 2026: Zustand und Entwicklungsperspektiven II",
-      "text": "Die Bundesregierung hat eine Kleine Anfrage der Fraktion AfD beantwortet: „Deutsche Diplomatie 2026: Zustand und Entwicklungsperspektiven II“",
-      "axes": [
-        "foreign",
-        "security",
-        "governance"
-      ],
-      "places": [],
-      "links": [
-        {
-          "name": "DIP",
-          "url": "https://dip.bundestag.de/vorgang/-/341899"
-        }
-      ],
-      "source": {
-        "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/341899"
-      },
-      "kind": "general",
-      "national": true
-    },
-    {
-      "id": "dip-question-341359",
-      "publishedAt": "2026-12-28T11:34:39.000Z",
-      "lang": "de",
-      "category": "parliament",
-      "topic": "Deutschlands Rolle im Südkaukasus - Beziehungen zu Georgien, Armenien und Aserbaidschan",
-      "text": "Die Bundesregierung hat eine Kleine Anfrage der Fraktion AfD beantwortet: „Deutschlands Rolle im Südkaukasus - Beziehungen zu Georgien, Armenien und Aserbaidschan“",
-      "axes": [
-        "foreign"
-      ],
-      "places": [],
-      "links": [
-        {
-          "name": "DIP",
-          "url": "https://dip.bundestag.de/vorgang/-/341359"
-        }
-      ],
-      "source": {
-        "name": "Deutscher Bundestag/Bundesrat – DIP",
-        "url": "https://dip.bundestag.de/vorgang/-/341359"
-      },
-      "kind": "general",
-      "national": true
-    },
-    {
-      "id": "wp-en-2026-12-28-feedf35c22",
+      "id": "wp-en-2026-12-28-3ddc2e8d7d",
       "publishedAt": "2026-12-28T12:00:00.000Z",
       "lang": "en",
       "category": "disaster",
-      "text": "Two people are killed and at least ten others are missing following a residential building collapse in Leverkusen, North Rhine-Westphalia, Germany.",
+      "text": "Two people are killed and ten others are missing following a residential building collapse in Leverkusen, North Rhine-Westphalia, Germany.",
       "axes": [
         "security"
       ],
@@ -657,6 +559,28 @@
       "source": {
         "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
+      },
+      "kind": "disaster"
+    },
+    {
+      "id": "wp-en-2026-12-29-07ec167e1c",
+      "publishedAt": "2026-12-29T12:00:00.000Z",
+      "lang": "en",
+      "category": "disaster",
+      "text": "Four people are killed and twelve others are injured when a bus collides with a truck in Nadi, Ba Province, Fiji.",
+      "axes": [
+        "security"
+      ],
+      "places": [],
+      "links": [
+        {
+          "name": "Fiji Times",
+          "url": "https://www.fijitimes.com.fj/four-dead-12-critically-injured-in-nadi-bus-and-truck-accident/"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
       },
       "kind": "disaster"
     },
@@ -694,12 +618,12 @@
       "kind": "conflict"
     },
     {
-      "id": "wp-en-2026-12-28-a4b7e553b4",
+      "id": "wp-en-2026-12-28-d4d5e1e964",
       "publishedAt": "2026-12-28T12:00:00.000Z",
       "lang": "en",
       "category": "conflict",
       "topic": "Houthi–Saudi conflict",
-      "text": "The Houthi-run Saba News Agency reports that over ten people were killed and several others wounded in a Saudi Arabian attack in Mocha, Yemen.",
+      "text": "The Houthi-run Saba News Agency reports that 28 people were killed, twelve were wounded and several others are missing following a Saudi Arabian airstrike in Mocha, Yemen.",
       "axes": [
         "security",
         "foreign"
@@ -1034,6 +958,62 @@
       "kind": "conflict"
     },
     {
+      "id": "wp-en-2026-12-28-2227055015",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "lang": "en",
+      "category": "disaster",
+      "topic": "2026 Lapai-Lambata truck crash",
+      "text": "At least 41 people are killed after a truck crashes along the Lapai–Lambata road in Niger State, Nigeria.",
+      "axes": [
+        "security"
+      ],
+      "places": [
+        {
+          "code": "ng",
+          "name": "Nigeria"
+        }
+      ],
+      "links": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/africa/truck-crash-kills-least-41-nigeria-2026-12-29/"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
+      },
+      "kind": "disaster"
+    },
+    {
+      "id": "wp-en-2026-12-28-c17afffb0e",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "lang": "en",
+      "category": "disaster",
+      "topic": "2026 XEJet Embraer ERJ-145 crash",
+      "text": "Four occupants are killed and the remaining survivor is injured after a Embraer 145 crashes near the Sam Mbakwe Airport, Owerri, Nigeria.",
+      "axes": [
+        "security"
+      ],
+      "places": [
+        {
+          "code": "ng",
+          "name": "Nigeria"
+        }
+      ],
+      "links": [
+        {
+          "name": "The Punch",
+          "url": "https://punchng.com/just-in-owerri-aircraft-crash-death-toll-rises-to-four-one-survives/"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
+      },
+      "kind": "disaster"
+    },
+    {
       "id": "wp-en-2026-12-28-aeda54e776",
       "publishedAt": "2026-12-28T12:00:00.000Z",
       "lang": "en",
@@ -1052,6 +1032,55 @@
         {
           "name": "ThePrint",
           "url": "https://theprint.in/india/six-cricketers-killed-in-lorry-car-collision-in-andhra-cm-naidu-condoles/3137968/"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
+      },
+      "kind": "disaster"
+    },
+    {
+      "id": "wp-en-2026-12-28-8a8ca11836",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "lang": "en",
+      "category": "disaster",
+      "text": "Three people are killed and 34 others are injured in a head-on collision between two government buses in Sriperumbudur, Tamil Nadu, India.",
+      "axes": [
+        "security"
+      ],
+      "places": [
+        {
+          "code": "in",
+          "name": "India"
+        }
+      ],
+      "links": [
+        {
+          "name": "The New Indian Express",
+          "url": "https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/28/three-killed-34-injured-after-government-buses-collide-near-sriperumbudur-in-kanchipuram-district"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
+      },
+      "kind": "disaster"
+    },
+    {
+      "id": "wp-en-2026-12-28-b1fdb7a79e",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "lang": "en",
+      "category": "disaster",
+      "text": "Three people are killed and 22 others are injured when a bus overturns in El Menia, Algeria.",
+      "axes": [
+        "security"
+      ],
+      "places": [],
+      "links": [
+        {
+          "name": "NessmaTV",
+          "url": "https://www.nessma.tv/en/world/actu/algeria-three-dead-and-22-injured-in-bus-rollover/613478"
         }
       ],
       "source": {
@@ -1217,6 +1246,29 @@
         "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
       },
       "kind": "general"
+    },
+    {
+      "id": "breg-d25275ab13",
+      "publishedAt": "2026-12-28T11:45:35.000Z",
+      "lang": "de",
+      "category": "government",
+      "text": "Zu dem Luftschlag der USA gegen Kuba",
+      "axes": [
+        "foreign"
+      ],
+      "places": [],
+      "links": [
+        {
+          "name": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/zu-dem-luftschlag-der-usa-gegen-kuba-2467748"
+        }
+      ],
+      "source": {
+        "name": "Presse- und Informationsamt der Bundesregierung",
+        "url": "https://www.bundesregierung.de"
+      },
+      "kind": "general",
+      "national": true
     }
   ],
   "attribution": [
@@ -1224,6 +1276,7 @@
     "Deutscher Bundestag/Bundesrat – DIP (dip.bundestag.de). Die Daten sind dort kostenfrei abrufbar; Titel unverändert, Einordnung durch iCanDoBetter.",
     "Source: Eurostat (prc_hicp_minr, une_rt_m, namq_10_gdp), processed by iCanDoBetter",
     "Regional elections: dates from Wikidata (CC0), regional polls from DAWUM (ODC-ODbL), results from German Wikipedia (CC BY-SA)",
-    "Nachrichten-Zusammenfassungen: Wikipedia (Portal:Current events; Hauptseite „In den Nachrichten“), CC BY-SA 4.0, Markup entfernt."
+    "Nachrichten-Zusammenfassungen: Wikipedia (Portal:Current events; Hauptseite „In den Nachrichten“), CC BY-SA 4.0, Markup entfernt.",
+    "Pressemitteilungen: © Statistisches Bundesamt (Destatis); Presse- und Informationsamt der Bundesregierung (nur Überschriften und Links)."
   ]
 }

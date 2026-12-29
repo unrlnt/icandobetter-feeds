@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "country": "uk",
-  "generatedAt": "2026-12-29T03:01:13.366Z",
+  "generatedAt": "2026-12-29T12:40:12.683Z",
   "baseline": {
     "polls": {
       "lab": 0.2833,
@@ -13,11 +13,97 @@
       "plaid": 0.01,
       "other": 0.0533
     },
-    "pollsAsOf": "2026-12-29T03:01:13.366Z",
+    "pollsAsOf": "2026-12-29T12:40:12.683Z",
     "indicators": {}
   },
-  "events": [],
+  "events": [
+    {
+      "id": "ukbill-4124-2306409f20",
+      "templateId": "live_bill_intl",
+      "severity": "medium",
+      "axes": [
+        "governance"
+      ],
+      "occurredAt": "2026-12-24T12:33:40.536Z",
+      "slots": {
+        "title": "Health Bill",
+        "status": "Berichtsphase (Oberhaus)",
+        "status_de": "Berichtsphase (Oberhaus)",
+        "status_en": "Report stage (Lords)",
+        "initiative": "UK Government",
+        "initiators": "lab"
+      },
+      "source": {
+        "name": "UK Parliament – Bills",
+        "url": "https://bills.parliament.uk/bills/4124"
+      }
+    },
+    {
+      "id": "ukbill-4290-cc4c31d5a9",
+      "templateId": "live_bill_intl",
+      "severity": "medium",
+      "axes": [
+        "governance"
+      ],
+      "occurredAt": "2026-12-24T12:18:50.105Z",
+      "slots": {
+        "title": "Highways (Financing) Bill",
+        "status": "2. Lesung (Oberhaus)",
+        "status_de": "2. Lesung (Oberhaus)",
+        "status_en": "2nd reading (Lords)",
+        "initiative": "UK Government",
+        "initiators": "lab"
+      },
+      "source": {
+        "name": "UK Parliament – Bills",
+        "url": "https://bills.parliament.uk/bills/4290"
+      }
+    },
+    {
+      "id": "ukbill-4129-40b7311b37",
+      "templateId": "live_bill_intl",
+      "severity": "medium",
+      "axes": [
+        "governance"
+      ],
+      "occurredAt": "2026-12-24T12:12:43.661Z",
+      "slots": {
+        "title": "Financial Services and Markets Bill [HL]",
+        "status": "Berichtsphase (Unterhaus)",
+        "status_de": "Berichtsphase (Unterhaus)",
+        "status_en": "Report stage (Commons)",
+        "initiative": "UK Government",
+        "initiators": "lab"
+      },
+      "source": {
+        "name": "UK Parliament – Bills",
+        "url": "https://bills.parliament.uk/bills/4129"
+      }
+    }
+  ],
   "news": [
+    {
+      "id": "wp-en-2026-12-29-07ec167e1c",
+      "publishedAt": "2026-12-29T12:00:00.000Z",
+      "lang": "en",
+      "category": "disaster",
+      "text": "Four people are killed and twelve others are injured when a bus collides with a truck in Nadi, Ba Province, Fiji.",
+      "axes": [
+        "security"
+      ],
+      "places": [],
+      "links": [
+        {
+          "name": "Fiji Times",
+          "url": "https://www.fijitimes.com.fj/four-dead-12-critically-injured-in-nadi-bus-and-truck-accident/"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
+      },
+      "kind": "disaster"
+    },
     {
       "id": "wp-en-2026-12-28-c80d52d523",
       "publishedAt": "2026-12-28T12:00:00.000Z",
@@ -52,12 +138,12 @@
       "kind": "conflict"
     },
     {
-      "id": "wp-en-2026-12-28-a4b7e553b4",
+      "id": "wp-en-2026-12-28-d4d5e1e964",
       "publishedAt": "2026-12-28T12:00:00.000Z",
       "lang": "en",
       "category": "conflict",
       "topic": "Houthi–Saudi conflict",
-      "text": "The Houthi-run Saba News Agency reports that over ten people were killed and several others wounded in a Saudi Arabian attack in Mocha, Yemen.",
+      "text": "The Houthi-run Saba News Agency reports that 28 people were killed, twelve were wounded and several others are missing following a Saudi Arabian airstrike in Mocha, Yemen.",
       "axes": [
         "security",
         "foreign"
@@ -392,6 +478,62 @@
       "kind": "conflict"
     },
     {
+      "id": "wp-en-2026-12-28-2227055015",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "lang": "en",
+      "category": "disaster",
+      "topic": "2026 Lapai-Lambata truck crash",
+      "text": "At least 41 people are killed after a truck crashes along the Lapai–Lambata road in Niger State, Nigeria.",
+      "axes": [
+        "security"
+      ],
+      "places": [
+        {
+          "code": "ng",
+          "name": "Nigeria"
+        }
+      ],
+      "links": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/africa/truck-crash-kills-least-41-nigeria-2026-12-29/"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
+      },
+      "kind": "disaster"
+    },
+    {
+      "id": "wp-en-2026-12-28-c17afffb0e",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "lang": "en",
+      "category": "disaster",
+      "topic": "2026 XEJet Embraer ERJ-145 crash",
+      "text": "Four occupants are killed and the remaining survivor is injured after a Embraer 145 crashes near the Sam Mbakwe Airport, Owerri, Nigeria.",
+      "axes": [
+        "security"
+      ],
+      "places": [
+        {
+          "code": "ng",
+          "name": "Nigeria"
+        }
+      ],
+      "links": [
+        {
+          "name": "The Punch",
+          "url": "https://punchng.com/just-in-owerri-aircraft-crash-death-toll-rises-to-four-one-survives/"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
+      },
+      "kind": "disaster"
+    },
+    {
       "id": "wp-en-2026-12-28-aeda54e776",
       "publishedAt": "2026-12-28T12:00:00.000Z",
       "lang": "en",
@@ -419,11 +561,60 @@
       "kind": "disaster"
     },
     {
-      "id": "wp-en-2026-12-28-feedf35c22",
+      "id": "wp-en-2026-12-28-8a8ca11836",
       "publishedAt": "2026-12-28T12:00:00.000Z",
       "lang": "en",
       "category": "disaster",
-      "text": "Two people are killed and at least ten others are missing following a residential building collapse in Leverkusen, North Rhine-Westphalia, Germany.",
+      "text": "Three people are killed and 34 others are injured in a head-on collision between two government buses in Sriperumbudur, Tamil Nadu, India.",
+      "axes": [
+        "security"
+      ],
+      "places": [
+        {
+          "code": "in",
+          "name": "India"
+        }
+      ],
+      "links": [
+        {
+          "name": "The New Indian Express",
+          "url": "https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/28/three-killed-34-injured-after-government-buses-collide-near-sriperumbudur-in-kanchipuram-district"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
+      },
+      "kind": "disaster"
+    },
+    {
+      "id": "wp-en-2026-12-28-b1fdb7a79e",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "lang": "en",
+      "category": "disaster",
+      "text": "Three people are killed and 22 others are injured when a bus overturns in El Menia, Algeria.",
+      "axes": [
+        "security"
+      ],
+      "places": [],
+      "links": [
+        {
+          "name": "NessmaTV",
+          "url": "https://www.nessma.tv/en/world/actu/algeria-three-dead-and-22-injured-in-bus-rollover/613478"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
+      },
+      "kind": "disaster"
+    },
+    {
+      "id": "wp-en-2026-12-28-3ddc2e8d7d",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "lang": "en",
+      "category": "disaster",
+      "text": "Two people are killed and ten others are missing following a residential building collapse in Leverkusen, North Rhine-Westphalia, Germany.",
       "axes": [
         "security"
       ],
@@ -602,10 +793,80 @@
         "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
       },
       "kind": "general"
+    },
+    {
+      "id": "govuk-299feba544",
+      "publishedAt": "2026-12-29T12:32:56.000Z",
+      "lang": "en",
+      "category": "government",
+      "text": "Deep Drilling Screening Directions – 2026: Screening Directions",
+      "axes": [
+        "governance"
+      ],
+      "places": [],
+      "links": [
+        {
+          "name": "GOV.UK",
+          "url": "https://www.gov.uk/government/publications/deep-drilling-screening-directions-2026"
+        }
+      ],
+      "source": {
+        "name": "GOV.UK. Contains public sector information licensed under the Open Government Licence v3.0.",
+        "url": "https://www.gov.uk"
+      },
+      "kind": "general",
+      "national": true
+    },
+    {
+      "id": "govuk-115107d7a0",
+      "publishedAt": "2026-12-29T12:05:06.000Z",
+      "lang": "en",
+      "category": "government",
+      "text": "Mr G Kular v NHS England: 6005761/2024: Employment Tribunal decision.",
+      "axes": [
+        "governance"
+      ],
+      "places": [],
+      "links": [
+        {
+          "name": "GOV.UK",
+          "url": "https://www.gov.uk/employment-tribunal-decisions/mr-g-kular-v-nhs-england-6005761-slash-2024"
+        }
+      ],
+      "source": {
+        "name": "GOV.UK. Contains public sector information licensed under the Open Government Licence v3.0.",
+        "url": "https://www.gov.uk"
+      },
+      "kind": "general",
+      "national": true
+    },
+    {
+      "id": "govuk-25e69f1357",
+      "publishedAt": "2026-12-29T11:56:14.000Z",
+      "lang": "en",
+      "category": "government",
+      "text": "Mrs A Nayak v Royal Mail Group Ltd: 6034474/2026: Employment Tribunal decision.",
+      "axes": [
+        "governance"
+      ],
+      "places": [],
+      "links": [
+        {
+          "name": "GOV.UK",
+          "url": "https://www.gov.uk/employment-tribunal-decisions/mrs-a-nayak-v-royal-mail-group-ltd-6034474-slash-2026"
+        }
+      ],
+      "source": {
+        "name": "GOV.UK. Contains public sector information licensed under the Open Government Licence v3.0.",
+        "url": "https://www.gov.uk"
+      },
+      "kind": "general",
+      "national": true
     }
   ],
   "attribution": [
     "Poll averages compiled from Wikipedia \"Opinion polling for the next United Kingdom general election\" (CC BY-SA 4.0) and the pollsters cited there",
-    "Nachrichten-Zusammenfassungen: Wikipedia (Portal:Current events; Hauptseite „In den Nachrichten“), CC BY-SA 4.0, Markup entfernt."
+    "Nachrichten-Zusammenfassungen: Wikipedia (Portal:Current events; Hauptseite „In den Nachrichten“), CC BY-SA 4.0, Markup entfernt.",
+    "GOV.UK: Contains public sector information licensed under the Open Government Licence v3.0. UK Parliament: Contains Parliamentary information licensed under the Open Parliament Licence v3.0."
   ]
 }
