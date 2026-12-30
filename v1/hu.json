@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "country": "hu",
-  "generatedAt": "2026-12-30T16:13:58.779Z",
+  "generatedAt": "2026-12-30T22:12:59.442Z",
   "baseline": {
     "polls": {
       "tisza": 0.667,
@@ -11,7 +11,7 @@
       "mkkp": 0.0017,
       "other": 0
     },
-    "pollsAsOf": "2026-12-30T16:13:58.779Z",
+    "pollsAsOf": "2026-12-30T22:12:59.442Z",
     "indicators": {
       "inflation": 2.6,
       "unemployment": 4.4,
@@ -59,6 +59,72 @@
     }
   ],
   "news": [
+    {
+      "id": "wp-en-2026-12-30-f8dbc149f9",
+      "publishedAt": "2026-12-30T12:00:00.000Z",
+      "lang": "en",
+      "category": "conflict",
+      "topic": "Houthi–Saudi conflict",
+      "text": "The Saudi-led coalition intercepts two drones and two cruise missiles fired by the Houthis towards Saudi Arabia.",
+      "axes": [
+        "security",
+        "foreign"
+      ],
+      "places": [
+        {
+          "code": "sa",
+          "name": "Saudi Arabia"
+        }
+      ],
+      "links": [
+        {
+          "name": "Middle East Monitor",
+          "url": "https://www.middleeastmonitor.com/20261230-saudi-led-coalition-intercepts-2-houthi-drones-2-cruise-missiles-targeting-saudi-arabia/"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30"
+      },
+      "kind": "conflict",
+      "actors": [
+        "sa",
+        "houthis"
+      ]
+    },
+    {
+      "id": "wp-en-2026-12-30-de9c835230",
+      "publishedAt": "2026-12-30T12:00:00.000Z",
+      "lang": "en",
+      "category": "conflict",
+      "topic": "Siege of Taiz",
+      "text": "Multiple civilians are killed or wounded in Taiz, Yemen, by a ballistic missile fired by the Houthis.",
+      "axes": [
+        "security",
+        "foreign"
+      ],
+      "places": [
+        {
+          "code": "ye",
+          "name": "Yemen"
+        }
+      ],
+      "links": [
+        {
+          "name": "Arab News",
+          "url": "https://www.arabnews.com/middle-east/houthi-missile-kills-civilians-in-taiz-as-yemeni-forces-press-offensive-3018278"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30"
+      },
+      "kind": "conflict",
+      "actors": [
+        "ye",
+        "houthis"
+      ]
+    },
     {
       "id": "wp-en-2026-12-30-a93f39a451",
       "publishedAt": "2026-12-30T12:00:00.000Z",
@@ -163,69 +229,39 @@
       ]
     },
     {
-      "id": "wp-en-2026-12-30-f8dbc149f9",
+      "id": "wp-en-2026-12-30-7093fa3f2f",
       "publishedAt": "2026-12-30T12:00:00.000Z",
       "lang": "en",
-      "category": "conflict",
-      "topic": "Houthi–Saudi conflict",
-      "text": "The Saudi-led coalition intercepts two drones and two cruise missiles fired by the Houthis towards Saudi Arabia.",
+      "category": "economy",
+      "topic": "Zulia energy collapse",
+      "text": "The Filiz Sultan barge carrying the first of two floating power plants from the Turkish Karpowership energy company arrives in Lake Maracaibo in Zulia, Venezuela, to help ease daily blackouts, including major nationwide events in 2019 and 2024. It will start supplying energy to the Venezuelan national grid in one week.",
       "axes": [
-        "security",
-        "foreign"
+        "economy"
       ],
       "places": [
         {
-          "code": "sa",
-          "name": "Saudi Arabia"
+          "code": "ve",
+          "name": "Venezuela"
         }
       ],
       "links": [
         {
-          "name": "Middle East Monitor",
-          "url": "https://www.middleeastmonitor.com/20261230-saudi-led-coalition-intercepts-2-houthi-drones-2-cruise-missiles-targeting-saudi-arabia/"
+          "name": "Turkish Minute",
+          "url": "https://www.turkishminute.com/2026/12/30/turkish-energy-company-sends-first-floating-power-plant-to-venezuela/"
+        },
+        {
+          "name": "Bloomberg News",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/turkey-s-karpowership-deploys-first-power-barge-in-venezuela"
         }
       ],
       "source": {
         "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30"
       },
-      "kind": "conflict",
+      "kind": "general",
       "actors": [
-        "sa",
-        "houthis"
-      ]
-    },
-    {
-      "id": "wp-en-2026-12-30-de9c835230",
-      "publishedAt": "2026-12-30T12:00:00.000Z",
-      "lang": "en",
-      "category": "conflict",
-      "topic": "Siege of Taiz",
-      "text": "Multiple civilians are killed or wounded in Taiz, Yemen, by a ballistic missile fired by the Houthis.",
-      "axes": [
-        "security",
-        "foreign"
-      ],
-      "places": [
-        {
-          "code": "ye",
-          "name": "Yemen"
-        }
-      ],
-      "links": [
-        {
-          "name": "Arab News",
-          "url": "https://www.arabnews.com/middle-east/houthi-missile-kills-civilians-in-taiz-as-yemeni-forces-press-offensive-3018278"
-        }
-      ],
-      "source": {
-        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
-        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30"
-      },
-      "kind": "conflict",
-      "actors": [
-        "ye",
-        "houthis"
+        "tr",
+        "ve"
       ]
     },
     {
@@ -702,15 +738,20 @@
       ]
     },
     {
-      "id": "wp-en-2026-12-29-adbac4685c",
+      "id": "wp-en-2026-12-29-af374c958a",
       "publishedAt": "2026-12-29T12:00:00.000Z",
       "lang": "en",
       "category": "disaster",
-      "text": "Brazilian football player Diógenes, his 11-month-old son, his mother, and the child's nanny are killed in a speedboat accident off Armação dos Búzios, Rio de Janeiro. Rescuers recover 25 survivors, most with minor injuries.",
+      "text": "Brazilian football player Diógenes, his 11-month-old son, his mother, and the child's nanny are killed in a speedboat accident off Armação dos Búzios, Rio de Janeiro, Brazil. Rescuers recover 25 survivors, most with minor injuries.",
       "axes": [
         "security"
       ],
-      "places": [],
+      "places": [
+        {
+          "code": "br",
+          "name": "Brazil"
+        }
+      ],
       "links": [
         {
           "name": "AFP",
@@ -721,7 +762,10 @@
         "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
       },
-      "kind": "disaster"
+      "kind": "disaster",
+      "actors": [
+        "br"
+      ]
     },
     {
       "id": "wp-en-2026-12-29-07ec167e1c",
@@ -923,7 +967,7 @@
     },
     {
       "id": "ksh-6cae78f2e9",
-      "publishedAt": "2026-12-30T16:13:58.779Z",
+      "publishedAt": "2026-12-30T22:12:59.442Z",
       "lang": "hu",
       "category": "statistics",
       "text": "A bruttó átlagkereset 745 900 forint volt; Keresetek, 2026. október",
@@ -946,7 +990,7 @@
     },
     {
       "id": "ksh-613b2aeda1",
-      "publishedAt": "2026-12-30T16:13:58.779Z",
+      "publishedAt": "2026-12-30T22:12:59.442Z",
       "lang": "hu",
       "category": "statistics",
       "text": "5439 gyermek született, és 9925 fő vesztette életét; Népmozgalom, 2026. november",
@@ -969,7 +1013,7 @@
     },
     {
       "id": "ksh-169667a7f4",
-      "publishedAt": "2026-12-30T16:13:58.779Z",
+      "publishedAt": "2026-12-30T22:12:59.442Z",
       "lang": "hu",
       "category": "statistics",
       "text": "Az előző év azonos időszakához mérten 9,1, az előző hónaphoz képest 2,8%-kal nőtt az ipari termelés; Ipar, 2026. október (második becslés)",

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "country": "uk",
-  "generatedAt": "2026-12-30T16:13:58.779Z",
+  "generatedAt": "2026-12-30T22:12:59.442Z",
   "baseline": {
     "polls": {
       "lab": 0.2833,
@@ -13,7 +13,7 @@
       "plaid": 0.01,
       "other": 0.0533
     },
-    "pollsAsOf": "2026-12-30T16:13:58.779Z",
+    "pollsAsOf": "2026-12-30T22:12:59.442Z",
     "indicators": {}
   },
   "events": [
@@ -82,6 +82,72 @@
     }
   ],
   "news": [
+    {
+      "id": "wp-en-2026-12-30-f8dbc149f9",
+      "publishedAt": "2026-12-30T12:00:00.000Z",
+      "lang": "en",
+      "category": "conflict",
+      "topic": "Houthi–Saudi conflict",
+      "text": "The Saudi-led coalition intercepts two drones and two cruise missiles fired by the Houthis towards Saudi Arabia.",
+      "axes": [
+        "security",
+        "foreign"
+      ],
+      "places": [
+        {
+          "code": "sa",
+          "name": "Saudi Arabia"
+        }
+      ],
+      "links": [
+        {
+          "name": "Middle East Monitor",
+          "url": "https://www.middleeastmonitor.com/20261230-saudi-led-coalition-intercepts-2-houthi-drones-2-cruise-missiles-targeting-saudi-arabia/"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30"
+      },
+      "kind": "conflict",
+      "actors": [
+        "sa",
+        "houthis"
+      ]
+    },
+    {
+      "id": "wp-en-2026-12-30-de9c835230",
+      "publishedAt": "2026-12-30T12:00:00.000Z",
+      "lang": "en",
+      "category": "conflict",
+      "topic": "Siege of Taiz",
+      "text": "Multiple civilians are killed or wounded in Taiz, Yemen, by a ballistic missile fired by the Houthis.",
+      "axes": [
+        "security",
+        "foreign"
+      ],
+      "places": [
+        {
+          "code": "ye",
+          "name": "Yemen"
+        }
+      ],
+      "links": [
+        {
+          "name": "Arab News",
+          "url": "https://www.arabnews.com/middle-east/houthi-missile-kills-civilians-in-taiz-as-yemeni-forces-press-offensive-3018278"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30"
+      },
+      "kind": "conflict",
+      "actors": [
+        "ye",
+        "houthis"
+      ]
+    },
     {
       "id": "wp-en-2026-12-30-a93f39a451",
       "publishedAt": "2026-12-30T12:00:00.000Z",
@@ -186,69 +252,39 @@
       ]
     },
     {
-      "id": "wp-en-2026-12-30-f8dbc149f9",
+      "id": "wp-en-2026-12-30-7093fa3f2f",
       "publishedAt": "2026-12-30T12:00:00.000Z",
       "lang": "en",
-      "category": "conflict",
-      "topic": "Houthi–Saudi conflict",
-      "text": "The Saudi-led coalition intercepts two drones and two cruise missiles fired by the Houthis towards Saudi Arabia.",
+      "category": "economy",
+      "topic": "Zulia energy collapse",
+      "text": "The Filiz Sultan barge carrying the first of two floating power plants from the Turkish Karpowership energy company arrives in Lake Maracaibo in Zulia, Venezuela, to help ease daily blackouts, including major nationwide events in 2019 and 2024. It will start supplying energy to the Venezuelan national grid in one week.",
       "axes": [
-        "security",
-        "foreign"
+        "economy"
       ],
       "places": [
         {
-          "code": "sa",
-          "name": "Saudi Arabia"
+          "code": "ve",
+          "name": "Venezuela"
         }
       ],
       "links": [
         {
-          "name": "Middle East Monitor",
-          "url": "https://www.middleeastmonitor.com/20261230-saudi-led-coalition-intercepts-2-houthi-drones-2-cruise-missiles-targeting-saudi-arabia/"
+          "name": "Turkish Minute",
+          "url": "https://www.turkishminute.com/2026/12/30/turkish-energy-company-sends-first-floating-power-plant-to-venezuela/"
+        },
+        {
+          "name": "Bloomberg News",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/turkey-s-karpowership-deploys-first-power-barge-in-venezuela"
         }
       ],
       "source": {
         "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30"
       },
-      "kind": "conflict",
+      "kind": "general",
       "actors": [
-        "sa",
-        "houthis"
-      ]
-    },
-    {
-      "id": "wp-en-2026-12-30-de9c835230",
-      "publishedAt": "2026-12-30T12:00:00.000Z",
-      "lang": "en",
-      "category": "conflict",
-      "topic": "Siege of Taiz",
-      "text": "Multiple civilians are killed or wounded in Taiz, Yemen, by a ballistic missile fired by the Houthis.",
-      "axes": [
-        "security",
-        "foreign"
-      ],
-      "places": [
-        {
-          "code": "ye",
-          "name": "Yemen"
-        }
-      ],
-      "links": [
-        {
-          "name": "Arab News",
-          "url": "https://www.arabnews.com/middle-east/houthi-missile-kills-civilians-in-taiz-as-yemeni-forces-press-offensive-3018278"
-        }
-      ],
-      "source": {
-        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
-        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30"
-      },
-      "kind": "conflict",
-      "actors": [
-        "ye",
-        "houthis"
+        "tr",
+        "ve"
       ]
     },
     {
@@ -725,15 +761,20 @@
       ]
     },
     {
-      "id": "wp-en-2026-12-29-adbac4685c",
+      "id": "wp-en-2026-12-29-af374c958a",
       "publishedAt": "2026-12-29T12:00:00.000Z",
       "lang": "en",
       "category": "disaster",
-      "text": "Brazilian football player Diógenes, his 11-month-old son, his mother, and the child's nanny are killed in a speedboat accident off Armação dos Búzios, Rio de Janeiro. Rescuers recover 25 survivors, most with minor injuries.",
+      "text": "Brazilian football player Diógenes, his 11-month-old son, his mother, and the child's nanny are killed in a speedboat accident off Armação dos Búzios, Rio de Janeiro, Brazil. Rescuers recover 25 survivors, most with minor injuries.",
       "axes": [
         "security"
       ],
-      "places": [],
+      "places": [
+        {
+          "code": "br",
+          "name": "Brazil"
+        }
+      ],
       "links": [
         {
           "name": "AFP",
@@ -744,7 +785,10 @@
         "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
       },
-      "kind": "disaster"
+      "kind": "disaster",
+      "actors": [
+        "br"
+      ]
     },
     {
       "id": "wp-en-2026-12-29-07ec167e1c",
@@ -945,11 +989,11 @@
       ]
     },
     {
-      "id": "govuk-714c23cbad",
-      "publishedAt": "2026-12-30T15:38:29.000Z",
+      "id": "govuk-2b29a51fa8",
+      "publishedAt": "2026-12-30T16:59:48.000Z",
       "lang": "en",
       "category": "government",
-      "text": "\"Standing up for Wales\": Welsh Secretary Stephen Kinnock looks ahead to 2027: Looking ahead to 2027, the Welsh Secretary Stephen Kinnock has welcomed the launch of the UK Government’s 'Hope for Britain' plan",
+      "text": "Ms J Pickstone v Jones Associates (North West) Ltd: 2401229/2025: Employment Tribunal decision.",
       "axes": [
         "governance"
       ],
@@ -957,7 +1001,7 @@
       "links": [
         {
           "name": "GOV.UK",
-          "url": "https://www.gov.uk/government/news/standing-up-for-wales-welsh-secretary-stephen-kinnock-looks-ahead-to-2027"
+          "url": "https://www.gov.uk/employment-tribunal-decisions/ms-j-pickstone-v-jones-associates-north-west-ltd-2401229-slash-2025"
         }
       ],
       "source": {
@@ -968,11 +1012,11 @@
       "national": true
     },
     {
-      "id": "govuk-cdb2165c7a",
-      "publishedAt": "2026-12-30T13:26:41.000Z",
+      "id": "govuk-9bc712f431",
+      "publishedAt": "2026-12-30T16:57:30.000Z",
       "lang": "en",
       "category": "government",
-      "text": "Remit letter to the SSRB for PSNI chief police officers: 2027 to 2028: Remit letter to the Senior Salaries Review Body for PSNI chief police officers, 2027 to 2028",
+      "text": "Miss E Bull v Cleanevent Services Ltd: 6011568/2024: Employment Tribunal decision.",
       "axes": [
         "governance"
       ],
@@ -980,7 +1024,7 @@
       "links": [
         {
           "name": "GOV.UK",
-          "url": "https://www.gov.uk/government/publications/remit-letter-to-the-ssrb-for-psni-chief-police-officers-2027-to-2028"
+          "url": "https://www.gov.uk/employment-tribunal-decisions/miss-e-bull-v-cleanevent-services-ltd-6011568-slash-2024"
         }
       ],
       "source": {
@@ -991,11 +1035,11 @@
       "national": true
     },
     {
-      "id": "govuk-cf3386e765",
-      "publishedAt": "2026-12-30T12:30:50.000Z",
+      "id": "govuk-47765e5c4a",
+      "publishedAt": "2026-12-30T16:51:56.000Z",
       "lang": "en",
       "category": "government",
-      "text": "UKHSA cold-health alerts winter 2026/27: Updates on latest cold health alerts.",
+      "text": "A Romaniello v Bidvest Noonan (UK) Ltd: 6034664/2026: Employment Tribunal decision.",
       "axes": [
         "governance"
       ],
@@ -1003,7 +1047,7 @@
       "links": [
         {
           "name": "GOV.UK",
-          "url": "https://www.gov.uk/government/news/ukhsa-issues-first-cold-health-alert-of-winter-202627"
+          "url": "https://www.gov.uk/employment-tribunal-decisions/a-romaniello-v-bidvest-noonan-uk-ltd-6034664-slash-2026"
         }
       ],
       "source": {
