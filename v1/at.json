@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "country": "at",
-  "generatedAt": "2026-12-30T22:12:59.442Z",
+  "generatedAt": "2026-12-31T06:34:37.434Z",
   "baseline": {
     "polls": {
       "fpoe": 0.39,
@@ -11,7 +11,7 @@
       "gruene": 0.1217,
       "other": 0.065
     },
-    "pollsAsOf": "2026-12-30T22:12:59.442Z",
+    "pollsAsOf": "2026-12-31T06:34:37.434Z",
     "indicators": {
       "inflation": 3,
       "unemployment": 6.6,
@@ -148,6 +148,36 @@
   ],
   "news": [
     {
+      "id": "wp-en-2026-12-31-6ccd9d8e69",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "lang": "en",
+      "category": "disaster",
+      "text": "23 people are killed and 25 others are injured after a tour bus crashed and plunged down a cliff in Erzurum, Erzurum Province, Turkey.",
+      "axes": [
+        "security"
+      ],
+      "places": [
+        {
+          "code": "tr",
+          "name": "Turkey"
+        }
+      ],
+      "links": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/turkiye/erzurumda-sarampole-devrilen-otobusteki-23-kisi-oldu-968525.html"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31"
+      },
+      "kind": "disaster",
+      "actors": [
+        "tr"
+      ]
+    },
+    {
       "id": "wp-de-994c984e20",
       "publishedAt": "2026-12-30T19:35:00.000Z",
       "lang": "de",
@@ -244,12 +274,12 @@
       ]
     },
     {
-      "id": "wp-en-2026-12-30-a93f39a451",
+      "id": "wp-en-2026-12-30-ce85a3c3ad",
       "publishedAt": "2026-12-30T12:00:00.000Z",
       "lang": "en",
       "category": "conflict",
       "topic": "Attacks in Russia during the Russo-Ukrainian war",
-      "text": "Kursk Oblast governor Alexander Khinshtein reports at least ten deaths and over 25 injuries from a Ukrainian strike in Lgov, Russia.",
+      "text": "Kursk Oblast governor Alexander Khinshtein reports at least 18 deaths and over 40 injuries from a Ukrainian strike in Lgov, Russia.",
       "axes": [
         "security",
         "foreign"
@@ -262,8 +292,8 @@
       ],
       "links": [
         {
-          "name": "CNN",
-          "url": "https://edition.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk"
+          "name": "The Kyiv Independent",
+          "url": "https://kyivindependent.com/russian-governor-claims-ukrainian-attack-on-kursk-oblast-killed-18-injured-40/"
         }
       ],
       "source": {
@@ -347,6 +377,37 @@
       ]
     },
     {
+      "id": "wp-en-2026-12-30-b615f07609",
+      "publishedAt": "2026-12-30T12:00:00.000Z",
+      "lang": "en",
+      "category": "culture",
+      "topic": "2026–2027 El Niño event",
+      "text": "The Rose Parade in Pasadena, California, United States, is postponed for the first time in its history due to bad weather.",
+      "axes": [
+        "society"
+      ],
+      "places": [
+        {
+          "code": "us",
+          "name": "United States"
+        }
+      ],
+      "links": [
+        {
+          "name": "CNN",
+          "url": "https://www.cnn.com/weather/live-news/california-storms-rain-snow-el-nino"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30"
+      },
+      "kind": "general",
+      "actors": [
+        "us"
+      ]
+    },
+    {
       "id": "wp-en-2026-12-30-7093fa3f2f",
       "publishedAt": "2026-12-30T12:00:00.000Z",
       "lang": "en",
@@ -411,6 +472,28 @@
       "actors": [
         "pk"
       ]
+    },
+    {
+      "id": "wp-en-2026-12-30-d223fcf982",
+      "publishedAt": "2026-12-30T12:00:00.000Z",
+      "lang": "en",
+      "category": "disaster",
+      "text": "At least two people are killed and three others are injured when an Ecuadorian Air Force Beechcraft Super King Air overshoots the runway and crashes into a building.",
+      "axes": [
+        "security"
+      ],
+      "places": [],
+      "links": [
+        {
+          "name": "Gulf News",
+          "url": "https://gulfnews.com/world/americas/ecuador-military-plane-crashes-near-cuenca-airport-leaving-dead-and-injured-1.500801129"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30"
+      },
+      "kind": "disaster"
     },
     {
       "id": "wp-en-2026-12-30-9e8488f9af",
@@ -532,6 +615,7 @@
       "publishedAt": "2026-12-30T12:00:00.000Z",
       "lang": "en",
       "category": "law",
+      "topic": "2026 Leverkusen building collapse",
       "text": "The bodies of the last people reported missing after a four-story building collapsed two days ago in Leverkusen, North Rhine-Westphalia, Germany, are found under debris, bringing the final death toll to eight. A resident is suspected of causing an explosion before the collapse.",
       "axes": [
         "security"
@@ -558,529 +642,33 @@
       ]
     },
     {
-      "id": "wp-en-2026-12-29-590cfa48be",
-      "publishedAt": "2026-12-29T12:00:00.000Z",
-      "lang": "en",
-      "category": "conflict",
-      "topic": "2026 Strait of Hormuz crisis, Iran–South Korea relations",
-      "text": "Iran warns the South Korean navy that it will be held responsible for the consequences of expanding its naval operations closer to the Strait of Hormuz, after the Korean parliament approved the move following months of pressure from the United States.",
-      "axes": [
-        "security",
-        "foreign",
-        "governance"
-      ],
-      "places": [
-        {
-          "code": "us",
-          "name": "United States"
-        },
-        {
-          "code": "ir",
-          "name": "Iran"
-        }
-      ],
-      "links": [
-        {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/world/asia-pacific/south-korean-parliament-approves-expanded-naval-mission-near-hormuz-2026-12-29/"
-        }
-      ],
-      "source": {
-        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
-        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
-      },
-      "kind": "conflict",
-      "actors": [
-        "ir",
-        "kr",
-        "us"
-      ]
-    },
-    {
-      "id": "wp-en-2026-12-29-9c06083af8",
-      "publishedAt": "2026-12-29T12:00:00.000Z",
-      "lang": "en",
-      "category": "conflict",
-      "topic": "Houthi–Saudi conflict",
-      "text": "The Houthis update the death toll from the Saudi Arabian airstrike on Mocha, Yemen, to 37 people killed.",
-      "axes": [
-        "security",
-        "foreign"
-      ],
-      "places": [
-        {
-          "code": "ye",
-          "name": "Yemen"
-        }
-      ],
-      "links": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/amp/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/world/middle-east/houthi-run-saba-says-more-than-10-killed-reported-saudi-strike-yemens-mocha-2026-12-28/"
-        }
-      ],
-      "source": {
-        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
-        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
-      },
-      "kind": "conflict",
-      "actors": [
-        "houthis",
-        "sa",
-        "ye"
-      ]
-    },
-    {
-      "id": "wp-en-2026-12-29-2e8652fdec",
-      "publishedAt": "2026-12-29T12:00:00.000Z",
-      "lang": "en",
-      "category": "conflict",
-      "topic": "2026 United States attack on Cuba",
-      "text": "The U.S. Federal Aviation Administration scales back its ban on airlines traveling to and from Cuba following U.S. strikes a day earlier.",
-      "axes": [
-        "security",
-        "foreign"
-      ],
-      "places": [
-        {
-          "code": "us",
-          "name": "U.S."
-        },
-        {
-          "code": "cu",
-          "name": "Cuba"
-        }
-      ],
-      "links": [
-        {
-          "name": "Miami Herald",
-          "url": "https://www.miamiherald.com/news/business/article318773303.html"
-        }
-      ],
-      "source": {
-        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
-        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
-      },
-      "kind": "conflict",
-      "actors": [
-        "us",
-        "cu"
-      ]
-    },
-    {
-      "id": "wp-en-2026-12-29-d6f0074d86",
-      "publishedAt": "2026-12-29T12:00:00.000Z",
-      "lang": "en",
-      "category": "conflict",
-      "topic": "Haitian conflict",
-      "text": "The Ivory Coast deploys 750 military personnel to Haiti to join the United Nations Gang Suppression Force, marking the country's first military deployment outside of Africa.",
-      "axes": [
-        "security",
-        "foreign"
-      ],
-      "places": [],
-      "links": [
-        {
-          "name": "AP",
-          "url": "https://apnews.com/article/ivory-coast-haiti-gangs-troops-db64904c025e76453ff85682055864d6"
-        },
-        {
-          "name": "UPI",
-          "url": "https://www.upi.com/Top_News/World-News/2026/12/29/1671798559056/"
-        }
-      ],
-      "source": {
-        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
-        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
-      },
-      "kind": "conflict"
-    },
-    {
-      "id": "wp-en-2026-12-29-8c6a66f972",
-      "publishedAt": "2026-12-29T12:00:00.000Z",
-      "lang": "en",
-      "category": "conflict",
-      "topic": "Boko Haram insurgency",
-      "text": "The Cameroonian defense ministry reports that twelve soldiers were killed over the weekend in an ambush by Islamist militants near Lake Chad.",
-      "axes": [
-        "security",
-        "foreign"
-      ],
-      "places": [],
-      "links": [
-        {
-          "name": "AP",
-          "url": "https://apnews.com/article/cameroon-attack-militants-deaths-lake-chad-afe0bb42265de002235423e21a7663e7"
-        }
-      ],
-      "source": {
-        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
-        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
-      },
-      "kind": "conflict"
-    },
-    {
-      "id": "wp-en-2026-12-29-4f988c68f9",
-      "publishedAt": "2026-12-29T12:00:00.000Z",
-      "lang": "en",
-      "category": "economy",
-      "text": "The Philippine labor and employment department, announcing its jurisdiction over a dispute involving AirAsia Philippines, suspends the airline's planned layoff of 235 employees on January 1, 2027, as well as a labor strike by the pilots' union scheduled on December 31.",
-      "axes": [
-        "economy"
-      ],
-      "places": [
-        {
-          "code": "ph",
-          "name": "Philippines"
-        }
-      ],
-      "links": [
-        {
-          "name": "ABS-CBN News",
-          "url": "https://www.abs-cbn.com/news/business/2026/12/29/dole-stops-impending-termination-of-airasia-pilots-fas-1605"
-        },
-        {
-          "name": "Philippine Daily Inquirer",
-          "url": "https://newsinfo.inquirer.net/2365138/dole-steps-in-to-halt-airasia-layoffs-avert-dec-31-strike/"
-        },
-        {
-          "name": "The Philippine Star",
-          "url": "https://www.philstar.com/business/2026/12/29/2579839/dole-halts-airasia-philippines-job-cuts-bars-pilots-strike"
-        }
-      ],
-      "source": {
-        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
-        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
-      },
-      "kind": "general",
-      "actors": [
-        "ph"
-      ]
-    },
-    {
-      "id": "wp-en-2026-12-29-25b8c60ee5",
-      "publishedAt": "2026-12-29T12:00:00.000Z",
-      "lang": "en",
-      "category": "disaster",
-      "topic": "2026–27 North American winter",
-      "text": "At least three people are killed by fallen trees caused by a winter storm in Rockbridge County, Virginia, and Clarkstown, New York, United States.",
-      "axes": [
-        "security"
-      ],
-      "places": [
-        {
-          "code": "us",
-          "name": "United States"
-        }
-      ],
-      "links": [
-        {
-          "name": "AP",
-          "url": "https://apnews.com/article/severe-weather-rain-snow-3c6b66334a3cbdc896a82e4e8771250b"
-        }
-      ],
-      "source": {
-        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
-        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
-      },
-      "kind": "disaster",
-      "actors": [
-        "us"
-      ]
-    },
-    {
-      "id": "wp-en-2026-12-29-acd807cce4",
-      "publishedAt": "2026-12-29T12:00:00.000Z",
-      "lang": "en",
-      "category": "disaster",
-      "topic": "2026–2027 El Niño event",
-      "text": "At least 23 people are killed when a record-breaking 75-hour continuous snowfall causes multiple snow avalanches and a rockslide in Jammu and Kashmir, India.",
-      "axes": [
-        "security"
-      ],
-      "places": [
-        {
-          "code": "in",
-          "name": "India"
-        }
-      ],
-      "links": [
-        {
-          "name": "India Today",
-          "url": "https://www.indiatoday.in/india/jammu-and-kashmir/story/kashmir-snowfall-16-dead-avalanches-rockslide-sonamarg-evacuations-3070566-2026-12-29"
-        }
-      ],
-      "source": {
-        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
-        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
-      },
-      "kind": "disaster",
-      "actors": [
-        "in"
-      ]
-    },
-    {
-      "id": "wp-en-2026-12-29-56cda07425",
-      "publishedAt": "2026-12-29T12:00:00.000Z",
-      "lang": "en",
-      "category": "disaster",
-      "topic": "2026–2027 El Niño event",
-      "text": "The government of Tamil Nadu, India declares a state of emergency across all 38 districts due to widespread drought, and allocates Rs 6,000 crore (US$640.7 million) for relief efforts.",
-      "axes": [
-        "security",
-        "environment"
-      ],
-      "places": [
-        {
-          "code": "in",
-          "name": "India"
-        }
-      ],
-      "links": [
-        {
-          "name": "India Today",
-          "url": "https://www.indiatoday.in/india/tamil-nadu/story/tamil-nadu-drought-all-38-districts-rs-6000-crore-relief-ptag-3070606-2026-12-29"
-        }
-      ],
-      "source": {
-        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
-        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
-      },
-      "kind": "disaster",
-      "actors": [
-        "in"
-      ]
-    },
-    {
-      "id": "wp-en-2026-12-29-af374c958a",
-      "publishedAt": "2026-12-29T12:00:00.000Z",
-      "lang": "en",
-      "category": "disaster",
-      "text": "Brazilian football player Diógenes, his 11-month-old son, his mother, and the child's nanny are killed in a speedboat accident off Armação dos Búzios, Rio de Janeiro, Brazil. Rescuers recover 25 survivors, most with minor injuries.",
-      "axes": [
-        "security"
-      ],
-      "places": [
-        {
-          "code": "br",
-          "name": "Brazil"
-        }
-      ],
-      "links": [
-        {
-          "name": "AFP",
-          "url": "https://www.afp.com/en/santos-goalkeeper-diogenes-and-baby-son-among-four-killed-speedboat-accident"
-        }
-      ],
-      "source": {
-        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
-        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
-      },
-      "kind": "disaster",
-      "actors": [
-        "br"
-      ]
-    },
-    {
-      "id": "wp-en-2026-12-29-07ec167e1c",
-      "publishedAt": "2026-12-29T12:00:00.000Z",
-      "lang": "en",
-      "category": "disaster",
-      "text": "Four people are killed and twelve others are injured when a bus collides with a truck in Nadi, Ba Province, Fiji.",
-      "axes": [
-        "security"
-      ],
-      "places": [],
-      "links": [
-        {
-          "name": "Fiji Times",
-          "url": "https://www.fijitimes.com.fj/four-dead-12-critically-injured-in-nadi-bus-and-truck-accident/"
-        }
-      ],
-      "source": {
-        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
-        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
-      },
-      "kind": "disaster"
-    },
-    {
-      "id": "wp-en-2026-12-29-7e59a6f246",
-      "publishedAt": "2026-12-29T12:00:00.000Z",
+      "id": "wp-en-2026-12-30-9e2edac06a",
+      "publishedAt": "2026-12-30T12:00:00.000Z",
       "lang": "en",
       "category": "law",
-      "text": "A Kyrgyz parliamentary committee advances a bill to prohibit surrogacy for foreign nationals and impose prison sentences of eight to 20 years for violations, following the discovery of 22 infants born through surrogacy at a residence in Bishkek.",
+      "text": "Three people are killed and five others are injured during unrest at a Seyi Vibez concert in Lagos, Nigeria. Police have launched a manhunt for the singer.",
       "axes": [
-        "security",
-        "governance"
-      ],
-      "places": [],
-      "links": [
-        {
-          "name": "AFP via France 24",
-          "url": "https://www.france24.com/en/live-news/20261229-kyrgyzstan-moves-to-tighten-laws-as-surrogacy-scandal-grips-country"
-        }
-      ],
-      "source": {
-        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
-        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
-      },
-      "kind": "general"
-    },
-    {
-      "id": "wp-en-2026-12-29-4bca8f2b03",
-      "publishedAt": "2026-12-29T12:00:00.000Z",
-      "lang": "en",
-      "category": "politics",
-      "topic": "2026 Northern Cypriot parliamentary election",
-      "text": "Sıla Usar İncirli becomes the prime minister of Northern Cyprus, leading a coalition comprising the Republican Turkish Party and the Communal Democracy Party, the territory's first government since 2019 to support the reunification of Cyprus.",
-      "axes": [
-        "governance"
-      ],
-      "places": [],
-      "links": [
-        {
-          "name": "AFP via RFI",
-          "url": "https://www.rfi.fr/en/international-news/20261229-north-cyprus-new-pro-reunification-govt-takes-office"
-        },
-        {
-          "name": "Al Jazerra",
-          "url": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government"
-        }
-      ],
-      "source": {
-        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
-        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
-      },
-      "kind": "general",
-      "actors": [
-        "tr"
-      ]
-    },
-    {
-      "id": "wp-en-2026-12-29-b0ab0bec31",
-      "publishedAt": "2026-12-29T12:00:00.000Z",
-      "lang": "en",
-      "category": "politics",
-      "topic": "2026 United States attack on Cuba",
-      "text": "Hundreds of people gather outside the United States embassy in Nicosia, Cyprus, to protest against the American military strikes on Cuba, condemning the intervention as a violation of the United Nations Charter and of Cuba's sovereignty.",
-      "axes": [
-        "governance"
+        "security"
       ],
       "places": [
         {
-          "code": "us",
-          "name": "United States"
-        },
-        {
-          "code": "cu",
-          "name": "Cuba"
+          "code": "ng",
+          "name": "Nigeria"
         }
       ],
       "links": [
         {
-          "name": "Cyprus Mail",
-          "url": "https://cyprus-mail.com/2026/12/29/protest-outside-us-embassy-against-strikes-on-cuba"
+          "name": "The Punch",
+          "url": "https://punchng.com/police-launch-manhunt-for-seyi-vibez-after-three-die-at-lagos-concert/"
         }
       ],
       "source": {
         "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
-        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30"
       },
       "kind": "general",
       "actors": [
-        "us",
-        "cu"
-      ]
-    },
-    {
-      "id": "wp-en-2026-12-29-e7f9fb397d",
-      "publishedAt": "2026-12-29T12:00:00.000Z",
-      "lang": "en",
-      "category": "politics",
-      "topic": "International adoption of South Korean children",
-      "text": "The South Korean health and welfare ministry projects that the country will end 2026 without approving any foreign adoption of South Korean children to nonrelatives, marking the first time in seven decades that the practice has halted, following the government's takeover of adoption services from private agencies in July 2025 and its ratification of the Hague Adoption Convention.",
-      "axes": [
-        "governance"
-      ],
-      "places": [],
-      "links": [
-        {
-          "name": "AP",
-          "url": "https://apnews.com/article/south-korea-zero-foreign-adoptions-2026-6ea4ff36fab4b5eb8ced24c257332156"
-        }
-      ],
-      "source": {
-        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
-        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
-      },
-      "kind": "general",
-      "actors": [
-        "kr"
-      ]
-    },
-    {
-      "id": "wp-en-2026-12-29-13e542f5cb",
-      "publishedAt": "2026-12-29T12:00:00.000Z",
-      "lang": "en",
-      "category": "politics",
-      "text": "The 10th Jebtsundamba Khutuktu is formally enthroned as the reincarnation of the Jebtsundamba Khutuktu during a ceremony at Gandantegchinlen Monastery in Ulaanbaatar, Mongolia. In response, the government of China calls on the government of Mongolia to oppose the influence of the 14th Dalai Lama in the country.",
-      "axes": [
-        "governance"
-      ],
-      "places": [
-        {
-          "code": "cn",
-          "name": "China"
-        }
-      ],
-      "links": [
-        {
-          "name": "AFP",
-          "url": "https://www.afp.com/en/mongolia-enthrones-boy-buddhist-leader-risking-china-ire"
-        },
-        {
-          "name": "AP",
-          "url": "https://apnews.com/article/mongolia-buddhist-tibetan-spiritual-leader-bogd-4fc12cee3e64941ac0de39ee17a47a57"
-        }
-      ],
-      "source": {
-        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
-        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
-      },
-      "kind": "general",
-      "actors": [
-        "cn"
-      ]
-    },
-    {
-      "id": "wp-en-2026-12-29-6be6f7672b",
-      "publishedAt": "2026-12-29T12:00:00.000Z",
-      "lang": "en",
-      "category": "politics",
-      "text": "Iraqi prime minister Ali al-Zaidi orders formations of the militia Harakat Hezbollah al-Nujaba to be detached and placed under the command of the Popular Mobilization Forces, as part of a campaign against Iranian-backed factions.",
-      "axes": [
-        "governance"
-      ],
-      "places": [],
-      "links": [
-        {
-          "name": "The National",
-          "url": "https://www.thenationalnews.com/news/mena/2026/12/29/iraq-pm-orders-pmfs-baghdad-belt-command-and-12th-brigade-to-split-from-iran-backed-nujaba-militia/"
-        }
-      ],
-      "source": {
-        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
-        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
-      },
-      "kind": "general",
-      "actors": [
-        "iq",
-        "hezbollah",
-        "ir"
+        "ng"
       ]
     },
     {
