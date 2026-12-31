@@ -1,93 +1,131 @@
 {
   "schemaVersion": 1,
   "country": "uk",
-  "generatedAt": "2026-12-31T06:34:37.434Z",
+  "generatedAt": "2026-12-31T16:29:17.226Z",
   "baseline": {
     "polls": {
       "lab": 0.2833,
       "con": 0.2183,
-      "reform": 0.2133,
-      "libdem": 0.1017,
+      "reform": 0.2083,
+      "libdem": 0.1033,
       "green": 0.0917,
       "snp": 0.0283,
       "plaid": 0.01,
-      "other": 0.0533
+      "other": 0.0567
     },
-    "pollsAsOf": "2026-12-31T06:34:37.434Z",
+    "pollsAsOf": "2026-12-31T16:29:17.226Z",
     "indicators": {}
   },
-  "events": [
-    {
-      "id": "ukbill-4124-2306409f20",
-      "templateId": "live_bill_intl",
-      "severity": "medium",
-      "axes": [
-        "governance"
-      ],
-      "occurredAt": "2026-12-24T12:33:40.536Z",
-      "slots": {
-        "title": "Health Bill",
-        "status": "Berichtsphase (Oberhaus)",
-        "status_de": "Berichtsphase (Oberhaus)",
-        "status_en": "Report stage (Lords)",
-        "initiative": "UK Government",
-        "initiators": "lab"
-      },
-      "source": {
-        "name": "UK Parliament – Bills",
-        "url": "https://bills.parliament.uk/bills/4124"
-      }
-    },
-    {
-      "id": "ukbill-4290-cc4c31d5a9",
-      "templateId": "live_bill_intl",
-      "severity": "medium",
-      "axes": [
-        "governance"
-      ],
-      "occurredAt": "2026-12-24T12:18:50.105Z",
-      "slots": {
-        "title": "Highways (Financing) Bill",
-        "status": "2. Lesung (Oberhaus)",
-        "status_de": "2. Lesung (Oberhaus)",
-        "status_en": "2nd reading (Lords)",
-        "initiative": "UK Government",
-        "initiators": "lab"
-      },
-      "source": {
-        "name": "UK Parliament – Bills",
-        "url": "https://bills.parliament.uk/bills/4290"
-      }
-    },
-    {
-      "id": "ukbill-4129-40b7311b37",
-      "templateId": "live_bill_intl",
-      "severity": "medium",
-      "axes": [
-        "governance"
-      ],
-      "occurredAt": "2026-12-24T12:12:43.661Z",
-      "slots": {
-        "title": "Financial Services and Markets Bill [HL]",
-        "status": "Berichtsphase (Unterhaus)",
-        "status_de": "Berichtsphase (Unterhaus)",
-        "status_en": "Report stage (Commons)",
-        "initiative": "UK Government",
-        "initiators": "lab"
-      },
-      "source": {
-        "name": "UK Parliament – Bills",
-        "url": "https://bills.parliament.uk/bills/4129"
-      }
-    }
-  ],
+  "events": [],
   "news": [
     {
-      "id": "wp-en-2026-12-31-6ccd9d8e69",
+      "id": "wp-en-2026-12-31-6a88301f1a",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "lang": "en",
+      "category": "conflict",
+      "topic": "Sudanese civil war",
+      "text": "Three civilians, including an Al Jazeera cameraman, are killed following an airstrike on a hotel in Gedaref, Sudan.",
+      "axes": [
+        "security",
+        "foreign"
+      ],
+      "places": [
+        {
+          "code": "sd",
+          "name": "Sudan"
+        }
+      ],
+      "links": [
+        {
+          "name": "Sudan Tribune",
+          "url": "https://sudantribune.com/article/322974"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31"
+      },
+      "kind": "conflict",
+      "actors": [
+        "sd"
+      ]
+    },
+    {
+      "id": "wp-en-2026-12-31-6367f3a5e2",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "lang": "en",
+      "category": "economy",
+      "topic": "Economy of Bangladesh",
+      "text": "Bangladesh Bank announces the liquidation of Padma Bank after roughly 89% of its loans defaulted, the first closure of a commercial bank in the country.",
+      "axes": [
+        "economy"
+      ],
+      "places": [
+        {
+          "code": "bd",
+          "name": "Bangladesh"
+        }
+      ],
+      "links": [
+        {
+          "name": "The Daily Star",
+          "url": "https://www.thedailystar.net/business/news/bangladesh-bank-liquidate-padma-bank-4374446"
+        },
+        {
+          "name": "bdnews24",
+          "url": "https://bdnews24.com/business/aty6841w1s"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31"
+      },
+      "kind": "general",
+      "actors": [
+        "bd"
+      ]
+    },
+    {
+      "id": "wp-en-2026-12-31-7200cd540e",
       "publishedAt": "2026-12-31T12:00:00.000Z",
       "lang": "en",
       "category": "disaster",
-      "text": "23 people are killed and 25 others are injured after a tour bus crashed and plunged down a cliff in Erzurum, Erzurum Province, Turkey.",
+      "topic": "2026 Gurez avalanche",
+      "text": "At least 65 people are killed and dozens are reported missing after an avalanche struck yesterday in Gurez, Jammu and Kashmir, India.",
+      "axes": [
+        "security"
+      ],
+      "places": [
+        {
+          "code": "in",
+          "name": "India"
+        }
+      ],
+      "links": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir"
+        },
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/india-news-scores-feared-dead-after-avalanche-buries-kashmir-village/live-80323748"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31"
+      },
+      "kind": "disaster",
+      "actors": [
+        "in"
+      ]
+    },
+    {
+      "id": "wp-en-2026-12-31-485938a0e4",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "lang": "en",
+      "category": "disaster",
+      "text": "Twenty-three people are killed and 25 others are injured when a tour bus crashes and plunges down a cliff in Erzurum, Erzurum Province, Turkey.",
       "axes": [
         "security"
       ],
@@ -98,6 +136,10 @@
         }
       ],
       "links": [
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/bus-crash-turkey-highway-aa53702c518c654ac41fb3e0f4e53b88"
+        },
         {
           "name": "TRT Haber",
           "url": "https://www.trthaber.com/haber/turkiye/erzurumda-sarampole-devrilen-otobusteki-23-kisi-oldu-968525.html"
@@ -279,37 +321,6 @@
         "ru",
         "ua",
         "by"
-      ]
-    },
-    {
-      "id": "wp-en-2026-12-30-b615f07609",
-      "publishedAt": "2026-12-30T12:00:00.000Z",
-      "lang": "en",
-      "category": "culture",
-      "topic": "2026–2027 El Niño event",
-      "text": "The Rose Parade in Pasadena, California, United States, is postponed for the first time in its history due to bad weather.",
-      "axes": [
-        "society"
-      ],
-      "places": [
-        {
-          "code": "us",
-          "name": "United States"
-        }
-      ],
-      "links": [
-        {
-          "name": "CNN",
-          "url": "https://www.cnn.com/weather/live-news/california-storms-rain-snow-el-nino"
-        }
-      ],
-      "source": {
-        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
-        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30"
-      },
-      "kind": "general",
-      "actors": [
-        "us"
       ]
     },
     {
@@ -547,6 +558,39 @@
       ]
     },
     {
+      "id": "wp-en-2026-12-30-7ee6db44fc",
+      "publishedAt": "2026-12-30T12:00:00.000Z",
+      "lang": "en",
+      "category": "law",
+      "topic": "Odebrecht case",
+      "text": "A Panamanian court sentences former president Ricardo Martinelli in absentia to ten years in prison and imposes an US$11 million fine for money laundering involving Brazilian construction company Odebrecht. Martinelli resides in Colombia under political asylum.",
+      "axes": [
+        "security",
+        "migration",
+        "governance"
+      ],
+      "places": [
+        {
+          "code": "co",
+          "name": "Colombia"
+        }
+      ],
+      "links": [
+        {
+          "name": "AFP",
+          "url": "https://www.afp.com/en/ex-panama-president-hit-10-year-jail-term-money-laundering"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30"
+      },
+      "kind": "general",
+      "actors": [
+        "co"
+      ]
+    },
+    {
       "id": "wp-en-2026-12-30-9e2edac06a",
       "publishedAt": "2026-12-30T12:00:00.000Z",
       "lang": "en",
@@ -577,11 +621,11 @@
       ]
     },
     {
-      "id": "govuk-c0c40ed8d8",
-      "publishedAt": "2026-12-31T00:01:04.000Z",
+      "id": "govuk-db1c3424c3",
+      "publishedAt": "2026-12-31T15:25:08.000Z",
       "lang": "en",
       "category": "government",
-      "text": "Douglas Alexander: 2027 Will Deliver for Scotland: In his New Year message, the Scottish Secretary sets out why Scotland has reason to feel hope and optimism going into 2027.",
+      "text": "A Gennard v Griff Agriculture Ltd (In Voluntary Liquidation): 6006407/2025: Employment Tribunal decision.",
       "axes": [
         "governance"
       ],
@@ -589,7 +633,7 @@
       "links": [
         {
           "name": "GOV.UK",
-          "url": "https://www.gov.uk/government/news/douglas-alexander-2027-will-deliver-for-scotland"
+          "url": "https://www.gov.uk/employment-tribunal-decisions/a-gennard-v-griff-agriculture-ltd-in-voluntary-liquidation-6006407-slash-2025"
         }
       ],
       "source": {
@@ -600,11 +644,11 @@
       "national": true
     },
     {
-      "id": "govuk-f6a6495abb",
-      "publishedAt": "2026-12-30T22:40:37.000Z",
+      "id": "govuk-79b597cb47",
+      "publishedAt": "2026-12-31T15:23:31.000Z",
       "lang": "en",
       "category": "government",
-      "text": "MHRA colleague recognised in 2027 New Year Honours for services to public health: Dr Caroline Addey has been recognised with an MBE for her exceptional dedication to public health, supporting colleagues, inspiring future scientists and making a difference in the wider community",
+      "text": "F Beraki v Top Tier Staff Ltd: 6023262/2024: Employment Tribunal decision.",
       "axes": [
         "governance"
       ],
@@ -612,7 +656,7 @@
       "links": [
         {
           "name": "GOV.UK",
-          "url": "https://www.gov.uk/government/news/mhra-colleague-recognised-in-2027-new-year-honours-for-services-to-public-health"
+          "url": "https://www.gov.uk/employment-tribunal-decisions/f-beraki-v-top-tier-staff-ltd-6023262-slash-2024"
         }
       ],
       "source": {
@@ -623,11 +667,11 @@
       "national": true
     },
     {
-      "id": "govuk-b31e1357b6",
-      "publishedAt": "2026-12-30T22:30:01.000Z",
+      "id": "govuk-24b821f230",
+      "publishedAt": "2026-12-31T15:21:34.000Z",
       "lang": "en",
       "category": "government",
-      "text": "UK celebrates recipients from Northern Ireland in HM The King's New Year Honours List: 51 people from Northern Ireland are celebrated in His Majesty The King’s New Year Honours List 2027 today, 30 December.",
+      "text": "Mr T O Connor v D McCains Racing Ltd: 6016034/2025: Employment Tribunal decision.",
       "axes": [
         "governance"
       ],
@@ -635,7 +679,7 @@
       "links": [
         {
           "name": "GOV.UK",
-          "url": "https://www.gov.uk/government/news/uk-celebrates-recipients-from-northern-ireland-in-hm-the-kings-new-year-honours-list"
+          "url": "https://www.gov.uk/employment-tribunal-decisions/mr-t-o-connor-v-d-mccains-racing-ltd-6016034-slash-2025"
         }
       ],
       "source": {

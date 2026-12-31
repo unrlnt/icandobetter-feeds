@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "country": "de",
-  "generatedAt": "2026-12-31T06:34:37.434Z",
+  "generatedAt": "2026-12-31T16:29:17.226Z",
   "baseline": {
     "polls": {
       "cdu_csu": 0.2023,
@@ -525,11 +525,113 @@
       ]
     },
     {
-      "id": "wp-en-2026-12-31-6ccd9d8e69",
+      "id": "wp-en-2026-12-31-6a88301f1a",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "lang": "en",
+      "category": "conflict",
+      "topic": "Sudanese civil war",
+      "text": "Three civilians, including an Al Jazeera cameraman, are killed following an airstrike on a hotel in Gedaref, Sudan.",
+      "axes": [
+        "security",
+        "foreign"
+      ],
+      "places": [
+        {
+          "code": "sd",
+          "name": "Sudan"
+        }
+      ],
+      "links": [
+        {
+          "name": "Sudan Tribune",
+          "url": "https://sudantribune.com/article/322974"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31"
+      },
+      "kind": "conflict",
+      "actors": [
+        "sd"
+      ]
+    },
+    {
+      "id": "wp-en-2026-12-31-6367f3a5e2",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "lang": "en",
+      "category": "economy",
+      "topic": "Economy of Bangladesh",
+      "text": "Bangladesh Bank announces the liquidation of Padma Bank after roughly 89% of its loans defaulted, the first closure of a commercial bank in the country.",
+      "axes": [
+        "economy"
+      ],
+      "places": [
+        {
+          "code": "bd",
+          "name": "Bangladesh"
+        }
+      ],
+      "links": [
+        {
+          "name": "The Daily Star",
+          "url": "https://www.thedailystar.net/business/news/bangladesh-bank-liquidate-padma-bank-4374446"
+        },
+        {
+          "name": "bdnews24",
+          "url": "https://bdnews24.com/business/aty6841w1s"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31"
+      },
+      "kind": "general",
+      "actors": [
+        "bd"
+      ]
+    },
+    {
+      "id": "wp-en-2026-12-31-7200cd540e",
       "publishedAt": "2026-12-31T12:00:00.000Z",
       "lang": "en",
       "category": "disaster",
-      "text": "23 people are killed and 25 others are injured after a tour bus crashed and plunged down a cliff in Erzurum, Erzurum Province, Turkey.",
+      "topic": "2026 Gurez avalanche",
+      "text": "At least 65 people are killed and dozens are reported missing after an avalanche struck yesterday in Gurez, Jammu and Kashmir, India.",
+      "axes": [
+        "security"
+      ],
+      "places": [
+        {
+          "code": "in",
+          "name": "India"
+        }
+      ],
+      "links": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir"
+        },
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/india-news-scores-feared-dead-after-avalanche-buries-kashmir-village/live-80323748"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31"
+      },
+      "kind": "disaster",
+      "actors": [
+        "in"
+      ]
+    },
+    {
+      "id": "wp-en-2026-12-31-485938a0e4",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "lang": "en",
+      "category": "disaster",
+      "text": "Twenty-three people are killed and 25 others are injured when a tour bus crashes and plunges down a cliff in Erzurum, Erzurum Province, Turkey.",
       "axes": [
         "security"
       ],
@@ -540,6 +642,10 @@
         }
       ],
       "links": [
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/bus-crash-turkey-highway-aa53702c518c654ac41fb3e0f4e53b88"
+        },
         {
           "name": "TRT Haber",
           "url": "https://www.trthaber.com/haber/turkiye/erzurumda-sarampole-devrilen-otobusteki-23-kisi-oldu-968525.html"
@@ -754,37 +860,6 @@
       ]
     },
     {
-      "id": "wp-en-2026-12-30-b615f07609",
-      "publishedAt": "2026-12-30T12:00:00.000Z",
-      "lang": "en",
-      "category": "culture",
-      "topic": "2026–2027 El Niño event",
-      "text": "The Rose Parade in Pasadena, California, United States, is postponed for the first time in its history due to bad weather.",
-      "axes": [
-        "society"
-      ],
-      "places": [
-        {
-          "code": "us",
-          "name": "United States"
-        }
-      ],
-      "links": [
-        {
-          "name": "CNN",
-          "url": "https://www.cnn.com/weather/live-news/california-storms-rain-snow-el-nino"
-        }
-      ],
-      "source": {
-        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
-        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30"
-      },
-      "kind": "general",
-      "actors": [
-        "us"
-      ]
-    },
-    {
       "id": "wp-en-2026-12-30-7093fa3f2f",
       "publishedAt": "2026-12-30T12:00:00.000Z",
       "lang": "en",
@@ -985,6 +1060,39 @@
       "actors": [
         "kr",
         "kp"
+      ]
+    },
+    {
+      "id": "wp-en-2026-12-30-7ee6db44fc",
+      "publishedAt": "2026-12-30T12:00:00.000Z",
+      "lang": "en",
+      "category": "law",
+      "topic": "Odebrecht case",
+      "text": "A Panamanian court sentences former president Ricardo Martinelli in absentia to ten years in prison and imposes an US$11 million fine for money laundering involving Brazilian construction company Odebrecht. Martinelli resides in Colombia under political asylum.",
+      "axes": [
+        "security",
+        "migration",
+        "governance"
+      ],
+      "places": [
+        {
+          "code": "co",
+          "name": "Colombia"
+        }
+      ],
+      "links": [
+        {
+          "name": "AFP",
+          "url": "https://www.afp.com/en/ex-panama-president-hit-10-year-jail-term-money-laundering"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30"
+      },
+      "kind": "general",
+      "actors": [
+        "co"
       ]
     },
     {
