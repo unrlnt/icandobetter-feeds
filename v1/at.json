@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "country": "at",
-  "generatedAt": "2027-01-01T01:26:07.285Z",
+  "generatedAt": "2027-01-01T12:54:08.236Z",
   "baseline": {
     "polls": {
       "fpoe": 0.39,
@@ -11,7 +11,7 @@
       "gruene": 0.1217,
       "other": 0.065
     },
-    "pollsAsOf": "2027-01-01T01:26:07.285Z",
+    "pollsAsOf": "2027-01-01T12:54:08.236Z",
     "indicators": {
       "inflation": 3,
       "unemployment": 6.6,
@@ -148,6 +148,84 @@
   ],
   "news": [
     {
+      "id": "wp-en-2027-01-01-ccd2d51c5e",
+      "publishedAt": "2027-01-01T12:00:00.000Z",
+      "lang": "en",
+      "category": "health",
+      "topic": "Smoking in the United Kingdom",
+      "text": "The Tobacco and Vapes Act 2026 enters into force in the United Kingdom, banning the sale of cigarettes and tobacco products to anyone born in 2009 or later.",
+      "axes": [
+        "welfare",
+        "environment"
+      ],
+      "places": [
+        {
+          "code": "uk",
+          "name": "United Kingdom"
+        }
+      ],
+      "links": [
+        {
+          "name": "AFP via Radio New Zealand",
+          "url": "https://www.rnz.co.nz/news/world/3397366/law-creating-smoke-free-generation-enters-force-in-uk"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1"
+      },
+      "kind": "general",
+      "actors": [
+        "uk"
+      ]
+    },
+    {
+      "id": "wp-en-2027-01-01-1f5afa0b46",
+      "publishedAt": "2027-01-01T12:00:00.000Z",
+      "lang": "en",
+      "category": "international",
+      "topic": "Malaysia–Singapore relations",
+      "text": "The exemption of Singaporean citizens from the Malaysia Digital Arrival Card ends, requiring them to fill out an online form before crossing the Malaysia–Singapore border.",
+      "axes": [
+        "foreign"
+      ],
+      "places": [],
+      "links": [
+        {
+          "name": "The Straits Times",
+          "url": "https://www.straitstimes.com/asia/smooth-start-to-malaysia-digital-arrival-card-rollout-for-singaporeans-but-enforcement-unclear"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1"
+      },
+      "kind": "general"
+    },
+    {
+      "id": "wp-en-2027-01-01-990be12a37",
+      "publishedAt": "2027-01-01T12:00:00.000Z",
+      "lang": "en",
+      "category": "law",
+      "text": "One person is killed and two others are injured in a stabbing attack in Slough, Berkshire, England. Two men are arrested in connection.",
+      "axes": [
+        "security",
+        "foreign"
+      ],
+      "places": [],
+      "links": [
+        {
+          "name": "The Independent",
+          "url": "https://www.independent.co.uk/news/uk/home-news/slough-thames-valley-cctv-press-association-dave-clark-b3110948.html"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1"
+      },
+      "kind": "general"
+    },
+    {
       "id": "wp-en-2026-12-31-d90d68efa6",
       "publishedAt": "2026-12-31T12:00:00.000Z",
       "lang": "en",
@@ -211,6 +289,118 @@
       "kind": "conflict",
       "actors": [
         "sd"
+      ]
+    },
+    {
+      "id": "wp-en-2026-12-31-6c1712d06a",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "lang": "en",
+      "category": "conflict",
+      "topic": "2026 Lebanese protests",
+      "text": "At least 35 protesters and several Lebanese Armed Forces soldiers are injured in clashes with Hezbollah supporters in Beirut, Lebanon.",
+      "axes": [
+        "security",
+        "foreign"
+      ],
+      "places": [
+        {
+          "code": "lb",
+          "name": "Lebanon"
+        }
+      ],
+      "links": [
+        {
+          "name": "Xinhua",
+          "url": "https://english.news.cn/20270101/5cdaf8a9052344479228abf8d9b49d16/c.html"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31"
+      },
+      "kind": "conflict",
+      "actors": [
+        "lb",
+        "hezbollah"
+      ]
+    },
+    {
+      "id": "wp-en-2026-12-31-992864f2fa",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "lang": "en",
+      "category": "economy",
+      "topic": "2025–present Canada–United States trade war, Tariffs in the second Trump administration",
+      "text": "United States president Donald Trump orders an increase from 25% to 35% in tariffs on vehicle and automotive part imports from Canada, including non-U.S. components of goods covered by the United States–Mexico–Canada Agreement.",
+      "axes": [
+        "economy",
+        "governance"
+      ],
+      "places": [
+        {
+          "code": "us",
+          "name": "United States"
+        },
+        {
+          "code": "ca",
+          "name": "Canada"
+        },
+        {
+          "code": "mx",
+          "name": "Mexico"
+        }
+      ],
+      "links": [
+        {
+          "name": "AFP",
+          "url": "https://www.afp.com/en/us-says-tariffs-canadian-vehicles-and-auto-parts-rise-35"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31"
+      },
+      "kind": "general",
+      "actors": [
+        "us",
+        "ca",
+        "mx"
+      ]
+    },
+    {
+      "id": "wp-en-2026-12-31-3e2fdaaa5e",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "lang": "en",
+      "category": "economy",
+      "topic": "Rwanda–United States relations, South Africa–United States relations",
+      "text": "U.S. president Trump issues a proclamation terminating Rwanda's and South Africa's preferential trade benefits under the African Growth and Opportunity Act, effective January 1, 2027, citing their alleged failure to meet the program's eligibility requirements.",
+      "axes": [
+        "economy",
+        "governance"
+      ],
+      "places": [
+        {
+          "code": "us",
+          "name": "U.S."
+        },
+        {
+          "code": "za",
+          "name": "South Africa"
+        }
+      ],
+      "links": [
+        {
+          "name": "AFP",
+          "url": "https://www.afp.com/en/trump-removes-south-africa-rwanda-africa-trade-deal"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31"
+      },
+      "kind": "claim",
+      "actors": [
+        "us",
+        "za"
       ]
     },
     {
@@ -284,11 +474,11 @@
       ]
     },
     {
-      "id": "wp-en-2026-12-31-e4ac8f0554",
+      "id": "wp-en-2026-12-31-485938a0e4",
       "publishedAt": "2026-12-31T12:00:00.000Z",
       "lang": "en",
       "category": "disaster",
-      "text": "23 people are killed and 25 others are injured when a tour bus crashes and plunges down a cliff in Erzurum, Erzurum Province, Turkey.",
+      "text": "Twenty-three people are killed and 25 others are injured when a tour bus crashes and plunges down a cliff in Erzurum, Erzurum Province, Turkey.",
       "axes": [
         "security"
       ],
@@ -315,6 +505,103 @@
       "kind": "disaster",
       "actors": [
         "tr"
+      ]
+    },
+    {
+      "id": "wp-en-2026-12-31-07d176e7db",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "lang": "en",
+      "category": "disaster",
+      "text": "Twelve people are killed and several others are injured after a traffic collision on the R36 in Limpopo, South Africa.",
+      "axes": [
+        "security"
+      ],
+      "places": [
+        {
+          "code": "za",
+          "name": "South Africa"
+        }
+      ],
+      "links": [
+        {
+          "name": "Independent Online",
+          "url": "https://iol.co.za/news/crime-and-courts/12-killed-in-limpopo-crash-days-after-16-die-on-same-road/"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31"
+      },
+      "kind": "disaster",
+      "actors": [
+        "za"
+      ]
+    },
+    {
+      "id": "wp-en-2026-12-31-42ffa806d6",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "lang": "en",
+      "category": "disaster",
+      "text": "One person is killed and ten others are injured after a structural collapse at a bar in Salvador, Bahia, Brazil.",
+      "axes": [
+        "security"
+      ],
+      "places": [
+        {
+          "code": "br",
+          "name": "Brazil"
+        }
+      ],
+      "links": [
+        {
+          "name": "g1",
+          "url": "https://g1.globo.com/ba/bahia/noticia/2027/01/01/desabamento-morte-feridos-durante-festa-de-reveillon-em-salvador.ghtml"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31"
+      },
+      "kind": "disaster",
+      "actors": [
+        "br"
+      ]
+    },
+    {
+      "id": "wp-en-2026-12-31-5e95b04f05",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "lang": "en",
+      "category": "law",
+      "topic": "2026 United States attack on Cuba",
+      "text": "The Council for a Democratic Transition in Cuba reports that authorities transferred opposition activist Manuel Cuesta Morúa from detention to house arrest and impose a fine over alleged incitement following a United States airstrike in Havana.",
+      "axes": [
+        "security",
+        "foreign"
+      ],
+      "places": [
+        {
+          "code": "us",
+          "name": "United States"
+        },
+        {
+          "code": "cu",
+          "name": "Cuba"
+        }
+      ],
+      "links": [
+        {
+          "name": "AFP via France 24",
+          "url": "https://www.france24.com/en/live-news/20261231-cuba-releases-dissident-detained-after-us-airstrike"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31"
+      },
+      "kind": "claim",
+      "actors": [
+        "cu",
+        "us"
       ]
     },
     {
