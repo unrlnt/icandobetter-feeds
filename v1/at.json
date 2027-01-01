@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "country": "at",
-  "generatedAt": "2027-01-01T12:54:08.236Z",
+  "generatedAt": "2027-01-01T22:18:52.148Z",
   "baseline": {
     "polls": {
       "fpoe": 0.39,
@@ -11,7 +11,7 @@
       "gruene": 0.1217,
       "other": 0.065
     },
-    "pollsAsOf": "2027-01-01T12:54:08.236Z",
+    "pollsAsOf": "2027-01-01T22:18:52.148Z",
     "indicators": {
       "inflation": 3,
       "unemployment": 6.6,
@@ -148,6 +148,264 @@
   ],
   "news": [
     {
+      "id": "wp-de-a57c2b5de8",
+      "publishedAt": "2027-01-01T16:35:00.000Z",
+      "lang": "de",
+      "topic": "Vereinigtes Königreich",
+      "text": "Im Vereinigten Königreich ist ein Gesetz in Kraft getreten, das den Verkauf von Tabak an alle ab 2009 geborenen Menschen verbietet.",
+      "axes": [
+        "governance"
+      ],
+      "places": [
+        {
+          "code": "uk",
+          "name": "Vereinigten Königreich"
+        }
+      ],
+      "links": [
+        {
+          "name": "Wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Vereinigtes_K%C3%B6nigreich"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Hauptseite, In den Nachrichten (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Wikipedia:Hauptseite/Aktuelles"
+      },
+      "kind": "general",
+      "actors": [
+        "uk"
+      ]
+    },
+    {
+      "id": "wp-en-2027-01-01-a0f883fc01",
+      "publishedAt": "2027-01-01T12:00:00.000Z",
+      "lang": "en",
+      "category": "conflict",
+      "topic": "2026–2027 Yemen offensives",
+      "text": "The Yemeni Air Force launches five airstrikes on the Houthis in the Taiz Governorate, Yemen.",
+      "axes": [
+        "security",
+        "foreign"
+      ],
+      "places": [
+        {
+          "code": "ye",
+          "name": "Yemen"
+        }
+      ],
+      "links": [
+        {
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?update=5296343"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1"
+      },
+      "kind": "conflict",
+      "actors": [
+        "ye",
+        "houthis"
+      ]
+    },
+    {
+      "id": "wp-en-2027-01-01-f2d7fb8306",
+      "publishedAt": "2027-01-01T12:00:00.000Z",
+      "lang": "en",
+      "category": "conflict",
+      "topic": "Israeli bombing of the Gaza Strip",
+      "text": "At least 20 Palestinians are killed by Israeli attacks across Gaza, including two children and a paramedic.",
+      "axes": [
+        "security",
+        "foreign"
+      ],
+      "places": [
+        {
+          "code": "ps",
+          "name": "Gaza"
+        }
+      ],
+      "links": [
+        {
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?update=5297143"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.com/news/articles/cmzxx0gyj8k0o"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1"
+      },
+      "kind": "conflict",
+      "actors": [
+        "ps",
+        "il"
+      ]
+    },
+    {
+      "id": "wp-en-2027-01-01-dd02f61891",
+      "publishedAt": "2027-01-01T12:00:00.000Z",
+      "lang": "en",
+      "category": "conflict",
+      "topic": "Israeli bombing of the Gaza Strip",
+      "text": "The Israel Defense Forces says that they have killed five Hamas and Palestinian Islamic Jihad militants in strikes in the Gaza Strip, including a Hamas sniper who took part in the October 7 attacks. The strikes are reported to be the first of 2027.",
+      "axes": [
+        "security",
+        "foreign"
+      ],
+      "places": [
+        {
+          "code": "il",
+          "name": "Israel"
+        },
+        {
+          "code": "ps",
+          "name": "Gaza Strip"
+        }
+      ],
+      "links": [
+        {
+          "name": "The Jerusalem Post",
+          "url": "https://www.jpost.com/israel-news/defense-news/article-920058"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1"
+      },
+      "kind": "conflict",
+      "actors": [
+        "il",
+        "hamas",
+        "ps"
+      ]
+    },
+    {
+      "id": "wp-en-2027-01-01-1665dbfb7c",
+      "publishedAt": "2027-01-01T12:00:00.000Z",
+      "lang": "en",
+      "category": "conflict",
+      "topic": "Colombian conflict",
+      "text": "A truck explodes outside a military base in Pamplona, Colombia, killing two people and wounding ten more. Authorities blame the ELN for the attack.",
+      "axes": [
+        "security",
+        "foreign"
+      ],
+      "places": [
+        {
+          "code": "co",
+          "name": "Colombia"
+        }
+      ],
+      "links": [
+        {
+          "name": "The Punch",
+          "url": "https://punchng.com/bomb-attack-kills-two-injures-six-in-colombia/"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1"
+      },
+      "kind": "claim",
+      "actors": [
+        "co"
+      ]
+    },
+    {
+      "id": "wp-en-2027-01-01-eb7d76ac3c",
+      "publishedAt": "2027-01-01T12:00:00.000Z",
+      "lang": "en",
+      "category": "conflict",
+      "topic": "Colombian conflict",
+      "text": "The Colombian military bombs what President Abelardo de la Espriella calls \"high-value strategic narco-terrorist targets,\" killing or wounding at least 29 people.",
+      "axes": [
+        "security",
+        "foreign",
+        "governance"
+      ],
+      "places": [],
+      "links": [
+        {
+          "name": "CNN",
+          "url": "https://www.cnn.com/2027/01/01/americas/colombia-strike-armed-group-latam-intl?utm_source=cnn_Breaking_News&utm_medium=email"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1"
+      },
+      "kind": "conflict"
+    },
+    {
+      "id": "wp-en-2027-01-01-bf83ea9c35",
+      "publishedAt": "2027-01-01T12:00:00.000Z",
+      "lang": "en",
+      "category": "culture",
+      "topic": "2027 in public domain",
+      "text": "Public Domain Day occurs in international copyright law. Works newly entering the public domain include the 1931 American films Frankenstein and Dracula, the first named appearance of the Disney character Pluto, and the first appearance of the French children's book character Babar the Elephant.",
+      "axes": [
+        "society"
+      ],
+      "places": [],
+      "links": [
+        {
+          "name": "Smithsonian Magazine",
+          "url": "https://www.smithsonianmag.com/arts-culture/happy-public-domain-day-starting-in-2027-you-will-be-free-to-summon-boris-karloffs-frankenstein-and-bela-lugosis-dracula-from-the-grave-180990117/"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/notable-works-public-domain-list-2027/"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1"
+      },
+      "kind": "general",
+      "actors": [
+        "us",
+        "fr"
+      ]
+    },
+    {
+      "id": "wp-en-2027-01-01-ce20cc287d",
+      "publishedAt": "2027-01-01T12:00:00.000Z",
+      "lang": "en",
+      "category": "economy",
+      "topic": "Collapse of Evergrande Group",
+      "text": "An intermediate people's court in Guangzhou, China, declares Hengda Real Estate Group, Evergrande Group's principal property development subsidiary, bankrupt after determining that the company cannot repay its debts and lacks sufficient assets to cover its liabilities.",
+      "axes": [
+        "economy",
+        "security"
+      ],
+      "places": [
+        {
+          "code": "cn",
+          "name": "China"
+        }
+      ],
+      "links": [
+        {
+          "name": "AFP",
+          "url": "https://www.afp.com/en/china-court-declares-main-evergrande-property-unit-bankrupt"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1"
+      },
+      "kind": "general",
+      "actors": [
+        "cn"
+      ]
+    },
+    {
       "id": "wp-en-2027-01-01-ccd2d51c5e",
       "publishedAt": "2027-01-01T12:00:00.000Z",
       "lang": "en",
@@ -203,27 +461,28 @@
       "kind": "general"
     },
     {
-      "id": "wp-en-2027-01-01-990be12a37",
+      "id": "wp-en-2027-01-01-ecf44ec487",
       "publishedAt": "2027-01-01T12:00:00.000Z",
       "lang": "en",
-      "category": "law",
-      "text": "One person is killed and two others are injured in a stabbing attack in Slough, Berkshire, England. Two men are arrested in connection.",
-      "axes": [
-        "security",
-        "foreign"
-      ],
+      "category": "sports",
+      "topic": "2027 Rose Bowl",
+      "text": "In American college football, organizers for the Rose Bowl Game postpone the matchup, traditionally played on New Year's Day, to January 2, due to severe weather. It is the first time the game has been postponed in its 125-year history.",
+      "axes": [],
       "places": [],
       "links": [
         {
-          "name": "The Independent",
-          "url": "https://www.independent.co.uk/news/uk/home-news/slough-thames-valley-cctv-press-association-dave-clark-b3110948.html"
+          "name": "CNN",
+          "url": "https://www.cnn.com/weather/live-news/california-storms-rain-snow-el-nino?t=1798830587859&post-id=cmydclxad00013b6ttz7qs8hi&utm_source=cnn_Breaking_News&utm_medium=email"
         }
       ],
       "source": {
         "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1"
       },
-      "kind": "general"
+      "kind": "general",
+      "actors": [
+        "us"
+      ]
     },
     {
       "id": "wp-en-2026-12-31-d90d68efa6",
@@ -257,6 +516,39 @@
         "sa",
         "ye",
         "houthis"
+      ]
+    },
+    {
+      "id": "wp-en-2026-12-31-8260be384b",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "lang": "en",
+      "category": "conflict",
+      "topic": "2026 Yemen offensives, Siege of Taiz",
+      "text": "A number of people are killed or wounded by the Houthi shelling of a mosque in Taiz, Yemen.",
+      "axes": [
+        "security",
+        "foreign"
+      ],
+      "places": [
+        {
+          "code": "ye",
+          "name": "Yemen"
+        }
+      ],
+      "links": [
+        {
+          "name": "Al Arabiya",
+          "url": "https://english.alarabiya.net/News/middle-east/2027/01/01/yemen-says-houthis-shelled-mosque-in-taiz-killing-and-wounding-dozens"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31"
+      },
+      "kind": "conflict",
+      "actors": [
+        "houthis",
+        "ye"
       ]
     },
     {
@@ -568,12 +860,12 @@
       ]
     },
     {
-      "id": "wp-en-2026-12-31-5e95b04f05",
+      "id": "wp-en-2026-12-31-d6d1011f25",
       "publishedAt": "2026-12-31T12:00:00.000Z",
       "lang": "en",
       "category": "law",
       "topic": "2026 United States attack on Cuba",
-      "text": "The Council for a Democratic Transition in Cuba reports that authorities transferred opposition activist Manuel Cuesta Morúa from detention to house arrest and impose a fine over alleged incitement following a United States airstrike in Havana.",
+      "text": "The Council for a Democratic Transition in Cuba reports that Cuban authorities transferred opposition activist Manuel Cuesta Morúa from detention to house arrest and impose a fine over alleged incitement following a United States airstrike in Havana.",
       "axes": [
         "security",
         "foreign"
@@ -601,36 +893,6 @@
       "kind": "claim",
       "actors": [
         "cu",
-        "us"
-      ]
-    },
-    {
-      "id": "wp-de-994c984e20",
-      "publishedAt": "2026-12-30T19:35:00.000Z",
-      "lang": "de",
-      "topic": "Massaker von Tulsa",
-      "text": "In den Vereinigten Staaten ist der Schauplatz des rassistischen Massakers von Tulsa im Jahr 1921 zum nationalen Monument erklärt worden.",
-      "axes": [
-        "governance"
-      ],
-      "places": [
-        {
-          "code": "us",
-          "name": "Vereinigten Staaten"
-        }
-      ],
-      "links": [
-        {
-          "name": "Wikipedia",
-          "url": "https://de.wikipedia.org/wiki/Massaker_von_Tulsa"
-        }
-      ],
-      "source": {
-        "name": "Wikipedia – Hauptseite, In den Nachrichten (CC BY-SA 4.0)",
-        "url": "https://de.wikipedia.org/wiki/Wikipedia:Hauptseite/Aktuelles"
-      },
-      "kind": "general",
-      "actors": [
         "us"
       ]
     },
