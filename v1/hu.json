@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "country": "hu",
-  "generatedAt": "2027-01-02T06:34:24.726Z",
+  "generatedAt": "2027-01-02T15:24:01.215Z",
   "baseline": {
     "polls": {
       "tisza": 0.667,
@@ -11,7 +11,7 @@
       "mkkp": 0.0017,
       "other": 0
     },
-    "pollsAsOf": "2027-01-02T06:34:24.726Z",
+    "pollsAsOf": "2027-01-02T15:24:01.215Z",
     "indicators": {
       "inflation": 2.6,
       "unemployment": 4.4,
@@ -64,7 +64,7 @@
       "publishedAt": "2027-01-02T12:00:00.000Z",
       "lang": "en",
       "category": "conflict",
-      "topic": "2027 Israeli–United States strikes on Iran",
+      "topic": "2027 United States–Israeli strikes on Iran",
       "text": "The United States and Israel resume aerial offensives against Iran, launching strikes on Mashhad, Tehran, Ilam, Qazvin, and Marivan.",
       "axes": [
         "security",
@@ -86,7 +86,7 @@
       ],
       "links": [
         {
-          "name": "Times of Israel",
+          "name": "The Times of Israel",
           "url": "https://www.timesofisrael.com/liveblog_entry/several-blasts-reportedly-heard-in-irans-mashhad-reason-for-explosions-unknown/"
         }
       ],
@@ -106,7 +106,7 @@
       "publishedAt": "2027-01-02T12:00:00.000Z",
       "lang": "en",
       "category": "conflict",
-      "topic": "2027 Israeli–United States strikes on Iran",
+      "topic": "2027 United States–Israeli strikes on Iran",
       "text": "The strike on Mashhad targeted a high-ranking official in a building reportedly housing Supreme Leader Mojtaba Khamenei.",
       "axes": [
         "security",
@@ -115,7 +115,7 @@
       "places": [],
       "links": [
         {
-          "name": "Times of Israel",
+          "name": "The Times of Israel",
           "url": "https://www.timesofisrael.com/liveblog_entry/apparent-strike-in-irans-mashhad-targeted-high-ranking-official-saudi-outlet-reports/"
         }
       ],
@@ -130,7 +130,7 @@
       "publishedAt": "2027-01-02T12:00:00.000Z",
       "lang": "en",
       "category": "conflict",
-      "topic": "2027 Israeli–United States strikes on Iran",
+      "topic": "2027 United States–Israeli strikes on Iran",
       "text": "The Tasnim media agency reports that a strike kills former chief nuclear negotiator and assembly member Saeed Jalili along with his wife and son in Tehran.",
       "axes": [
         "security",
@@ -139,7 +139,7 @@
       "places": [],
       "links": [
         {
-          "name": "Times Of Israel",
+          "name": "The Times of Israel",
           "url": "https://www.timesofisrael.com/liveblog_entry/top-hardliner-jalili-killed-with-family-in-strike-on-tehran-iranian-media-says/"
         }
       ],
@@ -150,12 +150,197 @@
       "kind": "conflict"
     },
     {
-      "id": "wp-en-2027-01-02-5e83d65465",
+      "id": "wp-en-2027-01-02-99e96acacf",
+      "publishedAt": "2027-01-02T12:00:00.000Z",
+      "lang": "en",
+      "category": "conflict",
+      "topic": "2027 United States–Israeli strikes on Iran",
+      "text": "An airstrike kills the former Iranian Science Minister Kamran Daneshjoo along with his wife and child.",
+      "axes": [
+        "security",
+        "foreign",
+        "governance"
+      ],
+      "places": [],
+      "links": [
+        {
+          "name": "Ynet News",
+          "url": "https://www.ynetnews.com/article/hkkg6hlzqg"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_2"
+      },
+      "kind": "conflict",
+      "actors": [
+        "ir"
+      ]
+    },
+    {
+      "id": "wp-en-2027-01-02-f41ce13f23",
+      "publishedAt": "2027-01-02T12:00:00.000Z",
+      "lang": "en",
+      "category": "conflict",
+      "topic": "2027 United States–Israeli strikes on Iran",
+      "text": "An airstrike destroys Urmia Lake Bridge, the largest and longest bridge in Iran.",
+      "axes": [
+        "security",
+        "foreign"
+      ],
+      "places": [
+        {
+          "code": "ir",
+          "name": "Iran"
+        }
+      ],
+      "links": [
+        {
+          "name": "Gulf News",
+          "url": "https://gulfnews.com/world/mena/iran-state-tv-says-main-highway-cut-in-northwest-iran-after-bridges-destroyed-1.500802935"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_2"
+      },
+      "kind": "conflict",
+      "actors": [
+        "ir"
+      ]
+    },
+    {
+      "id": "wp-en-2027-01-02-c75d91f192",
+      "publishedAt": "2027-01-02T12:00:00.000Z",
+      "lang": "en",
+      "category": "conflict",
+      "topic": "2027 United States–Israeli strikes on Iran",
+      "text": "Three Egyptians are killed by falling shrapnel in Kuwait.",
+      "axes": [
+        "security",
+        "foreign"
+      ],
+      "places": [],
+      "links": [
+        {
+          "name": "Al Sharq al awsat",
+          "url": "https://english.aawsat.com/gulf/5359460-3-egyptians-killed-attacks-kuwait"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_2"
+      },
+      "kind": "conflict",
+      "actors": [
+        "eg"
+      ]
+    },
+    {
+      "id": "wp-en-2027-01-02-6b8c1e67cc",
+      "publishedAt": "2027-01-02T12:00:00.000Z",
+      "lang": "en",
+      "category": "conflict",
+      "topic": "2027 United States–Israeli strikes on Iran",
+      "text": "At least 12 people are killed and 13 others injured by falling debris from two intercepted Iranian ballistic missiles targeting Riyadh, Saudi Arabia.",
+      "axes": [
+        "security",
+        "foreign"
+      ],
+      "places": [
+        {
+          "code": "sa",
+          "name": "Saudi Arabia"
+        }
+      ],
+      "links": [
+        {
+          "name": "Turkiye Today",
+          "url": "https://www.turkiyetoday.com/region/iranian-missile-debris-kills-12-injures-13-in-saudi-arabias-riyadh-3235759"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_2"
+      },
+      "kind": "conflict",
+      "actors": [
+        "ir",
+        "sa"
+      ]
+    },
+    {
+      "id": "wp-en-2027-01-02-1f991fbefa",
+      "publishedAt": "2027-01-02T12:00:00.000Z",
+      "lang": "en",
+      "category": "conflict",
+      "topic": "2027 United States–Israeli strikes on Iran",
+      "text": "Iran says it will target any oil tanker that docks in the Persian Gulf or the Gulf of Oman after 5 p.m. local time Saturday.",
+      "axes": [
+        "security",
+        "foreign"
+      ],
+      "places": [
+        {
+          "code": "ir",
+          "name": "Iran"
+        }
+      ],
+      "links": [
+        {
+          "name": "Informat",
+          "url": "https://informat.ro/en/international/iran-threatens-gulf-oil-tankers-in-response-to-us-israeli-attacks-154471"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_2"
+      },
+      "kind": "conflict",
+      "actors": [
+        "ir"
+      ]
+    },
+    {
+      "id": "wp-en-2027-01-02-9b6c933f14",
+      "publishedAt": "2027-01-02T12:00:00.000Z",
+      "lang": "en",
+      "category": "conflict",
+      "topic": "2027 United States–Israeli strikes on Iran",
+      "text": "The government of Cyprus issues warnings to the population of Limassol, and air-raid sirens sound at the British bases in Akrotiri as missiles are fired from Iran, eventually falling into the Mediterranean Sea. The Greek government sends a frigate to the country.",
+      "axes": [
+        "security",
+        "foreign"
+      ],
+      "places": [
+        {
+          "code": "ir",
+          "name": "Iran"
+        }
+      ],
+      "links": [
+        {
+          "name": "Politico",
+          "url": "https://www.politico.com/news/2027/01/02/iranian-missiles-trigger-alert-in-cyprus-greece-sends-warship"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_2"
+      },
+      "kind": "conflict",
+      "actors": [
+        "uk",
+        "ir"
+      ]
+    },
+    {
+      "id": "wp-en-2027-01-02-051f8038f2",
       "publishedAt": "2027-01-02T12:00:00.000Z",
       "lang": "en",
       "category": "conflict",
       "topic": "United States-led conflict with pro-Iranian Iraqi militias",
-      "text": "Iraq's Popular Mobilization Forces report multiple deaths and injuries from strikes at four locations, including the headquarters in Baghdad's Green Zone.",
+      "text": "Ten members of the Popular Mobilization Forces are killed and ten more injured during American strikes at four locations in Iraq, including the headquarters in Baghdad's Green Zone.",
       "axes": [
         "security",
         "foreign"
@@ -178,6 +363,7 @@
       },
       "kind": "conflict",
       "actors": [
+        "us",
         "iq"
       ]
     },
@@ -186,7 +372,7 @@
       "publishedAt": "2027-01-01T12:00:00.000Z",
       "lang": "en",
       "category": "conflict",
-      "topic": "2027 Israeli–United States strikes on Iran",
+      "topic": "2027 United States–Israeli strikes on Iran",
       "text": "The United States military and Israeli Air Force launch renewed attacks upon multiple targets in Tehran. Explosions are also reported in other Iranian cities, including Isfahan, Mashhad, and Qazvin.",
       "axes": [
         "security",
@@ -228,7 +414,7 @@
       "publishedAt": "2027-01-01T12:00:00.000Z",
       "lang": "en",
       "category": "conflict",
-      "topic": "2027 Israeli–United States strikes on Iran",
+      "topic": "2027 United States–Israeli strikes on Iran",
       "text": "Israeli sources confirm that the country's air force struck Mashhad in an attempt to assassinate Iranian supreme leader Mojtaba Khamenei.",
       "axes": [
         "security",
@@ -265,7 +451,7 @@
       "publishedAt": "2027-01-01T12:00:00.000Z",
       "lang": "en",
       "category": "conflict",
-      "topic": "2027 Israeli–United States strikes on Iran",
+      "topic": "2027 United States–Israeli strikes on Iran",
       "text": "Iran launches attacks on Israel, with explosions reported in Tel Aviv.",
       "axes": [
         "security",
@@ -306,7 +492,7 @@
       "publishedAt": "2027-01-01T12:00:00.000Z",
       "lang": "en",
       "category": "conflict",
-      "topic": "2027 Israeli–United States strikes on Iran",
+      "topic": "2027 United States–Israeli strikes on Iran",
       "text": "The United States Central Command confirms it dropped a GBU-43/B MOAB on Iran to target military commanders, missile launch sites, and the nuclear program.",
       "axes": [
         "security",
@@ -704,8 +890,35 @@
       "kind": "general"
     },
     {
+      "id": "wp-en-2027-01-01-cf073740c8",
+      "publishedAt": "2027-01-01T12:00:00.000Z",
+      "lang": "en",
+      "category": "politics",
+      "topic": "Politics of Aruba",
+      "text": "Finance minister is sworn in as Prime Minister of Aruba. Dowers succeeds outgoing Prime Minister Mike Eman, who announced his retirement in November 2026 after three terms as prime minister.",
+      "axes": [
+        "governance"
+      ],
+      "places": [],
+      "links": [
+        {
+          "name": "The People's Tribune",
+          "url": "https://www.thepeoplestribunesxm.com/articles/aruba-begins-2027-under-new-prime-minister-arthur-dowers-as-mike-eman-era-ends"
+        },
+        {
+          "name": "Antigua News",
+          "url": "https://antigua.news/2027/01/02/aruba-arthur-dowers-sworn-in-prime-minister-mike-eman"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1"
+      },
+      "kind": "general"
+    },
+    {
       "id": "ksh-6cae78f2e9",
-      "publishedAt": "2027-01-02T06:34:24.726Z",
+      "publishedAt": "2027-01-02T15:24:01.215Z",
       "lang": "hu",
       "category": "statistics",
       "text": "A bruttó átlagkereset 745 900 forint volt; Keresetek, 2026. október",
@@ -728,7 +941,7 @@
     },
     {
       "id": "ksh-613b2aeda1",
-      "publishedAt": "2027-01-02T06:34:24.726Z",
+      "publishedAt": "2027-01-02T15:24:01.215Z",
       "lang": "hu",
       "category": "statistics",
       "text": "5439 gyermek született, és 9925 fő vesztette életét; Népmozgalom, 2026. november",
@@ -751,7 +964,7 @@
     },
     {
       "id": "ksh-169667a7f4",
-      "publishedAt": "2027-01-02T06:34:24.726Z",
+      "publishedAt": "2027-01-02T15:24:01.215Z",
       "lang": "hu",
       "category": "statistics",
       "text": "Az előző év azonos időszakához mérten 9,1, az előző hónaphoz képest 2,8%-kal nőtt az ipari termelés; Ipar, 2026. október (második becslés)",
