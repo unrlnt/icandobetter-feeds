@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "country": "hu",
-  "generatedAt": "2027-01-01T22:18:52.148Z",
+  "generatedAt": "2027-01-02T06:34:24.726Z",
   "baseline": {
     "polls": {
       "tisza": 0.667,
@@ -11,7 +11,7 @@
       "mkkp": 0.0017,
       "other": 0
     },
-    "pollsAsOf": "2027-01-01T22:18:52.148Z",
+    "pollsAsOf": "2027-01-02T06:34:24.726Z",
     "indicators": {
       "inflation": 2.6,
       "unemployment": 4.4,
@@ -60,12 +60,367 @@
   ],
   "news": [
     {
-      "id": "wp-en-2027-01-01-a0f883fc01",
+      "id": "wp-en-2027-01-02-2c2c405fbf",
+      "publishedAt": "2027-01-02T12:00:00.000Z",
+      "lang": "en",
+      "category": "conflict",
+      "topic": "2027 Israeli–United States strikes on Iran",
+      "text": "The United States and Israel resume aerial offensives against Iran, launching strikes on Mashhad, Tehran, Ilam, Qazvin, and Marivan.",
+      "axes": [
+        "security",
+        "foreign"
+      ],
+      "places": [
+        {
+          "code": "us",
+          "name": "United States"
+        },
+        {
+          "code": "il",
+          "name": "Israel"
+        },
+        {
+          "code": "ir",
+          "name": "Iran"
+        }
+      ],
+      "links": [
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/several-blasts-reportedly-heard-in-irans-mashhad-reason-for-explosions-unknown/"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_2"
+      },
+      "kind": "conflict",
+      "actors": [
+        "us",
+        "il",
+        "ir"
+      ]
+    },
+    {
+      "id": "wp-en-2027-01-02-2bc8e31909",
+      "publishedAt": "2027-01-02T12:00:00.000Z",
+      "lang": "en",
+      "category": "conflict",
+      "topic": "2027 Israeli–United States strikes on Iran",
+      "text": "The strike on Mashhad targeted a high-ranking official in a building reportedly housing Supreme Leader Mojtaba Khamenei.",
+      "axes": [
+        "security",
+        "foreign"
+      ],
+      "places": [],
+      "links": [
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/apparent-strike-in-irans-mashhad-targeted-high-ranking-official-saudi-outlet-reports/"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_2"
+      },
+      "kind": "conflict"
+    },
+    {
+      "id": "wp-en-2027-01-02-1cbbd2b082",
+      "publishedAt": "2027-01-02T12:00:00.000Z",
+      "lang": "en",
+      "category": "conflict",
+      "topic": "2027 Israeli–United States strikes on Iran",
+      "text": "The Tasnim media agency reports that a strike kills former chief nuclear negotiator and assembly member Saeed Jalili along with his wife and son in Tehran.",
+      "axes": [
+        "security",
+        "foreign"
+      ],
+      "places": [],
+      "links": [
+        {
+          "name": "Times Of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/top-hardliner-jalili-killed-with-family-in-strike-on-tehran-iranian-media-says/"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_2"
+      },
+      "kind": "conflict"
+    },
+    {
+      "id": "wp-en-2027-01-02-5e83d65465",
+      "publishedAt": "2027-01-02T12:00:00.000Z",
+      "lang": "en",
+      "category": "conflict",
+      "topic": "United States-led conflict with pro-Iranian Iraqi militias",
+      "text": "Iraq's Popular Mobilization Forces report multiple deaths and injuries from strikes at four locations, including the headquarters in Baghdad's Green Zone.",
+      "axes": [
+        "security",
+        "foreign"
+      ],
+      "places": [
+        {
+          "code": "iq",
+          "name": "Iraq"
+        }
+      ],
+      "links": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/middle-east/people-have-been-killed-attacks-iraq-popular-mobilisation-forces-it-says-2027-01-02/"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_2"
+      },
+      "kind": "conflict",
+      "actors": [
+        "iq"
+      ]
+    },
+    {
+      "id": "wp-en-2027-01-01-289dc3d589",
+      "publishedAt": "2027-01-01T12:00:00.000Z",
+      "lang": "en",
+      "category": "conflict",
+      "topic": "2027 Israeli–United States strikes on Iran",
+      "text": "The United States military and Israeli Air Force launch renewed attacks upon multiple targets in Tehran. Explosions are also reported in other Iranian cities, including Isfahan, Mashhad, and Qazvin.",
+      "axes": [
+        "security",
+        "foreign"
+      ],
+      "places": [
+        {
+          "code": "us",
+          "name": "United States"
+        }
+      ],
+      "links": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities"
+        },
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/iran-us-strikes-explosions-3bc20ac4ffa4604c708d16c3c0dfce1a"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1"
+      },
+      "kind": "conflict",
+      "actors": [
+        "us",
+        "il",
+        "ir"
+      ]
+    },
+    {
+      "id": "wp-en-2027-01-01-1d28b90bc0",
+      "publishedAt": "2027-01-01T12:00:00.000Z",
+      "lang": "en",
+      "category": "conflict",
+      "topic": "2027 Israeli–United States strikes on Iran",
+      "text": "Israeli sources confirm that the country's air force struck Mashhad in an attempt to assassinate Iranian supreme leader Mojtaba Khamenei.",
+      "axes": [
+        "security",
+        "foreign"
+      ],
+      "places": [],
+      "links": [
+        {
+          "name": "Axios",
+          "url": "https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/middle-east/israel-tried-assassinate-iran-supreme-leader-mojtaba-khamenei-axios-reports-2027-01-01/"
+        },
+        {
+          "name": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/israel-tried-to-assassinate-irans-supreme-leader-mojtaba-khamenei/"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1"
+      },
+      "kind": "conflict",
+      "actors": [
+        "il",
+        "ir"
+      ],
+      "signal": "confirmed"
+    },
+    {
+      "id": "wp-en-2027-01-01-c59e76512d",
+      "publishedAt": "2027-01-01T12:00:00.000Z",
+      "lang": "en",
+      "category": "conflict",
+      "topic": "2027 Israeli–United States strikes on Iran",
+      "text": "Iran launches attacks on Israel, with explosions reported in Tel Aviv.",
+      "axes": [
+        "security",
+        "foreign"
+      ],
+      "places": [
+        {
+          "code": "il",
+          "name": "Israel"
+        },
+        {
+          "code": "ir",
+          "name": "Iran"
+        }
+      ],
+      "links": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://aje.news/xmjeo3?update=5297889"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://aje.news/xmjeo3?update=5297921"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1"
+      },
+      "kind": "conflict",
+      "actors": [
+        "ir",
+        "il"
+      ]
+    },
+    {
+      "id": "wp-en-2027-01-01-977e41112e",
+      "publishedAt": "2027-01-01T12:00:00.000Z",
+      "lang": "en",
+      "category": "conflict",
+      "topic": "2027 Israeli–United States strikes on Iran",
+      "text": "The United States Central Command confirms it dropped a GBU-43/B MOAB on Iran to target military commanders, missile launch sites, and the nuclear program.",
+      "axes": [
+        "security",
+        "foreign"
+      ],
+      "places": [
+        {
+          "code": "us",
+          "name": "United States"
+        },
+        {
+          "code": "ir",
+          "name": "Iran"
+        }
+      ],
+      "links": [
+        {
+          "name": "Air & Space Forces Magazine",
+          "url": "https://www.airandspaceforces.com/us-israel-attack-iran-large-scale-airstrikes-renewing-conflict/"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1"
+      },
+      "kind": "conflict",
+      "actors": [
+        "us",
+        "ir"
+      ],
+      "signal": "confirmed"
+    },
+    {
+      "id": "wp-en-2027-01-01-37acb477fe",
+      "publishedAt": "2027-01-01T12:00:00.000Z",
+      "lang": "en",
+      "category": "conflict",
+      "topic": "Israeli bombing of the Gaza Strip",
+      "text": "Israel launches airstrikes and artillery attacks across the Gaza Strip in Palestine, killing at least 20 Palestinians, including two children and a paramedic.",
+      "axes": [
+        "security",
+        "foreign"
+      ],
+      "places": [
+        {
+          "code": "il",
+          "name": "Israel"
+        },
+        {
+          "code": "ps",
+          "name": "Gaza Strip"
+        }
+      ],
+      "links": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?update=5297143"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.com/news/articles/cmzxx0gyj8k0o"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1"
+      },
+      "kind": "conflict",
+      "actors": [
+        "il",
+        "ps"
+      ]
+    },
+    {
+      "id": "wp-en-2027-01-01-7549ff23ea",
+      "publishedAt": "2027-01-01T12:00:00.000Z",
+      "lang": "en",
+      "category": "conflict",
+      "topic": "Israeli bombing of the Gaza Strip",
+      "text": "The Israel Defense Forces says that they have killed five Hamas and Palestinian Islamic Jihad militants in its recent attacks, including a Hamas sniper who took part in the October 7 attacks.",
+      "axes": [
+        "security",
+        "foreign"
+      ],
+      "places": [
+        {
+          "code": "il",
+          "name": "Israel"
+        }
+      ],
+      "links": [
+        {
+          "name": "The Jerusalem Post",
+          "url": "https://www.jpost.com/israel-news/defense-news/article-920058"
+        }
+      ],
+      "source": {
+        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1"
+      },
+      "kind": "conflict",
+      "actors": [
+        "il",
+        "hamas",
+        "ps"
+      ]
+    },
+    {
+      "id": "wp-en-2027-01-01-35706dca63",
       "publishedAt": "2027-01-01T12:00:00.000Z",
       "lang": "en",
       "category": "conflict",
       "topic": "2026–2027 Yemen offensives",
-      "text": "The Yemeni Air Force launches five airstrikes on the Houthis in the Taiz Governorate, Yemen.",
+      "text": "The Yemeni Air Force launches five airstrikes on Houthis in Taiz Governorate, Yemen.",
       "axes": [
         "security",
         "foreign"
@@ -93,30 +448,26 @@
       ]
     },
     {
-      "id": "wp-en-2027-01-01-f2d7fb8306",
+      "id": "wp-en-2027-01-01-a0faa0d002",
       "publishedAt": "2027-01-01T12:00:00.000Z",
       "lang": "en",
       "category": "conflict",
-      "topic": "Israeli bombing of the Gaza Strip",
-      "text": "At least 20 Palestinians are killed by Israeli attacks across Gaza, including two children and a paramedic.",
+      "topic": "2026–2027 Yemen offensives",
+      "text": "A Saudi Arabian airstrike in 'Amran, Yemen, kills eleven people and injures 17.",
       "axes": [
         "security",
         "foreign"
       ],
       "places": [
         {
-          "code": "ps",
-          "name": "Gaza"
+          "code": "ye",
+          "name": "Yemen"
         }
       ],
       "links": [
         {
-          "name": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?update=5297143"
-        },
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.com/news/articles/cmzxx0gyj8k0o"
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/middle-east/yemens-houthi-run-al-masirah-tv-says-11-killed-saudi-airstrike-north-sanaa-2027-01-01/"
         }
       ],
       "source": {
@@ -125,35 +476,35 @@
       },
       "kind": "conflict",
       "actors": [
-        "ps",
-        "il"
+        "sa",
+        "ye"
       ]
     },
     {
-      "id": "wp-en-2027-01-01-dd02f61891",
+      "id": "wp-en-2027-01-01-fa84207b3c",
       "publishedAt": "2027-01-01T12:00:00.000Z",
       "lang": "en",
       "category": "conflict",
-      "topic": "Israeli bombing of the Gaza Strip",
-      "text": "The Israel Defense Forces says that they have killed five Hamas and Palestinian Islamic Jihad militants in strikes in the Gaza Strip, including a Hamas sniper who took part in the October 7 attacks. The strikes are reported to be the first of 2027.",
+      "topic": "2026–2027 Bangladesh political violence",
+      "text": "At least six people are killed and at least 20 others are injured in clashes between law enforcement and Awami League supporters in Tungipara Upazila, Gopalganj District, Bangladesh, causing authorities to impose Section 144 restrictions across the district.",
       "axes": [
         "security",
         "foreign"
       ],
       "places": [
         {
-          "code": "il",
-          "name": "Israel"
-        },
-        {
-          "code": "ps",
-          "name": "Gaza Strip"
+          "code": "bd",
+          "name": "Bangladesh"
         }
       ],
       "links": [
         {
-          "name": "The Jerusalem Post",
-          "url": "https://www.jpost.com/israel-news/defense-news/article-920058"
+          "name": "New Age",
+          "url": "https://www.newagebd.net/post/law-order/329653/6-killed-20-injured-in-clash-between-joint-forces-al-activists-in-gopalganj"
+        },
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/death-toll-gopalganj-clash-rises-six-20-injured-1649086"
         }
       ],
       "source": {
@@ -162,18 +513,16 @@
       },
       "kind": "conflict",
       "actors": [
-        "il",
-        "hamas",
-        "ps"
+        "bd"
       ]
     },
     {
-      "id": "wp-en-2027-01-01-1665dbfb7c",
+      "id": "wp-en-2027-01-01-4d112540ff",
       "publishedAt": "2027-01-01T12:00:00.000Z",
       "lang": "en",
       "category": "conflict",
       "topic": "Colombian conflict",
-      "text": "A truck explodes outside a military base in Pamplona, Colombia, killing two people and wounding ten more. Authorities blame the ELN for the attack.",
+      "text": "A truck explodes outside a military base in Pamplona, Norte de Santander, Colombia, killing two people and wounding 10 more. Authorities blame the National Liberation Army.",
       "axes": [
         "security",
         "foreign"
@@ -200,12 +549,12 @@
       ]
     },
     {
-      "id": "wp-en-2027-01-01-eb7d76ac3c",
+      "id": "wp-en-2027-01-01-d93773e9aa",
       "publishedAt": "2027-01-01T12:00:00.000Z",
       "lang": "en",
       "category": "conflict",
       "topic": "Colombian conflict",
-      "text": "The Colombian military bombs what President Abelardo de la Espriella calls \"high-value strategic narco-terrorist targets,\" killing or wounding at least 29 people.",
+      "text": "The Colombian military bombs what President Abelardo de la Espriella calls \"high-value strategic narco-terrorist targets\" in La Guajira, killing at least 31 people, including two civilians.",
       "axes": [
         "security",
         "foreign",
@@ -214,8 +563,8 @@
       "places": [],
       "links": [
         {
-          "name": "CNN",
-          "url": "https://www.cnn.com/2027/01/01/americas/colombia-strike-armed-group-latam-intl?utm_source=cnn_Breaking_News&utm_medium=email"
+          "name": "AFP via France 24",
+          "url": "https://www.france24.com/en/live-news/20270101-colombia-military-kills-29-in-strike-on-drug-trafficking-group-president"
         }
       ],
       "source": {
@@ -237,7 +586,7 @@
       "places": [],
       "links": [
         {
-          "name": "Smithsonian Magazine",
+          "name": "Smithsonian",
           "url": "https://www.smithsonianmag.com/arts-culture/happy-public-domain-day-starting-in-2027-you-will-be-free-to-summon-boris-karloffs-frankenstein-and-bela-lugosis-dracula-from-the-grave-180990117/"
         },
         {
@@ -276,6 +625,10 @@
         {
           "name": "AFP",
           "url": "https://www.afp.com/en/china-court-declares-main-evergrande-property-unit-bankrupt"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/china-court-declares-evergrandes-main-property-unit-bankrupt-2027-01-01/"
         }
       ],
       "source": {
@@ -306,8 +659,12 @@
       ],
       "links": [
         {
-          "name": "AFP via Radio New Zealand",
-          "url": "https://www.rnz.co.nz/news/world/3397366/law-creating-smoke-free-generation-enters-force-in-uk"
+          "name": "AFP",
+          "url": "https://www.afp.com/en/law-creating-smoke-free-generation-enters-force-uk"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.com/news/articles/crvgg0ll4wyko"
         }
       ],
       "source": {
@@ -334,6 +691,10 @@
         {
           "name": "The Straits Times",
           "url": "https://www.straitstimes.com/asia/smooth-start-to-malaysia-digital-arrival-card-rollout-for-singaporeans-but-enforcement-unclear"
+        },
+        {
+          "name": "FMT",
+          "url": "https://www.freemalaysiatoday.com/category/nation/2027/01/01/smooth-rollout-of-digital-arrival-card-system-for-s-poreans-entering-malaysia"
         }
       ],
       "source": {
@@ -343,444 +704,8 @@
       "kind": "general"
     },
     {
-      "id": "wp-en-2027-01-01-ecf44ec487",
-      "publishedAt": "2027-01-01T12:00:00.000Z",
-      "lang": "en",
-      "category": "sports",
-      "topic": "2027 Rose Bowl",
-      "text": "In American college football, organizers for the Rose Bowl Game postpone the matchup, traditionally played on New Year's Day, to January 2, due to severe weather. It is the first time the game has been postponed in its 125-year history.",
-      "axes": [],
-      "places": [],
-      "links": [
-        {
-          "name": "CNN",
-          "url": "https://www.cnn.com/weather/live-news/california-storms-rain-snow-el-nino?t=1798830587859&post-id=cmydclxad00013b6ttz7qs8hi&utm_source=cnn_Breaking_News&utm_medium=email"
-        }
-      ],
-      "source": {
-        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
-        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1"
-      },
-      "kind": "general",
-      "actors": [
-        "us"
-      ]
-    },
-    {
-      "id": "wp-en-2026-12-31-d90d68efa6",
-      "publishedAt": "2026-12-31T12:00:00.000Z",
-      "lang": "en",
-      "category": "conflict",
-      "topic": "Red Sea crisis, Houthi–Saudi conflict",
-      "text": "The Saudi-led coalition and Yemen's internationally-recognized government announce that the Houthis have started laying naval mines in the southern Red Sea, and that the coalition's naval forces disarmed 26 mines along international shipping routes, while the Yemeni Navy found four mines washed ashore in the Midi district.",
-      "axes": [
-        "security",
-        "foreign"
-      ],
-      "places": [
-        {
-          "code": "ye",
-          "name": "Yemen"
-        }
-      ],
-      "links": [
-        {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-yemens-houthis-have-begun-laying-naval-mines-southern-2026-12-31/"
-        }
-      ],
-      "source": {
-        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
-        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31"
-      },
-      "kind": "conflict",
-      "actors": [
-        "sa",
-        "ye",
-        "houthis"
-      ]
-    },
-    {
-      "id": "wp-en-2026-12-31-8260be384b",
-      "publishedAt": "2026-12-31T12:00:00.000Z",
-      "lang": "en",
-      "category": "conflict",
-      "topic": "2026 Yemen offensives, Siege of Taiz",
-      "text": "A number of people are killed or wounded by the Houthi shelling of a mosque in Taiz, Yemen.",
-      "axes": [
-        "security",
-        "foreign"
-      ],
-      "places": [
-        {
-          "code": "ye",
-          "name": "Yemen"
-        }
-      ],
-      "links": [
-        {
-          "name": "Al Arabiya",
-          "url": "https://english.alarabiya.net/News/middle-east/2027/01/01/yemen-says-houthis-shelled-mosque-in-taiz-killing-and-wounding-dozens"
-        }
-      ],
-      "source": {
-        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
-        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31"
-      },
-      "kind": "conflict",
-      "actors": [
-        "houthis",
-        "ye"
-      ]
-    },
-    {
-      "id": "wp-en-2026-12-31-6a88301f1a",
-      "publishedAt": "2026-12-31T12:00:00.000Z",
-      "lang": "en",
-      "category": "conflict",
-      "topic": "Sudanese civil war",
-      "text": "Three civilians, including an Al Jazeera cameraman, are killed following an airstrike on a hotel in Gedaref, Sudan.",
-      "axes": [
-        "security",
-        "foreign"
-      ],
-      "places": [
-        {
-          "code": "sd",
-          "name": "Sudan"
-        }
-      ],
-      "links": [
-        {
-          "name": "Sudan Tribune",
-          "url": "https://sudantribune.com/article/322974"
-        }
-      ],
-      "source": {
-        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
-        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31"
-      },
-      "kind": "conflict",
-      "actors": [
-        "sd"
-      ]
-    },
-    {
-      "id": "wp-en-2026-12-31-6c1712d06a",
-      "publishedAt": "2026-12-31T12:00:00.000Z",
-      "lang": "en",
-      "category": "conflict",
-      "topic": "2026 Lebanese protests",
-      "text": "At least 35 protesters and several Lebanese Armed Forces soldiers are injured in clashes with Hezbollah supporters in Beirut, Lebanon.",
-      "axes": [
-        "security",
-        "foreign"
-      ],
-      "places": [
-        {
-          "code": "lb",
-          "name": "Lebanon"
-        }
-      ],
-      "links": [
-        {
-          "name": "Xinhua",
-          "url": "https://english.news.cn/20270101/5cdaf8a9052344479228abf8d9b49d16/c.html"
-        }
-      ],
-      "source": {
-        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
-        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31"
-      },
-      "kind": "conflict",
-      "actors": [
-        "lb",
-        "hezbollah"
-      ]
-    },
-    {
-      "id": "wp-en-2026-12-31-992864f2fa",
-      "publishedAt": "2026-12-31T12:00:00.000Z",
-      "lang": "en",
-      "category": "economy",
-      "topic": "2025–present Canada–United States trade war, Tariffs in the second Trump administration",
-      "text": "United States president Donald Trump orders an increase from 25% to 35% in tariffs on vehicle and automotive part imports from Canada, including non-U.S. components of goods covered by the United States–Mexico–Canada Agreement.",
-      "axes": [
-        "economy",
-        "governance"
-      ],
-      "places": [
-        {
-          "code": "us",
-          "name": "United States"
-        },
-        {
-          "code": "ca",
-          "name": "Canada"
-        },
-        {
-          "code": "mx",
-          "name": "Mexico"
-        }
-      ],
-      "links": [
-        {
-          "name": "AFP",
-          "url": "https://www.afp.com/en/us-says-tariffs-canadian-vehicles-and-auto-parts-rise-35"
-        }
-      ],
-      "source": {
-        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
-        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31"
-      },
-      "kind": "general",
-      "actors": [
-        "us",
-        "ca",
-        "mx"
-      ]
-    },
-    {
-      "id": "wp-en-2026-12-31-3e2fdaaa5e",
-      "publishedAt": "2026-12-31T12:00:00.000Z",
-      "lang": "en",
-      "category": "economy",
-      "topic": "Rwanda–United States relations, South Africa–United States relations",
-      "text": "U.S. president Trump issues a proclamation terminating Rwanda's and South Africa's preferential trade benefits under the African Growth and Opportunity Act, effective January 1, 2027, citing their alleged failure to meet the program's eligibility requirements.",
-      "axes": [
-        "economy",
-        "governance"
-      ],
-      "places": [
-        {
-          "code": "us",
-          "name": "U.S."
-        },
-        {
-          "code": "za",
-          "name": "South Africa"
-        }
-      ],
-      "links": [
-        {
-          "name": "AFP",
-          "url": "https://www.afp.com/en/trump-removes-south-africa-rwanda-africa-trade-deal"
-        }
-      ],
-      "source": {
-        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
-        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31"
-      },
-      "kind": "claim",
-      "actors": [
-        "us",
-        "za"
-      ]
-    },
-    {
-      "id": "wp-en-2026-12-31-6367f3a5e2",
-      "publishedAt": "2026-12-31T12:00:00.000Z",
-      "lang": "en",
-      "category": "economy",
-      "topic": "Economy of Bangladesh",
-      "text": "Bangladesh Bank announces the liquidation of Padma Bank after roughly 89% of its loans defaulted, the first closure of a commercial bank in the country.",
-      "axes": [
-        "economy"
-      ],
-      "places": [
-        {
-          "code": "bd",
-          "name": "Bangladesh"
-        }
-      ],
-      "links": [
-        {
-          "name": "The Daily Star",
-          "url": "https://www.thedailystar.net/business/news/bangladesh-bank-liquidate-padma-bank-4374446"
-        },
-        {
-          "name": "bdnews24",
-          "url": "https://bdnews24.com/business/aty6841w1s"
-        }
-      ],
-      "source": {
-        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
-        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31"
-      },
-      "kind": "general",
-      "actors": [
-        "bd"
-      ]
-    },
-    {
-      "id": "wp-en-2026-12-31-4c1959a0fc",
-      "publishedAt": "2026-12-31T12:00:00.000Z",
-      "lang": "en",
-      "category": "disaster",
-      "topic": "2026 Gurez avalanche",
-      "text": "At least 65 people are killed and dozens are reported missing after an avalanche struck in the past days in Gurez, Jammu and Kashmir, India.",
-      "axes": [
-        "security"
-      ],
-      "places": [
-        {
-          "code": "in",
-          "name": "India"
-        }
-      ],
-      "links": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir"
-        },
-        {
-          "name": "DW",
-          "url": "https://www.dw.com/en/india-news-scores-feared-dead-after-avalanche-buries-kashmir-village/live-80323748"
-        }
-      ],
-      "source": {
-        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
-        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31"
-      },
-      "kind": "disaster",
-      "actors": [
-        "in"
-      ]
-    },
-    {
-      "id": "wp-en-2026-12-31-485938a0e4",
-      "publishedAt": "2026-12-31T12:00:00.000Z",
-      "lang": "en",
-      "category": "disaster",
-      "text": "Twenty-three people are killed and 25 others are injured when a tour bus crashes and plunges down a cliff in Erzurum, Erzurum Province, Turkey.",
-      "axes": [
-        "security"
-      ],
-      "places": [
-        {
-          "code": "tr",
-          "name": "Turkey"
-        }
-      ],
-      "links": [
-        {
-          "name": "AP",
-          "url": "https://apnews.com/article/bus-crash-turkey-highway-aa53702c518c654ac41fb3e0f4e53b88"
-        },
-        {
-          "name": "TRT Haber",
-          "url": "https://www.trthaber.com/haber/turkiye/erzurumda-sarampole-devrilen-otobusteki-23-kisi-oldu-968525.html"
-        }
-      ],
-      "source": {
-        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
-        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31"
-      },
-      "kind": "disaster",
-      "actors": [
-        "tr"
-      ]
-    },
-    {
-      "id": "wp-en-2026-12-31-07d176e7db",
-      "publishedAt": "2026-12-31T12:00:00.000Z",
-      "lang": "en",
-      "category": "disaster",
-      "text": "Twelve people are killed and several others are injured after a traffic collision on the R36 in Limpopo, South Africa.",
-      "axes": [
-        "security"
-      ],
-      "places": [
-        {
-          "code": "za",
-          "name": "South Africa"
-        }
-      ],
-      "links": [
-        {
-          "name": "Independent Online",
-          "url": "https://iol.co.za/news/crime-and-courts/12-killed-in-limpopo-crash-days-after-16-die-on-same-road/"
-        }
-      ],
-      "source": {
-        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
-        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31"
-      },
-      "kind": "disaster",
-      "actors": [
-        "za"
-      ]
-    },
-    {
-      "id": "wp-en-2026-12-31-42ffa806d6",
-      "publishedAt": "2026-12-31T12:00:00.000Z",
-      "lang": "en",
-      "category": "disaster",
-      "text": "One person is killed and ten others are injured after a structural collapse at a bar in Salvador, Bahia, Brazil.",
-      "axes": [
-        "security"
-      ],
-      "places": [
-        {
-          "code": "br",
-          "name": "Brazil"
-        }
-      ],
-      "links": [
-        {
-          "name": "g1",
-          "url": "https://g1.globo.com/ba/bahia/noticia/2027/01/01/desabamento-morte-feridos-durante-festa-de-reveillon-em-salvador.ghtml"
-        }
-      ],
-      "source": {
-        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
-        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31"
-      },
-      "kind": "disaster",
-      "actors": [
-        "br"
-      ]
-    },
-    {
-      "id": "wp-en-2026-12-31-d6d1011f25",
-      "publishedAt": "2026-12-31T12:00:00.000Z",
-      "lang": "en",
-      "category": "law",
-      "topic": "2026 United States attack on Cuba",
-      "text": "The Council for a Democratic Transition in Cuba reports that Cuban authorities transferred opposition activist Manuel Cuesta Morúa from detention to house arrest and impose a fine over alleged incitement following a United States airstrike in Havana.",
-      "axes": [
-        "security",
-        "foreign"
-      ],
-      "places": [
-        {
-          "code": "us",
-          "name": "United States"
-        },
-        {
-          "code": "cu",
-          "name": "Cuba"
-        }
-      ],
-      "links": [
-        {
-          "name": "AFP via France 24",
-          "url": "https://www.france24.com/en/live-news/20261231-cuba-releases-dissident-detained-after-us-airstrike"
-        }
-      ],
-      "source": {
-        "name": "Wikipedia – Portal:Current events (CC BY-SA 4.0)",
-        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31"
-      },
-      "kind": "claim",
-      "actors": [
-        "cu",
-        "us"
-      ]
-    },
-    {
       "id": "ksh-6cae78f2e9",
-      "publishedAt": "2027-01-01T22:18:52.148Z",
+      "publishedAt": "2027-01-02T06:34:24.726Z",
       "lang": "hu",
       "category": "statistics",
       "text": "A bruttó átlagkereset 745 900 forint volt; Keresetek, 2026. október",
@@ -803,7 +728,7 @@
     },
     {
       "id": "ksh-613b2aeda1",
-      "publishedAt": "2027-01-01T22:18:52.148Z",
+      "publishedAt": "2027-01-02T06:34:24.726Z",
       "lang": "hu",
       "category": "statistics",
       "text": "5439 gyermek született, és 9925 fő vesztette életét; Népmozgalom, 2026. november",
@@ -826,7 +751,7 @@
     },
     {
       "id": "ksh-169667a7f4",
-      "publishedAt": "2027-01-01T22:18:52.148Z",
+      "publishedAt": "2027-01-02T06:34:24.726Z",
       "lang": "hu",
       "category": "statistics",
       "text": "Az előző év azonos időszakához mérten 9,1, az előző hónaphoz képest 2,8%-kal nőtt az ipari termelés; Ipar, 2026. október (második becslés)",
